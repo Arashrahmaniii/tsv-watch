@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-05T12:03:08Z",
-  "newest_notice": "2026-11-04",
+  "generated_at": "2026-11-10T20:34:24Z",
+  "newest_notice": "2026-11-09",
   "companies": [
     {
       "company": "The Goldman Sachs Group, Inc.",
@@ -66,7 +66,7 @@
       ],
       "earliest": "2026-10-27",
       "tokens": 9,
-      "chains": 13,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -86,7 +86,7 @@
         }
       ],
       "earliest": "2026-10-19",
-      "tokens": 13,
+      "tokens": 14,
       "chains": 16,
       "issuer_halted": []
     },
@@ -127,7 +127,7 @@
       ],
       "earliest": "2026-11-03",
       "tokens": 10,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -147,7 +147,7 @@
       ],
       "earliest": "2026-10-08",
       "tokens": 5,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -167,7 +167,7 @@
       ],
       "earliest": "2026-10-27",
       "tokens": 5,
-      "chains": 10,
+      "chains": 11,
       "issuer_halted": []
     },
     {
@@ -187,7 +187,7 @@
       ],
       "earliest": "2026-10-15",
       "tokens": 6,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -207,7 +207,7 @@
       ],
       "earliest": "2026-10-08",
       "tokens": 5,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -247,7 +247,7 @@
       ],
       "earliest": "2026-10-23",
       "tokens": 7,
-      "chains": 12,
+      "chains": 11,
       "issuer_halted": []
     },
     {
@@ -347,7 +347,7 @@
       ],
       "earliest": "2026-10-08",
       "tokens": 5,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -366,7 +366,7 @@
         }
       ],
       "earliest": "2026-10-23",
-      "tokens": 5,
+      "tokens": 6,
       "chains": 13,
       "issuer_halted": []
     },
@@ -466,8 +466,8 @@
         }
       ],
       "earliest": "2026-10-27",
-      "tokens": 5,
-      "chains": 10,
+      "tokens": 6,
+      "chains": 11,
       "issuer_halted": []
     },
     {
@@ -507,7 +507,7 @@
       ],
       "earliest": "2026-11-03",
       "tokens": 5,
-      "chains": 10,
+      "chains": 9,
       "issuer_halted": []
     },
     {
@@ -527,7 +527,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 5,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -567,7 +567,7 @@
       ],
       "earliest": "2026-10-26",
       "tokens": 7,
-      "chains": 13,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -647,7 +647,27 @@
       ],
       "earliest": "2026-10-27",
       "tokens": 6,
-      "chains": 13,
+      "chains": 12,
+      "issuer_halted": []
+    },
+    {
+      "company": "KLA Corporation",
+      "tickers": [
+        "KLAC"
+      ],
+      "ticker_source": "stated in notice",
+      "venues": [
+        {
+          "venue": "okxice",
+          "venue_name": "OKXICE",
+          "first_listed": "2026-11-05",
+          "in_latest_notice": true,
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf"
+        }
+      ],
+      "earliest": "2026-11-05",
+      "tokens": 4,
+      "chains": 9,
       "issuer_halted": []
     },
     {
@@ -686,7 +706,7 @@
         }
       ],
       "earliest": "2026-10-23",
-      "tokens": 8,
+      "tokens": 9,
       "chains": 13,
       "issuer_halted": []
     },
@@ -707,7 +727,27 @@
       ],
       "earliest": "2026-10-19",
       "tokens": 5,
-      "chains": 11,
+      "chains": 12,
+      "issuer_halted": []
+    },
+    {
+      "company": "Meta Platforms, Inc.",
+      "tickers": [
+        "META"
+      ],
+      "ticker_source": "stated in notice",
+      "venues": [
+        {
+          "venue": "okxice",
+          "venue_name": "OKXICE",
+          "first_listed": "2026-11-05",
+          "in_latest_notice": true,
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf"
+        }
+      ],
+      "earliest": "2026-11-05",
+      "tokens": 11,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -769,7 +809,7 @@
       ],
       "earliest": "2026-10-23",
       "tokens": 8,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -788,8 +828,8 @@
         }
       ],
       "earliest": "2026-11-04",
-      "tokens": 4,
-      "chains": 6,
+      "tokens": 5,
+      "chains": 7,
       "issuer_halted": []
     },
     {
@@ -809,7 +849,7 @@
       ],
       "earliest": "2026-11-02",
       "tokens": 7,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -829,7 +869,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 6,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -848,8 +888,8 @@
         }
       ],
       "earliest": "2026-10-30",
-      "tokens": 12,
-      "chains": 16,
+      "tokens": 13,
+      "chains": 15,
       "issuer_halted": []
     },
     {
@@ -868,6 +908,26 @@
         }
       ],
       "earliest": "2026-10-26",
+      "tokens": 8,
+      "chains": 12,
+      "issuer_halted": []
+    },
+    {
+      "company": "Palantir Technologies Inc.",
+      "tickers": [
+        "PLTR"
+      ],
+      "ticker_source": "stated in notice",
+      "venues": [
+        {
+          "venue": "okxice",
+          "venue_name": "OKXICE",
+          "first_listed": "2026-11-05",
+          "in_latest_notice": true,
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf"
+        }
+      ],
+      "earliest": "2026-11-05",
       "tokens": 8,
       "chains": 12,
       "issuer_halted": []
@@ -929,7 +989,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 7,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -948,8 +1008,28 @@
         }
       ],
       "earliest": "2026-10-08",
-      "tokens": 8,
-      "chains": 12,
+      "tokens": 9,
+      "chains": 13,
+      "issuer_halted": []
+    },
+    {
+      "company": "S&P Global Inc.",
+      "tickers": [
+        "SPGI"
+      ],
+      "ticker_source": "stated in notice",
+      "venues": [
+        {
+          "venue": "okxice",
+          "venue_name": "OKXICE",
+          "first_listed": "2026-11-05",
+          "in_latest_notice": true,
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf"
+        }
+      ],
+      "earliest": "2026-11-05",
+      "tokens": 2,
+      "chains": 9,
       "issuer_halted": []
     },
     {
@@ -1009,7 +1089,7 @@
       ],
       "earliest": "2026-11-02",
       "tokens": 4,
-      "chains": 12,
+      "chains": 11,
       "issuer_halted": []
     },
     {
@@ -1030,6 +1110,26 @@
       "earliest": "2026-11-02",
       "tokens": 11,
       "chains": 13,
+      "issuer_halted": []
+    },
+    {
+      "company": "Super Micro Computer, Inc.",
+      "tickers": [
+        "SMCI"
+      ],
+      "ticker_source": "stated in notice",
+      "venues": [
+        {
+          "venue": "okxice",
+          "venue_name": "OKXICE",
+          "first_listed": "2026-11-05",
+          "in_latest_notice": true,
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf"
+        }
+      ],
+      "earliest": "2026-11-05",
+      "tokens": 6,
+      "chains": 11,
       "issuer_halted": []
     },
     {
@@ -1069,7 +1169,7 @@
       ],
       "earliest": "2026-11-04",
       "tokens": 5,
-      "chains": 12,
+      "chains": 11,
       "issuer_halted": []
     },
     {
@@ -1191,7 +1291,7 @@
       ],
       "earliest": "2026-10-15",
       "tokens": 3,
-      "chains": 10,
+      "chains": 11,
       "issuer_halted": []
     },
     {
@@ -1210,7 +1310,7 @@
         }
       ],
       "earliest": "2026-10-28",
-      "tokens": 5,
+      "tokens": 4,
       "chains": 12,
       "issuer_halted": []
     },
@@ -1231,7 +1331,7 @@
       ],
       "earliest": "2026-10-23",
       "tokens": 3,
-      "chains": 10,
+      "chains": 11,
       "issuer_halted": []
     },
     {
@@ -1251,7 +1351,7 @@
       ],
       "earliest": "2026-10-19",
       "tokens": 6,
-      "chains": 13,
+      "chains": 12,
       "issuer_halted": []
     }
   ]
