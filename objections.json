@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-10T20:34:24Z",
+  "generated_at": "2026-11-12T07:22:31Z",
   "newest_notice": "2026-11-09",
   "companies": [
     {
@@ -26,7 +26,7 @@
       ],
       "earliest": "2026-10-19",
       "tokens": 5,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -66,7 +66,7 @@
       ],
       "earliest": "2026-10-27",
       "tokens": 9,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -126,7 +126,7 @@
         }
       ],
       "earliest": "2026-11-03",
-      "tokens": 10,
+      "tokens": 11,
       "chains": 13,
       "issuer_halted": []
     },
@@ -247,7 +247,7 @@
       ],
       "earliest": "2026-10-23",
       "tokens": 7,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -267,7 +267,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 6,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -286,8 +286,8 @@
         }
       ],
       "earliest": "2026-10-15",
-      "tokens": 8,
-      "chains": 12,
+      "tokens": 9,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -327,7 +327,7 @@
       ],
       "earliest": "2026-10-19",
       "tokens": 3,
-      "chains": 10,
+      "chains": 11,
       "issuer_halted": []
     },
     {
@@ -340,12 +340,12 @@
         {
           "venue": "okxice",
           "venue_name": "OKXICE",
-          "first_listed": "2026-10-08",
+          "first_listed": "2026-10-04",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/files/2610/BF2EE6B20824F14D.pdf"
+          "source": "https://www.okx.com/cdn/assets/files/2610/885D864537A8DF6D.pdf"
         }
       ],
-      "earliest": "2026-10-08",
+      "earliest": "2026-10-04",
       "tokens": 5,
       "chains": 12,
       "issuer_halted": []
@@ -387,7 +387,7 @@
       ],
       "earliest": "2026-10-15",
       "tokens": 6,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -407,7 +407,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 5,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -427,7 +427,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 5,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -447,7 +447,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 5,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -487,7 +487,7 @@
       ],
       "earliest": "2026-10-28",
       "tokens": 8,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -506,8 +506,8 @@
         }
       ],
       "earliest": "2026-11-03",
-      "tokens": 5,
-      "chains": 9,
+      "tokens": 6,
+      "chains": 11,
       "issuer_halted": []
     },
     {
@@ -567,7 +567,7 @@
       ],
       "earliest": "2026-10-26",
       "tokens": 7,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -587,7 +587,7 @@
       ],
       "earliest": "2026-10-23",
       "tokens": 4,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -647,7 +647,7 @@
       ],
       "earliest": "2026-10-27",
       "tokens": 6,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -667,7 +667,7 @@
       ],
       "earliest": "2026-11-05",
       "tokens": 4,
-      "chains": 9,
+      "chains": 10,
       "issuer_halted": []
     },
     {
@@ -687,8 +687,10 @@
       ],
       "earliest": "2026-11-02",
       "tokens": 4,
-      "chains": 10,
-      "issuer_halted": []
+      "chains": 11,
+      "issuer_halted": [
+        "lrcxon"
+      ]
     },
     {
       "company": "Marvell Technology, Inc.",
@@ -766,7 +768,7 @@
         }
       ],
       "earliest": "2026-10-30",
-      "tokens": 7,
+      "tokens": 9,
       "chains": 13,
       "issuer_halted": []
     },
@@ -786,8 +788,8 @@
         }
       ],
       "earliest": "2026-10-19",
-      "tokens": 9,
-      "chains": 15,
+      "tokens": 11,
+      "chains": 16,
       "issuer_halted": [
         "bmsft"
       ]
@@ -810,7 +812,9 @@
       "earliest": "2026-10-23",
       "tokens": 8,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "mrnaon"
+      ]
     },
     {
       "company": "Nebius Group N.V.",
@@ -889,7 +893,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 13,
-      "chains": 15,
+      "chains": 16,
       "issuer_halted": []
     },
     {
@@ -909,7 +913,7 @@
       ],
       "earliest": "2026-10-26",
       "tokens": 8,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -928,8 +932,8 @@
         }
       ],
       "earliest": "2026-11-05",
-      "tokens": 8,
-      "chains": 12,
+      "tokens": 9,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -949,7 +953,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 4,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -969,7 +973,7 @@
       ],
       "earliest": "2026-10-19",
       "tokens": 5,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -1029,7 +1033,7 @@
       ],
       "earliest": "2026-11-05",
       "tokens": 2,
-      "chains": 9,
+      "chains": 10,
       "issuer_halted": []
     },
     {
@@ -1048,8 +1052,8 @@
         }
       ],
       "earliest": "2026-10-27",
-      "tokens": 8,
-      "chains": 12,
+      "tokens": 9,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -1068,8 +1072,8 @@
         }
       ],
       "earliest": "2026-11-04",
-      "tokens": 4,
-      "chains": 11,
+      "tokens": 5,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -1089,7 +1093,7 @@
       ],
       "earliest": "2026-11-02",
       "tokens": 4,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -1148,7 +1152,7 @@
         }
       ],
       "earliest": "2026-11-02",
-      "tokens": 11,
+      "tokens": 12,
       "chains": 16,
       "issuer_halted": []
     },
@@ -1169,7 +1173,7 @@
       ],
       "earliest": "2026-11-04",
       "tokens": 5,
-      "chains": 11,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -1189,7 +1193,7 @@
       ],
       "earliest": "2026-10-28",
       "tokens": 2,
-      "chains": 10,
+      "chains": 11,
       "issuer_halted": []
     },
     {
@@ -1209,7 +1213,7 @@
       ],
       "earliest": "2026-10-27",
       "tokens": 4,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -1229,7 +1233,7 @@
       ],
       "earliest": "2026-11-03",
       "tokens": 4,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": [
         "hdon"
       ]
@@ -1251,7 +1255,7 @@
       ],
       "earliest": "2026-10-15",
       "tokens": 4,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -1271,7 +1275,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 5,
-      "chains": 10,
+      "chains": 11,
       "issuer_halted": []
     },
     {
@@ -1310,7 +1314,7 @@
         }
       ],
       "earliest": "2026-10-28",
-      "tokens": 4,
+      "tokens": 5,
       "chains": 12,
       "issuer_halted": []
     },
@@ -1350,8 +1354,8 @@
         }
       ],
       "earliest": "2026-10-19",
-      "tokens": 6,
-      "chains": 12,
+      "tokens": 7,
+      "chains": 13,
       "issuer_halted": []
     }
   ]
