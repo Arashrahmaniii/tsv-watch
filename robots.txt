@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arashrahmaniii.github.io/tsv-watch/sitemap.xml
