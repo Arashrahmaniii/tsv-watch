@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T12:19:35Z",
+  "generated_at": "2026-12-20T12:36:50Z",
   "newest_notice": "2026-12-10",
-  "token_date": "2026-12-20T12:20:27Z",
+  "token_date": "2026-12-20T12:37:43Z",
   "companies": [
     {
       "company": "The Goldman Sachs Group, Inc.",
@@ -913,7 +913,7 @@
         }
       ],
       "earliest": "2026-11-05",
-      "tokens": 12,
+      "tokens": 11,
       "chains": 13,
       "issuer_halted": []
     },
