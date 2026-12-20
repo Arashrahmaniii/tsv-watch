@@ -1,4 +1,4 @@
-# TSV Watch: issuer objections to tokenized trading
+# TSV Watch · Tokenized stock monitor
 
 Venue notices name issuers and funds that object to tokenized trading. Check the first
 and latest source notices for each venue. Dates refer to the notices, not receipt dates.
@@ -8,12 +8,15 @@ and latest source notices for each venue. Dates refer to the notices, not receip
   named.json (securities named without a recorded objection at that venue) and venues.json.
 - market.json contains the dated public token counts, split checks and calendar source.
   If a provider is unavailable, the previous signed snapshot keeps its original dates.
-- Subscribe to feed.xml for newly observed objections and notices.
+- Subscribe to feed.xml for venue changes or alerts.xml for the wider monitoring feed.
+- feeds.json lists the path and SHA-256 digest for each individual ticker feed. For example,
+  subscribe to https://arashrahmaniii.github.io/tsv-watch/stocks/A/watch-AAPL.xml in any RSS reader.
+- watch.json includes the matched issuer directory, source timestamps, provider status flags,
+  covered SEC filings and event history. Treat missing data as unknown. Calendar coverage varies.
+  A provider flag refers to that product only. The site does not provide trading clearance.
 - generated_at records the source check in UTC. token_date dates the separate token snapshot.
 - verify/ contains the Ed25519 signature over the exact manifest.json bytes and the public key.
   Check each file against its SHA-256 digest. HTML notice hashes cover extracted text.
-  The original key signed verify/cloud-key.json. Verify cloud-key.sig with original_public_key.pem
-  and compare the certified SHA-256 fingerprint with the current public_key.pem.
   The signature authenticates the data files. Source notices establish the facts.
 
 The original public key signs the exact bytes of verify/cloud-key.json in verify/cloud-key.sig.

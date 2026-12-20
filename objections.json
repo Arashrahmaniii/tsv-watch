@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T12:36:50Z",
+  "generated_at": "2026-12-20T14:55:14Z",
   "newest_notice": "2026-12-10",
-  "token_date": "2026-12-20T12:37:43Z",
+  "token_date": "2026-12-20T14:57:41Z",
   "companies": [
     {
       "company": "The Goldman Sachs Group, Inc.",
@@ -34,9 +34,7 @@
       "earliest": "2026-10-19",
       "tokens": 5,
       "chains": 12,
-      "issuer_halted": [
-        "gson"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Adobe Inc.",
@@ -59,9 +57,7 @@
       "earliest": "2026-10-27",
       "tokens": 7,
       "chains": 13,
-      "issuer_halted": [
-        "adbeon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Advanced Micro Devices, Inc.",
@@ -108,9 +104,7 @@
       "earliest": "2026-10-19",
       "tokens": 15,
       "chains": 16,
-      "issuer_halted": [
-        "googon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Amazon.com, Inc.",
@@ -179,9 +173,7 @@
       "earliest": "2026-10-08",
       "tokens": 5,
       "chains": 12,
-      "issuer_halted": [
-        "apldon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Applied Materials, Inc.",
@@ -204,9 +196,7 @@
       "earliest": "2026-10-27",
       "tokens": 5,
       "chains": 11,
-      "issuer_halted": [
-        "amaton"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Applied Optoelectronics, Inc.",
@@ -229,9 +219,7 @@
       "earliest": "2026-10-15",
       "tokens": 6,
       "chains": 13,
-      "issuer_halted": [
-        "aaoion"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "AppLovin Corporation",
@@ -254,9 +242,7 @@
       "earliest": "2026-10-08",
       "tokens": 5,
       "chains": 12,
-      "issuer_halted": [
-        "appon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Arcos Dorados Holdings Inc.",
@@ -325,9 +311,7 @@
       "earliest": "2026-10-30",
       "tokens": 6,
       "chains": 13,
-      "issuer_halted": [
-        "beon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Broadcom Inc.",
@@ -396,9 +380,7 @@
       "earliest": "2026-10-19",
       "tokens": 3,
       "chains": 11,
-      "issuer_halted": [
-        "caton"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Cerebras Systems Inc.",
@@ -421,9 +403,7 @@
       "earliest": "2026-10-04",
       "tokens": 5,
       "chains": 12,
-      "issuer_halted": [
-        "cbrson"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Cisco Systems, Inc.",
@@ -446,9 +426,7 @@
       "earliest": "2026-10-23",
       "tokens": 6,
       "chains": 13,
-      "issuer_halted": [
-        "cscoon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "CoreWeave, Inc.",
@@ -471,9 +449,7 @@
       "earliest": "2026-10-15",
       "tokens": 6,
       "chains": 13,
-      "issuer_halted": [
-        "crwvon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Corning Incorporated",
@@ -519,9 +495,7 @@
       "earliest": "2026-10-30",
       "tokens": 6,
       "chains": 13,
-      "issuer_halted": [
-        "coston"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "CrowdStrike Holdings, Inc.",
@@ -544,9 +518,7 @@
       "earliest": "2026-10-30",
       "tokens": 5,
       "chains": 12,
-      "issuer_halted": [
-        "crwdon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Dell Technologies Inc.",
@@ -569,9 +541,7 @@
       "earliest": "2026-10-27",
       "tokens": 6,
       "chains": 11,
-      "issuer_halted": [
-        "dellon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Eli Lilly and Company",
@@ -594,9 +564,7 @@
       "earliest": "2026-10-28",
       "tokens": 8,
       "chains": 13,
-      "issuer_halted": [
-        "llyon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "GE Vernova Inc.",
@@ -619,9 +587,7 @@
       "earliest": "2026-11-03",
       "tokens": 6,
       "chains": 11,
-      "issuer_halted": [
-        "gevon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Hewlett Packard Enterprise Company",
@@ -644,9 +610,7 @@
       "earliest": "2026-10-30",
       "tokens": 5,
       "chains": 12,
-      "issuer_halted": [
-        "hpeon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Intel Corporation",
@@ -692,9 +656,7 @@
       "earliest": "2026-10-26",
       "tokens": 6,
       "chains": 13,
-      "issuer_halted": [
-        "ibmon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Intuit Inc.",
@@ -717,9 +679,7 @@
       "earliest": "2026-10-23",
       "tokens": 4,
       "chains": 12,
-      "issuer_halted": [
-        "intuon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "IonQ, Inc.",
@@ -742,9 +702,7 @@
       "earliest": "2026-10-26",
       "tokens": 6,
       "chains": 13,
-      "issuer_halted": [
-        "ionqon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "IREN Limited",
@@ -767,9 +725,7 @@
       "earliest": "2026-10-30",
       "tokens": 5,
       "chains": 7,
-      "issuer_halted": [
-        "irenon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "JPMorgan Chase & Co.",
@@ -792,9 +748,7 @@
       "earliest": "2026-10-27",
       "tokens": 6,
       "chains": 13,
-      "issuer_halted": [
-        "jpmon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "KLA Corporation",
@@ -817,9 +771,7 @@
       "earliest": "2026-11-05",
       "tokens": 4,
       "chains": 10,
-      "issuer_halted": [
-        "klacon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Lam Research Corporation",
@@ -842,9 +794,7 @@
       "earliest": "2026-11-02",
       "tokens": 4,
       "chains": 11,
-      "issuer_halted": [
-        "lrcxon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Marvell Technology, Inc.",
@@ -890,9 +840,7 @@
       "earliest": "2026-10-19",
       "tokens": 7,
       "chains": 12,
-      "issuer_halted": [
-        "mcdon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Meta Platforms, Inc.",
@@ -913,7 +861,7 @@
         }
       ],
       "earliest": "2026-11-05",
-      "tokens": 11,
+      "tokens": 12,
       "chains": 13,
       "issuer_halted": []
     },
@@ -986,9 +934,7 @@
       "earliest": "2026-10-23",
       "tokens": 8,
       "chains": 13,
-      "issuer_halted": [
-        "mrnaon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Nebius Group N.V.",
@@ -1011,9 +957,7 @@
       "earliest": "2026-11-04",
       "tokens": 5,
       "chains": 8,
-      "issuer_halted": [
-        "nbison"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Netflix, Inc.",
@@ -1036,9 +980,7 @@
       "earliest": "2026-11-02",
       "tokens": 8,
       "chains": 13,
-      "issuer_halted": [
-        "nflxon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "NIKE, Inc.",
@@ -1061,9 +1003,7 @@
       "earliest": "2026-10-30",
       "tokens": 6,
       "chains": 12,
-      "issuer_halted": [
-        "nkeon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "NVIDIA Corporation",
@@ -1132,9 +1072,7 @@
       "earliest": "2026-11-05",
       "tokens": 10,
       "chains": 13,
-      "issuer_halted": [
-        "pltron"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Palo Alto Networks, Inc.",
@@ -1157,9 +1095,7 @@
       "earliest": "2026-10-30",
       "tokens": 4,
       "chains": 12,
-      "issuer_halted": [
-        "panwon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Qualcomm Incorporated",
@@ -1182,9 +1118,7 @@
       "earliest": "2026-10-19",
       "tokens": 5,
       "chains": 12,
-      "issuer_halted": [
-        "qcomon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Reddit, Inc.",
@@ -1207,9 +1141,7 @@
       "earliest": "2026-10-30",
       "tokens": 7,
       "chains": 13,
-      "issuer_halted": [
-        "rddton"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Rocket Lab Corporation",
@@ -1232,9 +1164,7 @@
       "earliest": "2026-10-08",
       "tokens": 9,
       "chains": 13,
-      "issuer_halted": [
-        "rklbon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Roundhill Memory ETF",
@@ -1280,9 +1210,7 @@
       "earliest": "2026-11-05",
       "tokens": 2,
       "chains": 10,
-      "issuer_halted": [
-        "spgion"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Sandisk Corporation",
@@ -1328,9 +1256,7 @@
       "earliest": "2026-11-04",
       "tokens": 6,
       "chains": 13,
-      "issuer_halted": [
-        "nowon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "SoFi Technologies, Inc.",
@@ -1353,9 +1279,7 @@
       "earliest": "2026-11-02",
       "tokens": 4,
       "chains": 12,
-      "issuer_halted": [
-        "sofion"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Space Exploration Technologies Corp.",
@@ -1401,9 +1325,7 @@
       "earliest": "2026-11-05",
       "tokens": 6,
       "chains": 11,
-      "issuer_halted": [
-        "smcion"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Tesla, Inc.",
@@ -1449,9 +1371,7 @@
       "earliest": "2026-11-04",
       "tokens": 5,
       "chains": 13,
-      "issuer_halted": [
-        "baon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "The Cigna Group",
@@ -1497,9 +1417,7 @@
       "earliest": "2026-10-27",
       "tokens": 7,
       "chains": 13,
-      "issuer_halted": [
-        "koon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "The Home Depot, Inc.",
@@ -1522,9 +1440,7 @@
       "earliest": "2026-11-03",
       "tokens": 4,
       "chains": 12,
-      "issuer_halted": [
-        "hdon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "UnitedHealth Group Incorporated",
@@ -1547,9 +1463,7 @@
       "earliest": "2026-10-15",
       "tokens": 4,
       "chains": 12,
-      "issuer_halted": [
-        "unhon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "USA Rare Earth, Inc.",
@@ -1572,9 +1486,7 @@
       "earliest": "2026-10-30",
       "tokens": 5,
       "chains": 11,
-      "issuer_halted": [
-        "usaron"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Verizon Communications Inc.",
@@ -1597,9 +1509,7 @@
       "earliest": "2026-10-15",
       "tokens": 3,
       "chains": 11,
-      "issuer_halted": [
-        "vzon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Walmart Inc.",
@@ -1622,9 +1532,7 @@
       "earliest": "2026-10-28",
       "tokens": 5,
       "chains": 12,
-      "issuer_halted": [
-        "wmton"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Wells Fargo & Company",
@@ -1647,9 +1555,7 @@
       "earliest": "2026-10-23",
       "tokens": 3,
       "chains": 11,
-      "issuer_halted": [
-        "wfcon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Western Digital Corporation",
@@ -1672,9 +1578,7 @@
       "earliest": "2026-10-19",
       "tokens": 7,
       "chains": 13,
-      "issuer_halted": [
-        "wdcon"
-      ]
+      "issuer_halted": []
     }
   ]
 }

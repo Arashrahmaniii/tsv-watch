@@ -1,6 +1,6 @@
 {
-  "token_date": "2026-12-20T12:37:43Z",
-  "split_date": "2026-12-20T12:37:43Z",
+  "token_date": "2026-12-20T14:57:41Z",
+  "split_date": "2026-12-20T14:57:41Z",
   "split_calendar": {
     "name": "Stock Analysis",
     "through": "2026-12-22",
@@ -220,9 +220,7 @@
     "NBIS": {
       "live_tokens": 5,
       "live_chains": 8,
-      "issuer_halted": [
-        "nbison"
-      ]
+      "issuer_halted": []
     },
     "INTC": {
       "live_tokens": 10,
@@ -250,7 +248,7 @@
       "issuer_halted": []
     },
     "META": {
-      "live_tokens": 11,
+      "live_tokens": 12,
       "live_chains": 13,
       "issuer_halted": []
     },
@@ -262,16 +260,12 @@
     "SOFI": {
       "live_tokens": 4,
       "live_chains": 12,
-      "issuer_halted": [
-        "sofion"
-      ]
+      "issuer_halted": []
     },
     "HOOD": {
       "live_tokens": 8,
       "live_chains": 13,
-      "issuer_halted": [
-        "hoodon"
-      ]
+      "issuer_halted": []
     },
     "ORCL": {
       "live_tokens": 7,
@@ -298,58 +292,42 @@
     "AAOI": {
       "live_tokens": 6,
       "live_chains": 13,
-      "issuer_halted": [
-        "aaoion"
-      ]
+      "issuer_halted": []
     },
     "GOOG": {
       "live_tokens": 2,
       "live_chains": 5,
-      "issuer_halted": [
-        "googon"
-      ]
+      "issuer_halted": []
     },
     "IREN": {
       "live_tokens": 5,
       "live_chains": 7,
-      "issuer_halted": [
-        "irenon"
-      ]
+      "issuer_halted": []
     },
     "CBRS": {
       "live_tokens": 5,
       "live_chains": 12,
-      "issuer_halted": [
-        "cbrson"
-      ]
+      "issuer_halted": []
     },
     "MRNA": {
       "live_tokens": 8,
       "live_chains": 13,
-      "issuer_halted": [
-        "mrnaon"
-      ]
+      "issuer_halted": []
     },
     "CSCO": {
       "live_tokens": 6,
       "live_chains": 13,
-      "issuer_halted": [
-        "cscoon"
-      ]
+      "issuer_halted": []
     },
     "PLTR": {
       "live_tokens": 10,
       "live_chains": 13,
-      "issuer_halted": [
-        "pltron"
-      ]
+      "issuer_halted": []
     },
     "IBM": {
       "live_tokens": 6,
       "live_chains": 13,
-      "issuer_halted": [
-        "ibmon"
-      ]
+      "issuer_halted": []
     },
     "ARM": {
       "live_tokens": 7,
@@ -359,72 +337,52 @@
     "CRWV": {
       "live_tokens": 6,
       "live_chains": 13,
-      "issuer_halted": [
-        "crwvon"
-      ]
+      "issuer_halted": []
     },
     "QCOM": {
       "live_tokens": 5,
       "live_chains": 12,
-      "issuer_halted": [
-        "qcomon"
-      ]
+      "issuer_halted": []
     },
     "NFLX": {
       "live_tokens": 8,
       "live_chains": 13,
-      "issuer_halted": [
-        "nflxon"
-      ]
+      "issuer_halted": []
     },
     "WDC": {
       "live_tokens": 7,
       "live_chains": 13,
-      "issuer_halted": [
-        "wdcon"
-      ]
+      "issuer_halted": []
     },
     "SMCI": {
       "live_tokens": 6,
       "live_chains": 11,
-      "issuer_halted": [
-        "smcion"
-      ]
+      "issuer_halted": []
     },
     "BE": {
       "live_tokens": 6,
       "live_chains": 13,
-      "issuer_halted": [
-        "beon"
-      ]
+      "issuer_halted": []
     },
     "RKLB": {
       "live_tokens": 9,
       "live_chains": 13,
-      "issuer_halted": [
-        "rklbon"
-      ]
+      "issuer_halted": []
     },
     "PANW": {
       "live_tokens": 4,
       "live_chains": 12,
-      "issuer_halted": [
-        "panwon"
-      ]
+      "issuer_halted": []
     },
     "GEV": {
       "live_tokens": 6,
       "live_chains": 11,
-      "issuer_halted": [
-        "gevon"
-      ]
+      "issuer_halted": []
     },
     "MCD": {
       "live_tokens": 7,
       "live_chains": 12,
-      "issuer_halted": [
-        "mcdon"
-      ]
+      "issuer_halted": []
     },
     "GLW": {
       "live_tokens": 5,
@@ -434,135 +392,97 @@
     "AMAT": {
       "live_tokens": 5,
       "live_chains": 11,
-      "issuer_halted": [
-        "amaton"
-      ]
+      "issuer_halted": []
     },
     "COST": {
       "live_tokens": 6,
       "live_chains": 13,
-      "issuer_halted": [
-        "coston"
-      ]
+      "issuer_halted": []
     },
     "APP": {
       "live_tokens": 5,
       "live_chains": 12,
-      "issuer_halted": [
-        "appon"
-      ]
+      "issuer_halted": []
     },
     "WFC": {
       "live_tokens": 3,
       "live_chains": 11,
-      "issuer_halted": [
-        "wfcon"
-      ]
-    },
-    "KO": {
-      "live_tokens": 7,
-      "live_chains": 13,
-      "issuer_halted": [
-        "koon"
-      ]
+      "issuer_halted": []
     },
     "RDDT": {
       "live_tokens": 7,
       "live_chains": 13,
-      "issuer_halted": [
-        "rddton"
-      ]
+      "issuer_halted": []
+    },
+    "KO": {
+      "live_tokens": 7,
+      "live_chains": 13,
+      "issuer_halted": []
     },
     "LLY": {
       "live_tokens": 8,
       "live_chains": 13,
-      "issuer_halted": [
-        "llyon"
-      ]
+      "issuer_halted": []
     },
     "UNH": {
       "live_tokens": 4,
       "live_chains": 12,
-      "issuer_halted": [
-        "unhon"
-      ]
+      "issuer_halted": []
     },
     "CRWD": {
       "live_tokens": 5,
       "live_chains": 12,
-      "issuer_halted": [
-        "crwdon"
-      ]
+      "issuer_halted": []
     },
     "SPGI": {
       "live_tokens": 2,
       "live_chains": 10,
-      "issuer_halted": [
-        "spgion"
-      ]
+      "issuer_halted": []
     },
     "BA": {
       "live_tokens": 5,
       "live_chains": 13,
-      "issuer_halted": [
-        "baon"
-      ]
+      "issuer_halted": []
     },
     "NOW": {
       "live_tokens": 6,
       "live_chains": 13,
-      "issuer_halted": [
-        "nowon"
-      ]
+      "issuer_halted": []
     },
     "NKE": {
       "live_tokens": 6,
       "live_chains": 12,
-      "issuer_halted": [
-        "nkeon"
-      ]
+      "issuer_halted": []
     },
     "DELL": {
       "live_tokens": 6,
       "live_chains": 11,
-      "issuer_halted": [
-        "dellon"
-      ]
+      "issuer_halted": []
     },
     "LRCX": {
       "live_tokens": 4,
       "live_chains": 11,
-      "issuer_halted": [
-        "lrcxon"
-      ]
+      "issuer_halted": []
     },
     "GS": {
       "live_tokens": 5,
       "live_chains": 12,
-      "issuer_halted": [
-        "gson"
-      ]
+      "issuer_halted": []
     },
     "USAR": {
       "live_tokens": 5,
       "live_chains": 11,
-      "issuer_halted": [
-        "usaron"
-      ]
+      "issuer_halted": []
     },
     "ADBE": {
       "live_tokens": 7,
       "live_chains": 13,
-      "issuer_halted": [
-        "adbeon"
-      ]
+      "issuer_halted": []
     },
     "INTU": {
       "live_tokens": 4,
       "live_chains": 12,
-      "issuer_halted": [
-        "intuon"
-      ]
+      "issuer_halted": []
     },
     "FWDI": {
       "live_tokens": 4,
@@ -572,72 +492,52 @@
     "KLAC": {
       "live_tokens": 4,
       "live_chains": 10,
-      "issuer_halted": [
-        "klacon"
-      ]
+      "issuer_halted": []
     },
     "JPM": {
       "live_tokens": 6,
       "live_chains": 13,
-      "issuer_halted": [
-        "jpmon"
-      ]
+      "issuer_halted": []
     },
     "BTGO": {
       "live_tokens": 4,
       "live_chains": 11,
-      "issuer_halted": [
-        "btgoon"
-      ]
+      "issuer_halted": []
     },
     "IONQ": {
       "live_tokens": 6,
       "live_chains": 13,
-      "issuer_halted": [
-        "ionqon"
-      ]
+      "issuer_halted": []
     },
     "HPE": {
       "live_tokens": 5,
       "live_chains": 12,
-      "issuer_halted": [
-        "hpeon"
-      ]
+      "issuer_halted": []
     },
     "GLXY": {
       "live_tokens": 5,
       "live_chains": 13,
-      "issuer_halted": [
-        "glxyon"
-      ]
+      "issuer_halted": []
     },
     "WMT": {
       "live_tokens": 5,
       "live_chains": 12,
-      "issuer_halted": [
-        "wmton"
-      ]
+      "issuer_halted": []
     },
     "APLD": {
       "live_tokens": 5,
       "live_chains": 12,
-      "issuer_halted": [
-        "apldon"
-      ]
+      "issuer_halted": []
     },
     "HD": {
       "live_tokens": 4,
       "live_chains": 12,
-      "issuer_halted": [
-        "hdon"
-      ]
+      "issuer_halted": []
     },
     "CAT": {
       "live_tokens": 3,
       "live_chains": 11,
-      "issuer_halted": [
-        "caton"
-      ]
+      "issuer_halted": []
     },
     "CCL": {
       "live_tokens": 3,
@@ -647,16 +547,12 @@
     "VZ": {
       "live_tokens": 3,
       "live_chains": 11,
-      "issuer_halted": [
-        "vzon"
-      ]
+      "issuer_halted": []
     },
     "EXOD": {
       "live_tokens": 3,
       "live_chains": 5,
-      "issuer_halted": [
-        "exodon"
-      ]
+      "issuer_halted": []
     },
     "CI": {
       "live_tokens": 2,
@@ -668,11 +564,11 @@
       "live_chains": 12,
       "issuer_halted": []
     },
-    "CNTN": {
+    "ARCO": {
       "live_tokens": 0,
       "live_chains": 0
     },
-    "ARCO": {
+    "CNTN": {
       "live_tokens": 0,
       "live_chains": 0
     }
