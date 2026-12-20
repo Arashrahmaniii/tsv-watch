@@ -4,14 +4,15 @@
     "feed.xml": "6945aedf5ce0986e02e92c489dbd5446dae9e35a4bb76d68b3b77f8fd6f2472a",
     "feeds.json": "6537176ad9850d035265c96f8b4d0316c9561eafd4eb99dca1f86e9d56048799",
     "market.json": "95da1d5010426b9343bb2427ca7799981e99ab111a23a1206a43f4b2d2791898",
-    "named.json": "40cd271cfebeb2b4b579bab76fcab8dac2326e9be3a471981474b094cf124988",
+    "named.json": "e06d7fb0731ed5451931d1920095870676de6286dbda03772df3a86857d404c1",
     "objections.csv": "854dcd1425090d67e83becfe2f82a898780175cb425f4470baa6f24b752deb6f",
-    "objections.json": "63de13d1220c34dd68463d6ae2e443fd178b9764441e355e7d917e741f7ef7f4",
+    "objections.json": "b4f8fda66931f4fae2fcc9812990a844376e1725f78af80223e151eaab6e766a",
+    "team-sample.csv": "633a044058c94bb55ab1ed2657e7dce186f60dbe9808d09e2d493dda24b66b01",
     "venues.json": "67cd52892cb33fed62f67da5b7a1498408940ce64c2b0b991d65d97e711a3316",
-    "watch.json": "26414606b6cec7b24de5f55c17f9f5fbb88e2de8999244fdf518b8fabfccba13"
+    "watch.json": "50cd7057b6bef49eb88dd9bf4a15760f1039bafe93e7b2b8731237cdd84c9a89"
   },
-  "previous_manifest_sha256": "121c55737e395225119e1cd218b3c31acd29d9593f9e57e84e5378ab7aadc5a5",
+  "previous_manifest_sha256": "738895b6fdc3a658b24f0786e699bc4395ab2fe70cf905f3c54edc5879a170ce",
   "public_key_sha256": "e70a0609dfb2caf1e023f979b40b2e5e9d5528c648b0b4dd68df377d46f257d9",
   "schema": 1,
-  "signed_at": "2026-12-20T22:45:30+00:00"
+  "signed_at": "2026-12-20T23:14:46+00:00"
 }
