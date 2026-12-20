@@ -12,5 +12,9 @@ and latest source notices for each venue. Dates refer to the notices, not receip
   Check each file against its SHA-256 digest. HTML notice hashes cover extracted text.
   The signature authenticates the data files. Source notices establish the facts.
 
+The original public key signs the exact bytes of verify/cloud-key.json in verify/cloud-key.sig.
+The record identifies the authorized cloud signing key. The original key is preserved in
+verify/original_public_key.pem and in the site history before the transition.
+
 Data licence — CC BY 4.0. Cite TSV Watch, “Issuer objections to tokenized trading”, https://arashrahmaniii.github.io/tsv-watch/
 Contact arashrahmaniii696@gmail.com

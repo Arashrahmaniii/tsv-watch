@@ -1,0 +1,8 @@
+{
+  "authorized_at": "2026-12-20T08:31:19Z",
+  "cloud_public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAKp9IXgfuLglzUAMHFL+irI/s1q5OuE8KLa68TNjy3bE=\n-----END PUBLIC KEY-----\n",
+  "cloud_public_key_sha256": "e70a0609dfb2caf1e023f979b40b2e5e9d5528c648b0b4dd68df377d46f257d9",
+  "previous_public_key_sha256": "908b89f53e857610a1b073d2ee85bd65bd5592ea53b75edaa582a764d69052eb",
+  "purpose": "TSV Watch cloud release signing",
+  "site": "https://arashrahmaniii.github.io/tsv-watch/"
+}

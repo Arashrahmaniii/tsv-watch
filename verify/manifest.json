@@ -1,13 +1,13 @@
 {
   "files": {
     "feed.xml": "de830e280d0b9fac2c4adef07015a27a173296d7dc4b363a9757e2aa35941030",
-    "named.json": "248d039b835320963e32fc5e6dcc578780e97194de0640f8752d4060265982a8",
+    "named.json": "3eca5f4ed4e4ed5eb794770e4901038dd61ae31951e9a347d36241c27d7bfe46",
     "objections.csv": "42e2506e7d78784a47f21983e8f507c822a6f8af8284599a2159cd825d7d19d7",
-    "objections.json": "52502e6d5eb0e8b5b4a04a4c46aa51d8808d4ed28a6f9c80adac0795693e5187",
+    "objections.json": "465c5259211233fef74c42a02cf363f7ff67a769a90274467a3917abbbe6bbea",
     "venues.json": "7f36c54177ff0ac0971b71525b3441fbc5962f4e792e3c97ebbfab7823557431"
   },
-  "previous_manifest_sha256": "592715fa4661406e7776e1d1b2c527a82912d8b18e8ccec8bee277d9eb4f38c2",
+  "previous_manifest_sha256": "a9ef9c243fe3b5c0efa485dbabcd371fcdad66a63dbe3d71a8318564ad70f952",
   "public_key_sha256": "908b89f53e857610a1b073d2ee85bd65bd5592ea53b75edaa582a764d69052eb",
   "schema": 1,
-  "signed_at": "2026-12-20T08:15:04+00:00"
+  "signed_at": "2026-12-20T08:31:54+00:00"
 }
