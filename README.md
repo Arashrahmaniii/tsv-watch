@@ -1,19 +1,16 @@
 # TSV Watch: issuer objections to tokenized trading
 
-The SEC's temporary Innovation Exemption (Release No. 34-106402, September 17, 2026) lets
-Tokenized Securities Venues trade tokenized US stocks after notifying the issuer, who may object
-within 30 days of receiving the notice. Each venue lists objections in its own public notice.
-This repository is the combined list, rebuilt daily from every venue's notice.
+Venue notices name issuers and funds that object to tokenized trading. Check the first
+and latest source notices for each venue. Dates refer to the notices, not receipt dates.
 
-- Site: https://arashrahmaniii.github.io/tsv-watch/
-- Data: `objections.csv`, `objections.json`, `venues.json`, RSS `feed.xml`
-- Each row links to the venue notice that first lists the objection; every notice version is
-  identified by its SHA-256 hash.
-- `verify/` holds an Ed25519-signed manifest of the data files. A valid signature proves the files
-  are unchanged since signing, not that the facts are correct; check them against the linked notices.
+- Search or save tickers at https://arashrahmaniii.github.io/tsv-watch/
+- Download objections.csv (one row per issuer and venue), objections.json (grouped by issuer),
+  named.json (securities named without a recorded objection at that venue) and venues.json.
+- Subscribe to feed.xml for newly observed objections and notices.
+- generated_at records the source check in UTC. token_date dates the separate token snapshot.
+- verify/ contains the Ed25519 signature over the exact manifest.json bytes and the public key.
+  Check each file against its SHA-256 digest. HTML notice hashes cover extracted text.
+  The signature authenticates the data files. Source notices establish the facts.
 
-Facts only. Inclusion on the SEC's venue list is not an approval. Receipt dates of Issuer Notices are
-not public, so no objection deadlines are calculated. Not legal or investment advice.
-
-Data licence: CC BY 4.0. Cite as: TSV Watch, "Issuer objections to tokenized trading", https://arashrahmaniii.github.io/tsv-watch/
-Contact: arashrahmaniii696@gmail.com
+Data licence — CC BY 4.0. Cite TSV Watch, “Issuer objections to tokenized trading”, https://arashrahmaniii.github.io/tsv-watch/
+Contact arashrahmaniii696@gmail.com

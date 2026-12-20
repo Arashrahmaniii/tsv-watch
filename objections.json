@@ -1,6 +1,7 @@
 {
-  "generated_at": "2026-11-12T21:53:53Z",
-  "newest_notice": "2026-11-09",
+  "generated_at": "2026-12-20T07:57:07Z",
+  "newest_notice": "2026-12-10",
+  "token_date": "2026-12-20T08:13:53Z",
   "companies": [
     {
       "company": "The Goldman Sachs Group, Inc.",
@@ -14,20 +15,28 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-19",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.19.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.19.pdf",
+          "source_sha256": "9010b1d530a9b696f958b6612f91f10bfcae9f9ddbd3f0b7c817d96490e7702e",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         },
         {
           "venue": "perpetuals",
           "venue_name": "Perpetuals.com",
           "first_listed": "2026-10-27",
           "in_latest_notice": true,
-          "source": "https://tsv.perpetuals.com/20261027-Perpetuals-com-Group-TSV-Exemption-Notice.pdf"
+          "source": "https://tsv.perpetuals.com/20261027-Perpetuals-com-Group-TSV-Exemption-Notice.pdf",
+          "source_sha256": "5f68fab8d8ca7316f1be1eefac8088260fc0bb8af9a6a5a190655f6407e1f8fa",
+          "latest_date": "2026-10-27",
+          "latest_url": "https://tsv.perpetuals.com/20261027-Perpetuals-com-Group-TSV-Exemption-Notice.pdf"
         }
       ],
       "earliest": "2026-10-19",
       "tokens": 5,
       "chains": 12,
-      "issuer_halted": []
+      "issuer_halted": [
+        "gson"
+      ]
     },
     {
       "company": "Adobe Inc.",
@@ -41,13 +50,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-27",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.27.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.27.pdf",
+          "source_sha256": "8baa0cbaf9896de0a74deba8b3a03fdebe6e3614548dda995014c5a4ff2ec466",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-27",
-      "tokens": 6,
+      "tokens": 7,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "adbeon"
+      ]
     },
     {
       "company": "Advanced Micro Devices, Inc.",
@@ -61,7 +75,10 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-27",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.27.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.27.pdf",
+          "source_sha256": "8baa0cbaf9896de0a74deba8b3a03fdebe6e3614548dda995014c5a4ff2ec466",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-27",
@@ -82,13 +99,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-19",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.19.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.19.pdf",
+          "source_sha256": "9010b1d530a9b696f958b6612f91f10bfcae9f9ddbd3f0b7c817d96490e7702e",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-19",
-      "tokens": 14,
+      "tokens": 15,
       "chains": 16,
-      "issuer_halted": []
+      "issuer_halted": [
+        "googon"
+      ]
     },
     {
       "company": "Amazon.com, Inc.",
@@ -102,11 +124,14 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-02",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.02.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.02.pdf",
+          "source_sha256": "c21e2cfd74f46d827da9eacd2407d49c20255a8ac4d88e1ec831ae36f4a026f5",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-02",
-      "tokens": 9,
+      "tokens": 11,
       "chains": 13,
       "issuer_halted": []
     },
@@ -122,11 +147,14 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-03",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.03.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.03.pdf",
+          "source_sha256": "39ccfb6c47b82c48072561349ca4fe271fca0729dd7b918d4d211c8be039a697",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-03",
-      "tokens": 11,
+      "tokens": 12,
       "chains": 13,
       "issuer_halted": []
     },
@@ -142,13 +170,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-08",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/files/2610/BF2EE6B20824F14D.pdf"
+          "source": "https://www.okx.com/cdn/assets/files/2610/BF2EE6B20824F14D.pdf",
+          "source_sha256": "3ff433ecb1517053282d191c234fdb0677df23ac9e833d4fc56b0f22b19f7362",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-08",
       "tokens": 5,
       "chains": 12,
-      "issuer_halted": []
+      "issuer_halted": [
+        "apldon"
+      ]
     },
     {
       "company": "Applied Materials, Inc.",
@@ -162,13 +195,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-27",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.27.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.27.pdf",
+          "source_sha256": "8baa0cbaf9896de0a74deba8b3a03fdebe6e3614548dda995014c5a4ff2ec466",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-27",
       "tokens": 5,
       "chains": 11,
-      "issuer_halted": []
+      "issuer_halted": [
+        "amaton"
+      ]
     },
     {
       "company": "Applied Optoelectronics, Inc.",
@@ -182,13 +220,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-15",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/files/2610/F085D8D65135AB9C.pdf"
+          "source": "https://www.okx.com/cdn/assets/files/2610/F085D8D65135AB9C.pdf",
+          "source_sha256": "90bdaebff3f61eddce1f21f24ccb47fb78371669c8c9077a7e91c894e77c3e4e",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-15",
       "tokens": 6,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "aaoion"
+      ]
     },
     {
       "company": "AppLovin Corporation",
@@ -202,13 +245,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-08",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/files/2610/BF2EE6B20824F14D.pdf"
+          "source": "https://www.okx.com/cdn/assets/files/2610/BF2EE6B20824F14D.pdf",
+          "source_sha256": "3ff433ecb1517053282d191c234fdb0677df23ac9e833d4fc56b0f22b19f7362",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-08",
       "tokens": 5,
       "chains": 12,
-      "issuer_halted": []
+      "issuer_halted": [
+        "appon"
+      ]
     },
     {
       "company": "Arcos Dorados Holdings Inc.",
@@ -222,7 +270,10 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-28",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.28.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.28.pdf",
+          "source_sha256": "97f41f971f26533e9a76ab6ad83c763bf3382fc4acdfa548a6764a42a80b859d",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-28",
@@ -242,7 +293,10 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-23",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.23.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.23.pdf",
+          "source_sha256": "ba260efcd149ce7edc02a97d5e314117040090d21b6b6f71edc67ab0c53d0342",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-23",
@@ -262,13 +316,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-30",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf",
+          "source_sha256": "c09fd91729b530085c969ec13d741d6fa4bf6002cef38668abf25bd1e8a96385",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-30",
       "tokens": 6,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "beon"
+      ]
     },
     {
       "company": "Broadcom Inc.",
@@ -282,7 +341,10 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-15",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/files/2610/F085D8D65135AB9C.pdf"
+          "source": "https://www.okx.com/cdn/assets/files/2610/F085D8D65135AB9C.pdf",
+          "source_sha256": "90bdaebff3f61eddce1f21f24ccb47fb78371669c8c9077a7e91c894e77c3e4e",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-15",
@@ -302,7 +364,10 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-28",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.28.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.28.pdf",
+          "source_sha256": "97f41f971f26533e9a76ab6ad83c763bf3382fc4acdfa548a6764a42a80b859d",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-28",
@@ -322,13 +387,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-19",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.19.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.19.pdf",
+          "source_sha256": "9010b1d530a9b696f958b6612f91f10bfcae9f9ddbd3f0b7c817d96490e7702e",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-19",
       "tokens": 3,
       "chains": 11,
-      "issuer_halted": []
+      "issuer_halted": [
+        "caton"
+      ]
     },
     {
       "company": "Cerebras Systems Inc.",
@@ -342,13 +412,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-04",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/files/2610/885D864537A8DF6D.pdf"
+          "source": "https://www.okx.com/cdn/assets/files/2610/885D864537A8DF6D.pdf",
+          "source_sha256": "e2186a8d3c4bedee7a0ddfa34bb67e5b84da4a966327ca55d7db106b10ebf5d0",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-04",
       "tokens": 5,
       "chains": 12,
-      "issuer_halted": []
+      "issuer_halted": [
+        "cbrson"
+      ]
     },
     {
       "company": "Cisco Systems, Inc.",
@@ -362,13 +437,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-23",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.23.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.23.pdf",
+          "source_sha256": "ba260efcd149ce7edc02a97d5e314117040090d21b6b6f71edc67ab0c53d0342",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-23",
       "tokens": 6,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "cscoon"
+      ]
     },
     {
       "company": "CoreWeave, Inc.",
@@ -382,13 +462,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-15",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/files/2610/F085D8D65135AB9C.pdf"
+          "source": "https://www.okx.com/cdn/assets/files/2610/F085D8D65135AB9C.pdf",
+          "source_sha256": "90bdaebff3f61eddce1f21f24ccb47fb78371669c8c9077a7e91c894e77c3e4e",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-15",
       "tokens": 6,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "crwvon"
+      ]
     },
     {
       "company": "Corning Incorporated",
@@ -402,7 +487,10 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-30",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf",
+          "source_sha256": "c09fd91729b530085c969ec13d741d6fa4bf6002cef38668abf25bd1e8a96385",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-30",
@@ -422,13 +510,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-30",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf",
+          "source_sha256": "c09fd91729b530085c969ec13d741d6fa4bf6002cef38668abf25bd1e8a96385",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-30",
-      "tokens": 5,
+      "tokens": 6,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "coston"
+      ]
     },
     {
       "company": "CrowdStrike Holdings, Inc.",
@@ -442,13 +535,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-30",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf",
+          "source_sha256": "c09fd91729b530085c969ec13d741d6fa4bf6002cef38668abf25bd1e8a96385",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-30",
       "tokens": 5,
       "chains": 12,
-      "issuer_halted": []
+      "issuer_halted": [
+        "crwdon"
+      ]
     },
     {
       "company": "Dell Technologies Inc.",
@@ -462,13 +560,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-27",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.27.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.27.pdf",
+          "source_sha256": "8baa0cbaf9896de0a74deba8b3a03fdebe6e3614548dda995014c5a4ff2ec466",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-27",
       "tokens": 6,
       "chains": 11,
-      "issuer_halted": []
+      "issuer_halted": [
+        "dellon"
+      ]
     },
     {
       "company": "Eli Lilly and Company",
@@ -482,13 +585,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-28",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.28.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.28.pdf",
+          "source_sha256": "97f41f971f26533e9a76ab6ad83c763bf3382fc4acdfa548a6764a42a80b859d",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-28",
       "tokens": 8,
-      "chains": 12,
-      "issuer_halted": []
+      "chains": 13,
+      "issuer_halted": [
+        "llyon"
+      ]
     },
     {
       "company": "GE Vernova Inc.",
@@ -502,13 +610,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-03",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.03.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.03.pdf",
+          "source_sha256": "39ccfb6c47b82c48072561349ca4fe271fca0729dd7b918d4d211c8be039a697",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-03",
       "tokens": 6,
       "chains": 11,
-      "issuer_halted": []
+      "issuer_halted": [
+        "gevon"
+      ]
     },
     {
       "company": "Hewlett Packard Enterprise Company",
@@ -522,7 +635,10 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-30",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf",
+          "source_sha256": "c09fd91729b530085c969ec13d741d6fa4bf6002cef38668abf25bd1e8a96385",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-30",
@@ -544,7 +660,10 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-26",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.26.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.26.pdf",
+          "source_sha256": "52619c04d315ef0a72a324b6409e9bf8521e17005fb2e785c769ae1c635fd355",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-26",
@@ -564,13 +683,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-26",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.26.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.26.pdf",
+          "source_sha256": "52619c04d315ef0a72a324b6409e9bf8521e17005fb2e785c769ae1c635fd355",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-26",
-      "tokens": 7,
+      "tokens": 6,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "ibmon"
+      ]
     },
     {
       "company": "Intuit Inc.",
@@ -584,13 +708,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-23",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.23.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.23.pdf",
+          "source_sha256": "ba260efcd149ce7edc02a97d5e314117040090d21b6b6f71edc67ab0c53d0342",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-23",
       "tokens": 4,
       "chains": 12,
-      "issuer_halted": []
+      "issuer_halted": [
+        "intuon"
+      ]
     },
     {
       "company": "IonQ, Inc.",
@@ -604,13 +733,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-26",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.26.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.26.pdf",
+          "source_sha256": "52619c04d315ef0a72a324b6409e9bf8521e17005fb2e785c769ae1c635fd355",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-26",
       "tokens": 6,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "ionqon"
+      ]
     },
     {
       "company": "IREN Limited",
@@ -624,13 +758,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-30",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf",
+          "source_sha256": "c09fd91729b530085c969ec13d741d6fa4bf6002cef38668abf25bd1e8a96385",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-30",
       "tokens": 5,
       "chains": 7,
-      "issuer_halted": []
+      "issuer_halted": [
+        "irenon"
+      ]
     },
     {
       "company": "JPMorgan Chase & Co.",
@@ -644,13 +783,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-27",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.27.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.27.pdf",
+          "source_sha256": "8baa0cbaf9896de0a74deba8b3a03fdebe6e3614548dda995014c5a4ff2ec466",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-27",
       "tokens": 6,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "jpmon"
+      ]
     },
     {
       "company": "KLA Corporation",
@@ -664,13 +808,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-05",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf",
+          "source_sha256": "52c6754ae3a7aaa6cd769bcbffde769478b14a374d470b9345dddf83f13bec09",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-05",
       "tokens": 4,
       "chains": 10,
-      "issuer_halted": []
+      "issuer_halted": [
+        "klacon"
+      ]
     },
     {
       "company": "Lam Research Corporation",
@@ -684,13 +833,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-02",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.02.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.02.pdf",
+          "source_sha256": "c21e2cfd74f46d827da9eacd2407d49c20255a8ac4d88e1ec831ae36f4a026f5",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-02",
       "tokens": 4,
       "chains": 11,
-      "issuer_halted": []
+      "issuer_halted": [
+        "lrcxon"
+      ]
     },
     {
       "company": "Marvell Technology, Inc.",
@@ -704,11 +858,14 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-23",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.23.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.23.pdf",
+          "source_sha256": "ba260efcd149ce7edc02a97d5e314117040090d21b6b6f71edc67ab0c53d0342",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-23",
-      "tokens": 9,
+      "tokens": 8,
       "chains": 13,
       "issuer_halted": []
     },
@@ -724,13 +881,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-19",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.19.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.19.pdf",
+          "source_sha256": "9010b1d530a9b696f958b6612f91f10bfcae9f9ddbd3f0b7c817d96490e7702e",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-19",
-      "tokens": 5,
+      "tokens": 7,
       "chains": 12,
-      "issuer_halted": []
+      "issuer_halted": [
+        "mcdon"
+      ]
     },
     {
       "company": "Meta Platforms, Inc.",
@@ -744,11 +906,14 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-05",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf",
+          "source_sha256": "52c6754ae3a7aaa6cd769bcbffde769478b14a374d470b9345dddf83f13bec09",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-05",
-      "tokens": 11,
+      "tokens": 12,
       "chains": 13,
       "issuer_halted": []
     },
@@ -764,7 +929,10 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-30",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf",
+          "source_sha256": "c09fd91729b530085c969ec13d741d6fa4bf6002cef38668abf25bd1e8a96385",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-30",
@@ -784,11 +952,14 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-19",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.19.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.19.pdf",
+          "source_sha256": "9010b1d530a9b696f958b6612f91f10bfcae9f9ddbd3f0b7c817d96490e7702e",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-19",
-      "tokens": 11,
+      "tokens": 12,
       "chains": 16,
       "issuer_halted": [
         "bmsft"
@@ -806,13 +977,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-23",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.23.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.23.pdf",
+          "source_sha256": "ba260efcd149ce7edc02a97d5e314117040090d21b6b6f71edc67ab0c53d0342",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-23",
       "tokens": 8,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "mrnaon"
+      ]
     },
     {
       "company": "Nebius Group N.V.",
@@ -826,13 +1002,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-04",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.04.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.04.pdf",
+          "source_sha256": "059d08473a87edb737d0a62ed2611e7e4a3c507353207600fc3147d9fd690e8c",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-04",
       "tokens": 5,
-      "chains": 7,
-      "issuer_halted": []
+      "chains": 8,
+      "issuer_halted": [
+        "nbison"
+      ]
     },
     {
       "company": "Netflix, Inc.",
@@ -846,13 +1027,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-02",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.02.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.02.pdf",
+          "source_sha256": "c21e2cfd74f46d827da9eacd2407d49c20255a8ac4d88e1ec831ae36f4a026f5",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-02",
-      "tokens": 7,
+      "tokens": 8,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "nflxon"
+      ]
     },
     {
       "company": "NIKE, Inc.",
@@ -866,13 +1052,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-30",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf",
+          "source_sha256": "c09fd91729b530085c969ec13d741d6fa4bf6002cef38668abf25bd1e8a96385",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-30",
       "tokens": 6,
       "chains": 12,
-      "issuer_halted": []
+      "issuer_halted": [
+        "nkeon"
+      ]
     },
     {
       "company": "NVIDIA Corporation",
@@ -886,11 +1077,14 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-30",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf",
+          "source_sha256": "c09fd91729b530085c969ec13d741d6fa4bf6002cef38668abf25bd1e8a96385",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-30",
-      "tokens": 13,
+      "tokens": 14,
       "chains": 16,
       "issuer_halted": []
     },
@@ -906,11 +1100,14 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-26",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.26.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.26.pdf",
+          "source_sha256": "52619c04d315ef0a72a324b6409e9bf8521e17005fb2e785c769ae1c635fd355",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-26",
-      "tokens": 8,
+      "tokens": 7,
       "chains": 13,
       "issuer_halted": []
     },
@@ -926,13 +1123,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-05",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf",
+          "source_sha256": "52c6754ae3a7aaa6cd769bcbffde769478b14a374d470b9345dddf83f13bec09",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-05",
-      "tokens": 9,
+      "tokens": 10,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "pltron"
+      ]
     },
     {
       "company": "Palo Alto Networks, Inc.",
@@ -946,13 +1148,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-30",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf",
+          "source_sha256": "c09fd91729b530085c969ec13d741d6fa4bf6002cef38668abf25bd1e8a96385",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-30",
       "tokens": 4,
       "chains": 12,
-      "issuer_halted": []
+      "issuer_halted": [
+        "panwon"
+      ]
     },
     {
       "company": "Qualcomm Incorporated",
@@ -966,13 +1173,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-19",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.19.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.19.pdf",
+          "source_sha256": "9010b1d530a9b696f958b6612f91f10bfcae9f9ddbd3f0b7c817d96490e7702e",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-19",
       "tokens": 5,
       "chains": 12,
-      "issuer_halted": []
+      "issuer_halted": [
+        "qcomon"
+      ]
     },
     {
       "company": "Reddit, Inc.",
@@ -986,13 +1198,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-30",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf",
+          "source_sha256": "c09fd91729b530085c969ec13d741d6fa4bf6002cef38668abf25bd1e8a96385",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-30",
       "tokens": 7,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "rddton"
+      ]
     },
     {
       "company": "Rocket Lab Corporation",
@@ -1006,12 +1223,40 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-08",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/files/2610/BF2EE6B20824F14D.pdf"
+          "source": "https://www.okx.com/cdn/assets/files/2610/BF2EE6B20824F14D.pdf",
+          "source_sha256": "3ff433ecb1517053282d191c234fdb0677df23ac9e833d4fc56b0f22b19f7362",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-08",
       "tokens": 9,
       "chains": 13,
+      "issuer_halted": [
+        "rklbon"
+      ]
+    },
+    {
+      "company": "Roundhill Memory ETF",
+      "tickers": [
+        "DRAM"
+      ],
+      "ticker_source": "stated in notice",
+      "venues": [
+        {
+          "venue": "okxice",
+          "venue_name": "OKXICE",
+          "first_listed": "2026-12-10",
+          "in_latest_notice": true,
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf",
+          "source_sha256": "72e6ee1fcf58186e29e47d811aa9353aa6e9cf83f5d221e87c47d33970b76aea",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
+        }
+      ],
+      "earliest": "2026-12-10",
+      "tokens": 6,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -1026,13 +1271,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-05",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf",
+          "source_sha256": "52c6754ae3a7aaa6cd769bcbffde769478b14a374d470b9345dddf83f13bec09",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-05",
       "tokens": 2,
       "chains": 10,
-      "issuer_halted": []
+      "issuer_halted": [
+        "spgion"
+      ]
     },
     {
       "company": "Sandisk Corporation",
@@ -1046,7 +1296,10 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-27",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.27.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.27.pdf",
+          "source_sha256": "8baa0cbaf9896de0a74deba8b3a03fdebe6e3614548dda995014c5a4ff2ec466",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-27",
@@ -1066,13 +1319,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-04",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.04.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.04.pdf",
+          "source_sha256": "059d08473a87edb737d0a62ed2611e7e4a3c507353207600fc3147d9fd690e8c",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-04",
-      "tokens": 5,
-      "chains": 12,
-      "issuer_halted": []
+      "tokens": 6,
+      "chains": 13,
+      "issuer_halted": [
+        "nowon"
+      ]
     },
     {
       "company": "SoFi Technologies, Inc.",
@@ -1086,13 +1344,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-02",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.02.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.02.pdf",
+          "source_sha256": "c21e2cfd74f46d827da9eacd2407d49c20255a8ac4d88e1ec831ae36f4a026f5",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-02",
       "tokens": 4,
       "chains": 12,
-      "issuer_halted": []
+      "issuer_halted": [
+        "sofion"
+      ]
     },
     {
       "company": "Space Exploration Technologies Corp.",
@@ -1106,11 +1369,14 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-02",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.02.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.02.pdf",
+          "source_sha256": "c21e2cfd74f46d827da9eacd2407d49c20255a8ac4d88e1ec831ae36f4a026f5",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-02",
-      "tokens": 11,
+      "tokens": 12,
       "chains": 13,
       "issuer_halted": []
     },
@@ -1126,13 +1392,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-05",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.05.pdf",
+          "source_sha256": "52c6754ae3a7aaa6cd769bcbffde769478b14a374d470b9345dddf83f13bec09",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-05",
       "tokens": 6,
       "chains": 11,
-      "issuer_halted": []
+      "issuer_halted": [
+        "smcion"
+      ]
     },
     {
       "company": "Tesla, Inc.",
@@ -1146,11 +1417,14 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-02",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.02.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.02.pdf",
+          "source_sha256": "c21e2cfd74f46d827da9eacd2407d49c20255a8ac4d88e1ec831ae36f4a026f5",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-02",
-      "tokens": 12,
+      "tokens": 13,
       "chains": 16,
       "issuer_halted": []
     },
@@ -1166,13 +1440,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-04",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.04.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.04.pdf",
+          "source_sha256": "059d08473a87edb737d0a62ed2611e7e4a3c507353207600fc3147d9fd690e8c",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-04",
       "tokens": 5,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "baon"
+      ]
     },
     {
       "company": "The Cigna Group",
@@ -1186,7 +1465,10 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-28",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.28.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.28.pdf",
+          "source_sha256": "97f41f971f26533e9a76ab6ad83c763bf3382fc4acdfa548a6764a42a80b859d",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-28",
@@ -1206,13 +1488,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-27",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.27.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.27.pdf",
+          "source_sha256": "8baa0cbaf9896de0a74deba8b3a03fdebe6e3614548dda995014c5a4ff2ec466",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-27",
-      "tokens": 4,
-      "chains": 12,
-      "issuer_halted": []
+      "tokens": 7,
+      "chains": 13,
+      "issuer_halted": [
+        "koon"
+      ]
     },
     {
       "company": "The Home Depot, Inc.",
@@ -1226,7 +1513,10 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-11-03",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.03.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.03.pdf",
+          "source_sha256": "39ccfb6c47b82c48072561349ca4fe271fca0729dd7b918d4d211c8be039a697",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-11-03",
@@ -1248,13 +1538,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-15",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/files/2610/F085D8D65135AB9C.pdf"
+          "source": "https://www.okx.com/cdn/assets/files/2610/F085D8D65135AB9C.pdf",
+          "source_sha256": "90bdaebff3f61eddce1f21f24ccb47fb78371669c8c9077a7e91c894e77c3e4e",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-15",
       "tokens": 4,
       "chains": 12,
-      "issuer_halted": []
+      "issuer_halted": [
+        "unhon"
+      ]
     },
     {
       "company": "USA Rare Earth, Inc.",
@@ -1268,13 +1563,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-30",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.30.pdf",
+          "source_sha256": "c09fd91729b530085c969ec13d741d6fa4bf6002cef38668abf25bd1e8a96385",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-30",
       "tokens": 5,
       "chains": 11,
-      "issuer_halted": []
+      "issuer_halted": [
+        "usaron"
+      ]
     },
     {
       "company": "Verizon Communications Inc.",
@@ -1288,13 +1588,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-15",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/files/2610/F085D8D65135AB9C.pdf"
+          "source": "https://www.okx.com/cdn/assets/files/2610/F085D8D65135AB9C.pdf",
+          "source_sha256": "90bdaebff3f61eddce1f21f24ccb47fb78371669c8c9077a7e91c894e77c3e4e",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-15",
       "tokens": 3,
       "chains": 11,
-      "issuer_halted": []
+      "issuer_halted": [
+        "vzon"
+      ]
     },
     {
       "company": "Walmart Inc.",
@@ -1308,13 +1613,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-28",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.28.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.28.pdf",
+          "source_sha256": "97f41f971f26533e9a76ab6ad83c763bf3382fc4acdfa548a6764a42a80b859d",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-28",
       "tokens": 5,
       "chains": 12,
-      "issuer_halted": []
+      "issuer_halted": [
+        "wmton"
+      ]
     },
     {
       "company": "Wells Fargo & Company",
@@ -1328,13 +1638,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-23",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.23.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.23.pdf",
+          "source_sha256": "ba260efcd149ce7edc02a97d5e314117040090d21b6b6f71edc67ab0c53d0342",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-23",
       "tokens": 3,
       "chains": 11,
-      "issuer_halted": []
+      "issuer_halted": [
+        "wfcon"
+      ]
     },
     {
       "company": "Western Digital Corporation",
@@ -1348,13 +1663,18 @@
           "venue_name": "OKXICE",
           "first_listed": "2026-10-19",
           "in_latest_notice": true,
-          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.19.pdf"
+          "source": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.19.pdf",
+          "source_sha256": "9010b1d530a9b696f958b6612f91f10bfcae9f9ddbd3f0b7c817d96490e7702e",
+          "latest_date": "2026-12-10",
+          "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf"
         }
       ],
       "earliest": "2026-10-19",
       "tokens": 7,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "wdcon"
+      ]
     }
   ]
 }
