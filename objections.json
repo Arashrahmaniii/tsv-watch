@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T23:12:44Z",
+  "generated_at": "2026-12-20T23:24:13Z",
   "newest_notice": "2026-12-10",
-  "token_date": "2026-12-20T22:44:07Z",
+  "token_date": "2026-12-20T23:25:04Z",
   "companies": [
     {
       "company": "The Goldman Sachs Group, Inc.",
@@ -33,7 +33,7 @@
       ],
       "earliest": "2026-10-19",
       "tokens": 5,
-      "chains": 12,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -56,7 +56,7 @@
       ],
       "earliest": "2026-10-27",
       "tokens": 7,
-      "chains": 13,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -79,7 +79,7 @@
       ],
       "earliest": "2026-10-27",
       "tokens": 9,
-      "chains": 13,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -103,7 +103,7 @@
       ],
       "earliest": "2026-10-19",
       "tokens": 15,
-      "chains": 16,
+      "chains": 19,
       "issuer_halted": []
     },
     {
@@ -126,7 +126,7 @@
       ],
       "earliest": "2026-11-02",
       "tokens": 11,
-      "chains": 13,
+      "chains": 15,
       "issuer_halted": []
     },
     {
@@ -149,7 +149,7 @@
       ],
       "earliest": "2026-11-03",
       "tokens": 12,
-      "chains": 13,
+      "chains": 16,
       "issuer_halted": []
     },
     {
@@ -172,7 +172,7 @@
       ],
       "earliest": "2026-10-08",
       "tokens": 5,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -195,7 +195,7 @@
       ],
       "earliest": "2026-10-27",
       "tokens": 5,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -218,7 +218,7 @@
       ],
       "earliest": "2026-10-15",
       "tokens": 6,
-      "chains": 13,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -241,7 +241,7 @@
       ],
       "earliest": "2026-10-08",
       "tokens": 5,
-      "chains": 12,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -287,7 +287,7 @@
       ],
       "earliest": "2026-10-23",
       "tokens": 7,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -310,7 +310,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 6,
-      "chains": 13,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -333,7 +333,7 @@
       ],
       "earliest": "2026-10-15",
       "tokens": 9,
-      "chains": 13,
+      "chains": 15,
       "issuer_halted": []
     },
     {
@@ -379,7 +379,7 @@
       ],
       "earliest": "2026-10-19",
       "tokens": 3,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -402,7 +402,7 @@
       ],
       "earliest": "2026-10-04",
       "tokens": 5,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -425,7 +425,7 @@
       ],
       "earliest": "2026-10-23",
       "tokens": 6,
-      "chains": 13,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -448,7 +448,7 @@
       ],
       "earliest": "2026-10-15",
       "tokens": 6,
-      "chains": 13,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -471,7 +471,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 5,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -494,7 +494,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 6,
-      "chains": 13,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -517,7 +517,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 5,
-      "chains": 12,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -540,7 +540,7 @@
       ],
       "earliest": "2026-10-27",
       "tokens": 6,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -563,7 +563,7 @@
       ],
       "earliest": "2026-10-28",
       "tokens": 8,
-      "chains": 13,
+      "chains": 15,
       "issuer_halted": []
     },
     {
@@ -586,7 +586,7 @@
       ],
       "earliest": "2026-11-03",
       "tokens": 6,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -609,7 +609,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 5,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -632,7 +632,7 @@
       ],
       "earliest": "2026-10-26",
       "tokens": 10,
-      "chains": 13,
+      "chains": 15,
       "issuer_halted": []
     },
     {
@@ -655,7 +655,7 @@
       ],
       "earliest": "2026-10-26",
       "tokens": 6,
-      "chains": 13,
+      "chains": 15,
       "issuer_halted": []
     },
     {
@@ -678,7 +678,7 @@
       ],
       "earliest": "2026-10-23",
       "tokens": 4,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -701,7 +701,7 @@
       ],
       "earliest": "2026-10-26",
       "tokens": 6,
-      "chains": 13,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -747,7 +747,7 @@
       ],
       "earliest": "2026-10-27",
       "tokens": 6,
-      "chains": 13,
+      "chains": 15,
       "issuer_halted": []
     },
     {
@@ -770,7 +770,7 @@
       ],
       "earliest": "2026-11-05",
       "tokens": 4,
-      "chains": 10,
+      "chains": 11,
       "issuer_halted": []
     },
     {
@@ -793,7 +793,7 @@
       ],
       "earliest": "2026-11-02",
       "tokens": 4,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -816,7 +816,7 @@
       ],
       "earliest": "2026-10-23",
       "tokens": 8,
-      "chains": 13,
+      "chains": 15,
       "issuer_halted": []
     },
     {
@@ -839,7 +839,7 @@
       ],
       "earliest": "2026-10-19",
       "tokens": 7,
-      "chains": 12,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -862,7 +862,7 @@
       ],
       "earliest": "2026-11-05",
       "tokens": 12,
-      "chains": 13,
+      "chains": 16,
       "issuer_halted": []
     },
     {
@@ -885,7 +885,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 9,
-      "chains": 13,
+      "chains": 15,
       "issuer_halted": []
     },
     {
@@ -908,7 +908,7 @@
       ],
       "earliest": "2026-10-19",
       "tokens": 12,
-      "chains": 16,
+      "chains": 19,
       "issuer_halted": [
         "bmsft"
       ]
@@ -933,7 +933,7 @@
       ],
       "earliest": "2026-10-23",
       "tokens": 8,
-      "chains": 13,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -979,7 +979,7 @@
       ],
       "earliest": "2026-11-02",
       "tokens": 8,
-      "chains": 13,
+      "chains": 15,
       "issuer_halted": []
     },
     {
@@ -1002,7 +1002,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 6,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -1025,7 +1025,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 14,
-      "chains": 16,
+      "chains": 19,
       "issuer_halted": []
     },
     {
@@ -1048,7 +1048,7 @@
       ],
       "earliest": "2026-10-26",
       "tokens": 7,
-      "chains": 13,
+      "chains": 15,
       "issuer_halted": []
     },
     {
@@ -1071,7 +1071,7 @@
       ],
       "earliest": "2026-11-05",
       "tokens": 10,
-      "chains": 13,
+      "chains": 15,
       "issuer_halted": []
     },
     {
@@ -1094,7 +1094,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 4,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -1117,7 +1117,7 @@
       ],
       "earliest": "2026-10-19",
       "tokens": 5,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -1140,7 +1140,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 7,
-      "chains": 13,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -1163,7 +1163,7 @@
       ],
       "earliest": "2026-10-08",
       "tokens": 9,
-      "chains": 13,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -1186,7 +1186,7 @@
       ],
       "earliest": "2026-12-10",
       "tokens": 6,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -1209,7 +1209,7 @@
       ],
       "earliest": "2026-11-05",
       "tokens": 2,
-      "chains": 10,
+      "chains": 11,
       "issuer_halted": []
     },
     {
@@ -1232,7 +1232,7 @@
       ],
       "earliest": "2026-10-27",
       "tokens": 9,
-      "chains": 13,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -1255,7 +1255,7 @@
       ],
       "earliest": "2026-11-04",
       "tokens": 6,
-      "chains": 13,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -1278,7 +1278,7 @@
       ],
       "earliest": "2026-11-02",
       "tokens": 4,
-      "chains": 12,
+      "chains": 13,
       "issuer_halted": []
     },
     {
@@ -1301,7 +1301,7 @@
       ],
       "earliest": "2026-11-02",
       "tokens": 12,
-      "chains": 13,
+      "chains": 15,
       "issuer_halted": []
     },
     {
@@ -1324,7 +1324,7 @@
       ],
       "earliest": "2026-11-05",
       "tokens": 6,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -1347,7 +1347,7 @@
       ],
       "earliest": "2026-11-02",
       "tokens": 13,
-      "chains": 16,
+      "chains": 19,
       "issuer_halted": []
     },
     {
@@ -1370,7 +1370,7 @@
       ],
       "earliest": "2026-11-04",
       "tokens": 5,
-      "chains": 13,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -1393,7 +1393,7 @@
       ],
       "earliest": "2026-10-28",
       "tokens": 2,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -1416,7 +1416,7 @@
       ],
       "earliest": "2026-10-27",
       "tokens": 7,
-      "chains": 13,
+      "chains": 15,
       "issuer_halted": []
     },
     {
@@ -1439,7 +1439,7 @@
       ],
       "earliest": "2026-11-03",
       "tokens": 4,
-      "chains": 12,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -1462,7 +1462,7 @@
       ],
       "earliest": "2026-10-15",
       "tokens": 4,
-      "chains": 12,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -1485,7 +1485,7 @@
       ],
       "earliest": "2026-10-30",
       "tokens": 5,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -1508,7 +1508,7 @@
       ],
       "earliest": "2026-10-15",
       "tokens": 3,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -1531,7 +1531,7 @@
       ],
       "earliest": "2026-10-28",
       "tokens": 5,
-      "chains": 12,
+      "chains": 14,
       "issuer_halted": []
     },
     {
@@ -1554,7 +1554,7 @@
       ],
       "earliest": "2026-10-23",
       "tokens": 3,
-      "chains": 11,
+      "chains": 12,
       "issuer_halted": []
     },
     {
@@ -1577,7 +1577,7 @@
       ],
       "earliest": "2026-10-19",
       "tokens": 7,
-      "chains": 13,
+      "chains": 14,
       "issuer_halted": []
     }
   ]

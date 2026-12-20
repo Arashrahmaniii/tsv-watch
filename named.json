@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T23:12:44Z",
-  "token_date": "2026-12-20T22:44:07Z",
+  "generated_at": "2026-12-20T23:24:13Z",
+  "token_date": "2026-12-20T23:25:04Z",
   "records": [
     {
       "venue": "tsvllc",
@@ -26,7 +26,7 @@
       "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf",
       "objected": false,
       "tokens": 12,
-      "chains": 16
+      "chains": 18
     },
     {
       "venue": "okxice",
@@ -39,7 +39,7 @@
       "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf",
       "objected": false,
       "tokens": 8,
-      "chains": 13
+      "chains": 15
     },
     {
       "venue": "okxice",
@@ -52,7 +52,7 @@
       "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf",
       "objected": false,
       "tokens": 12,
-      "chains": 16
+      "chains": 18
     },
     {
       "venue": "okxice",
@@ -65,7 +65,7 @@
       "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf",
       "objected": false,
       "tokens": 10,
-      "chains": 13
+      "chains": 15
     },
     {
       "venue": "okxice",
@@ -78,7 +78,7 @@
       "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf",
       "objected": false,
       "tokens": 3,
-      "chains": 11
+      "chains": 12
     },
     {
       "venue": "okxice",
@@ -91,7 +91,7 @@
       "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf",
       "objected": false,
       "tokens": 4,
-      "chains": 11
+      "chains": 12
     },
     {
       "venue": "formation",
@@ -104,7 +104,7 @@
       "latest_url": "https://www.formationsecurities.com/notice.pdf",
       "objected": false,
       "tokens": 4,
-      "chains": 10
+      "chains": 11
     },
     {
       "venue": "formation",
@@ -117,7 +117,7 @@
       "latest_url": "https://www.formationsecurities.com/notice.pdf",
       "objected": false,
       "tokens": 5,
-      "chains": 13
+      "chains": 14
     },
     {
       "venue": "formation",
