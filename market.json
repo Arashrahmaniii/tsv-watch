@@ -1,0 +1,684 @@
+{
+  "token_date": "2026-12-20T12:20:27Z",
+  "split_date": "2026-12-20T12:20:27Z",
+  "split_calendar": {
+    "name": "Stock Analysis",
+    "through": "2026-12-22",
+    "url": "https://stockanalysis.com/actions/splits/"
+  },
+  "splits": [
+    {
+      "ticker": "CYPH",
+      "ratio": "1:10",
+      "effective": "2026-12-11",
+      "upcoming": false,
+      "tokenizers": [
+        {
+          "name": "xStocks (Backed / Kraken)",
+          "total": 10,
+          "reflected": 10,
+          "not_checkable": 0,
+          "review": 0,
+          "no_baseline": 0
+        },
+        {
+          "name": "Dinari dShares",
+          "total": 4,
+          "reflected": 1,
+          "not_checkable": 3,
+          "review": 0,
+          "no_baseline": 0
+        },
+        {
+          "name": "bStocks",
+          "total": 1,
+          "reflected": 1,
+          "not_checkable": 0,
+          "review": 0,
+          "no_baseline": 0
+        },
+        {
+          "name": "Backpack Securities",
+          "total": 1,
+          "reflected": 1,
+          "not_checkable": 0,
+          "review": 0,
+          "no_baseline": 0
+        }
+      ]
+    },
+    {
+      "ticker": "SITM",
+      "ratio": "3:1",
+      "effective": "2026-12-07",
+      "upcoming": false,
+      "tokenizers": [
+        {
+          "name": "xStocks (Backed / Kraken)",
+          "total": 10,
+          "reflected": 10,
+          "not_checkable": 0,
+          "review": 0,
+          "no_baseline": 0
+        },
+        {
+          "name": "Reality",
+          "total": 2,
+          "reflected": 2,
+          "not_checkable": 0,
+          "review": 0,
+          "no_baseline": 0
+        }
+      ]
+    },
+    {
+      "ticker": "CBSH",
+      "ratio": "1.05:1",
+      "effective": "2026-12-01",
+      "upcoming": false,
+      "tokenizers": [
+        {
+          "name": "xStocks (Backed / Kraken)",
+          "total": 10,
+          "reflected": 10,
+          "not_checkable": 0,
+          "review": 0,
+          "no_baseline": 0
+        }
+      ]
+    },
+    {
+      "ticker": "DDC",
+      "ratio": "1:7.99",
+      "effective": "2026-11-30",
+      "upcoming": false,
+      "tokenizers": [
+        {
+          "name": "xStocks (Backed / Kraken)",
+          "total": 10,
+          "reflected": 0,
+          "not_checkable": 0,
+          "review": 10,
+          "no_baseline": 0
+        }
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "ratio": "8:1",
+      "effective": "2026-11-20",
+      "upcoming": false,
+      "tokenizers": [
+        {
+          "name": "xStocks (Backed / Kraken)",
+          "total": 10,
+          "reflected": 9,
+          "not_checkable": 1,
+          "review": 0,
+          "no_baseline": 0
+        },
+        {
+          "name": "aStocks (Anchored)",
+          "total": 6,
+          "reflected": 1,
+          "not_checkable": 5,
+          "review": 0,
+          "no_baseline": 0
+        },
+        {
+          "name": "Ondo Global Markets",
+          "total": 4,
+          "reflected": 1,
+          "not_checkable": 3,
+          "review": 0,
+          "no_baseline": 0
+        },
+        {
+          "name": "Reality",
+          "total": 2,
+          "reflected": 2,
+          "not_checkable": 0,
+          "review": 0,
+          "no_baseline": 0
+        },
+        {
+          "name": "bStocks",
+          "total": 1,
+          "reflected": 1,
+          "not_checkable": 0,
+          "review": 0,
+          "no_baseline": 0
+        },
+        {
+          "name": "Coinbase Tokenized Stocks (B20)",
+          "total": 1,
+          "reflected": 1,
+          "not_checkable": 0,
+          "review": 0,
+          "no_baseline": 0
+        },
+        {
+          "name": "Robinhood Stock Tokens",
+          "total": 1,
+          "reflected": 1,
+          "not_checkable": 0,
+          "review": 0,
+          "no_baseline": 0
+        },
+        {
+          "name": "Backpack Securities",
+          "total": 1,
+          "reflected": 1,
+          "not_checkable": 0,
+          "review": 0,
+          "no_baseline": 0
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "NVDA": {
+      "live_tokens": 14,
+      "live_chains": 16,
+      "issuer_halted": []
+    },
+    "SPCX": {
+      "live_tokens": 12,
+      "live_chains": 13,
+      "issuer_halted": []
+    },
+    "CRCL": {
+      "live_tokens": 10,
+      "live_chains": 13,
+      "issuer_halted": []
+    },
+    "MSTR": {
+      "live_tokens": 12,
+      "live_chains": 16,
+      "issuer_halted": []
+    },
+    "GOOGL": {
+      "live_tokens": 13,
+      "live_chains": 16,
+      "issuer_halted": []
+    },
+    "TSLA": {
+      "live_tokens": 13,
+      "live_chains": 16,
+      "issuer_halted": []
+    },
+    "SNDK": {
+      "live_tokens": 9,
+      "live_chains": 13,
+      "issuer_halted": []
+    },
+    "MU": {
+      "live_tokens": 9,
+      "live_chains": 13,
+      "issuer_halted": []
+    },
+    "NBIS": {
+      "live_tokens": 5,
+      "live_chains": 8,
+      "issuer_halted": [
+        "nbison"
+      ]
+    },
+    "INTC": {
+      "live_tokens": 10,
+      "live_chains": 13,
+      "issuer_halted": []
+    },
+    "SECZ": {
+      "live_tokens": 3,
+      "live_chains": 11,
+      "issuer_halted": []
+    },
+    "AAPL": {
+      "live_tokens": 12,
+      "live_chains": 13,
+      "issuer_halted": []
+    },
+    "COIN": {
+      "live_tokens": 12,
+      "live_chains": 16,
+      "issuer_halted": []
+    },
+    "AMZN": {
+      "live_tokens": 11,
+      "live_chains": 13,
+      "issuer_halted": []
+    },
+    "META": {
+      "live_tokens": 12,
+      "live_chains": 13,
+      "issuer_halted": []
+    },
+    "AVGO": {
+      "live_tokens": 9,
+      "live_chains": 13,
+      "issuer_halted": []
+    },
+    "SOFI": {
+      "live_tokens": 4,
+      "live_chains": 12,
+      "issuer_halted": [
+        "sofion"
+      ]
+    },
+    "HOOD": {
+      "live_tokens": 8,
+      "live_chains": 13,
+      "issuer_halted": [
+        "hoodon"
+      ]
+    },
+    "ORCL": {
+      "live_tokens": 7,
+      "live_chains": 13,
+      "issuer_halted": []
+    },
+    "MSFT": {
+      "live_tokens": 12,
+      "live_chains": 16,
+      "issuer_halted": [
+        "bmsft"
+      ]
+    },
+    "MRVL": {
+      "live_tokens": 8,
+      "live_chains": 13,
+      "issuer_halted": []
+    },
+    "AMD": {
+      "live_tokens": 9,
+      "live_chains": 13,
+      "issuer_halted": []
+    },
+    "AAOI": {
+      "live_tokens": 6,
+      "live_chains": 13,
+      "issuer_halted": [
+        "aaoion"
+      ]
+    },
+    "GOOG": {
+      "live_tokens": 2,
+      "live_chains": 5,
+      "issuer_halted": [
+        "googon"
+      ]
+    },
+    "IREN": {
+      "live_tokens": 5,
+      "live_chains": 7,
+      "issuer_halted": [
+        "irenon"
+      ]
+    },
+    "CBRS": {
+      "live_tokens": 5,
+      "live_chains": 12,
+      "issuer_halted": [
+        "cbrson"
+      ]
+    },
+    "MRNA": {
+      "live_tokens": 8,
+      "live_chains": 13,
+      "issuer_halted": [
+        "mrnaon"
+      ]
+    },
+    "CSCO": {
+      "live_tokens": 6,
+      "live_chains": 13,
+      "issuer_halted": [
+        "cscoon"
+      ]
+    },
+    "PLTR": {
+      "live_tokens": 10,
+      "live_chains": 13,
+      "issuer_halted": [
+        "pltron"
+      ]
+    },
+    "IBM": {
+      "live_tokens": 6,
+      "live_chains": 13,
+      "issuer_halted": [
+        "ibmon"
+      ]
+    },
+    "ARM": {
+      "live_tokens": 7,
+      "live_chains": 12,
+      "issuer_halted": []
+    },
+    "CRWV": {
+      "live_tokens": 6,
+      "live_chains": 13,
+      "issuer_halted": [
+        "crwvon"
+      ]
+    },
+    "QCOM": {
+      "live_tokens": 5,
+      "live_chains": 12,
+      "issuer_halted": [
+        "qcomon"
+      ]
+    },
+    "NFLX": {
+      "live_tokens": 8,
+      "live_chains": 13,
+      "issuer_halted": [
+        "nflxon"
+      ]
+    },
+    "WDC": {
+      "live_tokens": 7,
+      "live_chains": 13,
+      "issuer_halted": [
+        "wdcon"
+      ]
+    },
+    "SMCI": {
+      "live_tokens": 6,
+      "live_chains": 11,
+      "issuer_halted": [
+        "smcion"
+      ]
+    },
+    "BE": {
+      "live_tokens": 6,
+      "live_chains": 13,
+      "issuer_halted": [
+        "beon"
+      ]
+    },
+    "RKLB": {
+      "live_tokens": 9,
+      "live_chains": 13,
+      "issuer_halted": [
+        "rklbon"
+      ]
+    },
+    "PANW": {
+      "live_tokens": 4,
+      "live_chains": 12,
+      "issuer_halted": [
+        "panwon"
+      ]
+    },
+    "GEV": {
+      "live_tokens": 6,
+      "live_chains": 11,
+      "issuer_halted": [
+        "gevon"
+      ]
+    },
+    "MCD": {
+      "live_tokens": 7,
+      "live_chains": 12,
+      "issuer_halted": [
+        "mcdon"
+      ]
+    },
+    "GLW": {
+      "live_tokens": 5,
+      "live_chains": 12,
+      "issuer_halted": []
+    },
+    "AMAT": {
+      "live_tokens": 5,
+      "live_chains": 11,
+      "issuer_halted": [
+        "amaton"
+      ]
+    },
+    "COST": {
+      "live_tokens": 6,
+      "live_chains": 13,
+      "issuer_halted": [
+        "coston"
+      ]
+    },
+    "APP": {
+      "live_tokens": 5,
+      "live_chains": 12,
+      "issuer_halted": [
+        "appon"
+      ]
+    },
+    "WFC": {
+      "live_tokens": 3,
+      "live_chains": 11,
+      "issuer_halted": [
+        "wfcon"
+      ]
+    },
+    "KO": {
+      "live_tokens": 7,
+      "live_chains": 13,
+      "issuer_halted": [
+        "koon"
+      ]
+    },
+    "RDDT": {
+      "live_tokens": 7,
+      "live_chains": 13,
+      "issuer_halted": [
+        "rddton"
+      ]
+    },
+    "LLY": {
+      "live_tokens": 8,
+      "live_chains": 13,
+      "issuer_halted": [
+        "llyon"
+      ]
+    },
+    "UNH": {
+      "live_tokens": 4,
+      "live_chains": 12,
+      "issuer_halted": [
+        "unhon"
+      ]
+    },
+    "CRWD": {
+      "live_tokens": 5,
+      "live_chains": 12,
+      "issuer_halted": [
+        "crwdon"
+      ]
+    },
+    "SPGI": {
+      "live_tokens": 2,
+      "live_chains": 10,
+      "issuer_halted": [
+        "spgion"
+      ]
+    },
+    "BA": {
+      "live_tokens": 5,
+      "live_chains": 13,
+      "issuer_halted": [
+        "baon"
+      ]
+    },
+    "NOW": {
+      "live_tokens": 6,
+      "live_chains": 13,
+      "issuer_halted": [
+        "nowon"
+      ]
+    },
+    "NKE": {
+      "live_tokens": 6,
+      "live_chains": 12,
+      "issuer_halted": [
+        "nkeon"
+      ]
+    },
+    "DELL": {
+      "live_tokens": 6,
+      "live_chains": 11,
+      "issuer_halted": [
+        "dellon"
+      ]
+    },
+    "LRCX": {
+      "live_tokens": 4,
+      "live_chains": 11,
+      "issuer_halted": [
+        "lrcxon"
+      ]
+    },
+    "GS": {
+      "live_tokens": 5,
+      "live_chains": 12,
+      "issuer_halted": [
+        "gson"
+      ]
+    },
+    "USAR": {
+      "live_tokens": 5,
+      "live_chains": 11,
+      "issuer_halted": [
+        "usaron"
+      ]
+    },
+    "ADBE": {
+      "live_tokens": 7,
+      "live_chains": 13,
+      "issuer_halted": [
+        "adbeon"
+      ]
+    },
+    "INTU": {
+      "live_tokens": 4,
+      "live_chains": 12,
+      "issuer_halted": [
+        "intuon"
+      ]
+    },
+    "FWDI": {
+      "live_tokens": 4,
+      "live_chains": 10,
+      "issuer_halted": []
+    },
+    "KLAC": {
+      "live_tokens": 4,
+      "live_chains": 10,
+      "issuer_halted": [
+        "klacon"
+      ]
+    },
+    "JPM": {
+      "live_tokens": 6,
+      "live_chains": 13,
+      "issuer_halted": [
+        "jpmon"
+      ]
+    },
+    "BTGO": {
+      "live_tokens": 4,
+      "live_chains": 11,
+      "issuer_halted": [
+        "btgoon"
+      ]
+    },
+    "IONQ": {
+      "live_tokens": 6,
+      "live_chains": 13,
+      "issuer_halted": [
+        "ionqon"
+      ]
+    },
+    "HPE": {
+      "live_tokens": 5,
+      "live_chains": 12,
+      "issuer_halted": [
+        "hpeon"
+      ]
+    },
+    "GLXY": {
+      "live_tokens": 5,
+      "live_chains": 13,
+      "issuer_halted": [
+        "glxyon"
+      ]
+    },
+    "WMT": {
+      "live_tokens": 5,
+      "live_chains": 12,
+      "issuer_halted": [
+        "wmton"
+      ]
+    },
+    "APLD": {
+      "live_tokens": 5,
+      "live_chains": 12,
+      "issuer_halted": [
+        "apldon"
+      ]
+    },
+    "HD": {
+      "live_tokens": 4,
+      "live_chains": 12,
+      "issuer_halted": [
+        "hdon"
+      ]
+    },
+    "CAT": {
+      "live_tokens": 3,
+      "live_chains": 11,
+      "issuer_halted": [
+        "caton"
+      ]
+    },
+    "CCL": {
+      "live_tokens": 3,
+      "live_chains": 3,
+      "issuer_halted": []
+    },
+    "VZ": {
+      "live_tokens": 3,
+      "live_chains": 11,
+      "issuer_halted": [
+        "vzon"
+      ]
+    },
+    "EXOD": {
+      "live_tokens": 3,
+      "live_chains": 5,
+      "issuer_halted": [
+        "exodon"
+      ]
+    },
+    "CI": {
+      "live_tokens": 2,
+      "live_chains": 11,
+      "issuer_halted": []
+    },
+    "DRAM": {
+      "live_tokens": 6,
+      "live_chains": 12,
+      "issuer_halted": []
+    },
+    "ARCO": {
+      "live_tokens": 0,
+      "live_chains": 0
+    },
+    "CNTN": {
+      "live_tokens": 0,
+      "live_chains": 0
+    }
+  },
+  "coverage": {
+    "deployments_read": 1794,
+    "deployments": 1930
+  }
+}
