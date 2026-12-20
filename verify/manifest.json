@@ -1,13 +1,13 @@
 {
   "files": {
-    "feed.xml": "de830e280d0b9fac2c4adef07015a27a173296d7dc4b363a9757e2aa35941030",
-    "named.json": "3eca5f4ed4e4ed5eb794770e4901038dd61ae31951e9a347d36241c27d7bfe46",
-    "objections.csv": "42e2506e7d78784a47f21983e8f507c822a6f8af8284599a2159cd825d7d19d7",
-    "objections.json": "465c5259211233fef74c42a02cf363f7ff67a769a90274467a3917abbbe6bbea",
-    "venues.json": "7f36c54177ff0ac0971b71525b3441fbc5962f4e792e3c97ebbfab7823557431"
+    "feed.xml": "ecf348021e1aaac94b285e456f8126c7249b0f804f827f3e80caa422cfc5316e",
+    "named.json": "0e3059c600cc14b454584d9151015c8378670ccab208a3f06bb49395fc1efa91",
+    "objections.csv": "854dcd1425090d67e83becfe2f82a898780175cb425f4470baa6f24b752deb6f",
+    "objections.json": "951dcee736566d3e0632b3f2b0908f41b54c1ece6d36c2d925302b9dbc927776",
+    "venues.json": "67cd52892cb33fed62f67da5b7a1498408940ce64c2b0b991d65d97e711a3316"
   },
-  "previous_manifest_sha256": "a9ef9c243fe3b5c0efa485dbabcd371fcdad66a63dbe3d71a8318564ad70f952",
-  "public_key_sha256": "908b89f53e857610a1b073d2ee85bd65bd5592ea53b75edaa582a764d69052eb",
+  "previous_manifest_sha256": "b0f1b33278fcec2303161709d05f8f65ef84731bd9c088d135ee41fe4cc1cc6d",
+  "public_key_sha256": "e70a0609dfb2caf1e023f979b40b2e5e9d5528c648b0b4dd68df377d46f257d9",
   "schema": 1,
-  "signed_at": "2026-12-20T08:31:54+00:00"
+  "signed_at": "2026-12-20T08:39:33+00:00"
 }
