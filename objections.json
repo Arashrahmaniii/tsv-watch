@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T23:24:13Z",
+  "generated_at": "2026-12-21T06:50:47Z",
   "newest_notice": "2026-12-10",
-  "token_date": "2026-12-20T23:25:04Z",
+  "token_date": "2026-12-21T06:53:12Z",
   "companies": [
     {
       "company": "The Goldman Sachs Group, Inc.",
@@ -794,7 +794,9 @@
       "earliest": "2026-11-02",
       "tokens": 4,
       "chains": 12,
-      "issuer_halted": []
+      "issuer_halted": [
+        "lrcxon"
+      ]
     },
     {
       "company": "Marvell Technology, Inc.",
@@ -934,7 +936,9 @@
       "earliest": "2026-10-23",
       "tokens": 8,
       "chains": 14,
-      "issuer_halted": []
+      "issuer_halted": [
+        "mrnaon"
+      ]
     },
     {
       "company": "Nebius Group N.V.",
@@ -1440,7 +1444,9 @@
       "earliest": "2026-11-03",
       "tokens": 4,
       "chains": 14,
-      "issuer_halted": []
+      "issuer_halted": [
+        "hdon"
+      ]
     },
     {
       "company": "UnitedHealth Group Incorporated",
