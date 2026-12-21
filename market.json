@@ -1,6 +1,6 @@
 {
-  "token_date": "2026-12-21T07:04:20Z",
-  "split_date": "2026-12-21T07:04:20Z",
+  "token_date": "2026-12-21T07:33:50Z",
+  "split_date": "2026-12-21T07:33:50Z",
   "split_calendar": {
     "name": "Stock Analysis",
     "through": "2026-12-22",
@@ -239,7 +239,7 @@
     },
     "COIN": {
       "live_tokens": 12,
-      "live_chains": 18,
+      "live_chains": 19,
       "issuer_halted": []
     },
     "AMZN": {
@@ -574,17 +574,17 @@
       "live_chains": 13,
       "issuer_halted": []
     },
-    "CNTN": {
+    "ARCO": {
       "live_tokens": 0,
       "live_chains": 0
     },
-    "ARCO": {
+    "CNTN": {
       "live_tokens": 0,
       "live_chains": 0
     }
   },
   "coverage": {
-    "deployments_read": 1910,
-    "deployments": 1915
+    "deployments_read": 1924,
+    "deployments": 1924
   }
 }
