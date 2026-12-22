@@ -1,12 +1,28 @@
 {
-  "token_date": "2026-12-21T07:33:50Z",
-  "split_date": "2026-12-21T07:33:50Z",
+  "token_date": "2026-12-22T09:33:57Z",
+  "split_date": "2026-12-22T09:33:57Z",
   "split_calendar": {
     "name": "Stock Analysis",
-    "through": "2026-12-22",
+    "through": "2026-12-23",
     "url": "https://stockanalysis.com/actions/splits/"
   },
   "splits": [
+    {
+      "ticker": "FLD",
+      "ratio": "1:25",
+      "effective": "2026-12-23",
+      "upcoming": true,
+      "tokenizers": [
+        {
+          "name": "Dinari dShares",
+          "total": 4,
+          "reflected": 0,
+          "not_checkable": 0,
+          "review": 0,
+          "no_baseline": 0
+        }
+      ]
+    },
     {
       "ticker": "CYPH",
       "ratio": "1:10",
@@ -267,17 +283,17 @@
       "live_chains": 15,
       "issuer_halted": []
     },
-    "ORCL": {
-      "live_tokens": 7,
-      "live_chains": 15,
-      "issuer_halted": []
-    },
     "MSFT": {
       "live_tokens": 12,
       "live_chains": 19,
       "issuer_halted": [
         "bmsft"
       ]
+    },
+    "ORCL": {
+      "live_tokens": 7,
+      "live_chains": 15,
+      "issuer_halted": []
     },
     "MRVL": {
       "live_tokens": 8,
@@ -289,14 +305,14 @@
       "live_chains": 14,
       "issuer_halted": []
     },
-    "AAOI": {
-      "live_tokens": 6,
-      "live_chains": 14,
-      "issuer_halted": []
-    },
     "GOOG": {
       "live_tokens": 2,
       "live_chains": 5,
+      "issuer_halted": []
+    },
+    "AAOI": {
+      "live_tokens": 6,
+      "live_chains": 14,
       "issuer_halted": []
     },
     "IREN": {
@@ -312,9 +328,7 @@
     "MRNA": {
       "live_tokens": 8,
       "live_chains": 14,
-      "issuer_halted": [
-        "mrnaon"
-      ]
+      "issuer_halted": []
     },
     "CSCO": {
       "live_tokens": 6,
@@ -331,11 +345,6 @@
       "live_chains": 15,
       "issuer_halted": []
     },
-    "ARM": {
-      "live_tokens": 7,
-      "live_chains": 13,
-      "issuer_halted": []
-    },
     "CRWV": {
       "live_tokens": 6,
       "live_chains": 14,
@@ -346,18 +355,13 @@
       "live_chains": 13,
       "issuer_halted": []
     },
-    "WDC": {
-      "live_tokens": 7,
-      "live_chains": 14,
-      "issuer_halted": []
-    },
     "NFLX": {
       "live_tokens": 8,
       "live_chains": 15,
       "issuer_halted": []
     },
-    "BE": {
-      "live_tokens": 6,
+    "WDC": {
+      "live_tokens": 7,
       "live_chains": 14,
       "issuer_halted": []
     },
@@ -371,9 +375,9 @@
       "live_chains": 14,
       "issuer_halted": []
     },
-    "PANW": {
-      "live_tokens": 4,
-      "live_chains": 13,
+    "BE": {
+      "live_tokens": 6,
+      "live_chains": 14,
       "issuer_halted": []
     },
     "GEV": {
@@ -386,19 +390,24 @@
       "live_chains": 14,
       "issuer_halted": []
     },
+    "ARM": {
+      "live_tokens": 7,
+      "live_chains": 13,
+      "issuer_halted": []
+    },
     "GLW": {
       "live_tokens": 5,
       "live_chains": 13,
       "issuer_halted": []
     },
-    "AMAT": {
-      "live_tokens": 5,
-      "live_chains": 12,
-      "issuer_halted": []
-    },
     "COST": {
       "live_tokens": 6,
       "live_chains": 14,
+      "issuer_halted": []
+    },
+    "AMAT": {
+      "live_tokens": 5,
+      "live_chains": 12,
       "issuer_halted": []
     },
     "APP": {
@@ -411,14 +420,14 @@
       "live_chains": 12,
       "issuer_halted": []
     },
-    "RDDT": {
-      "live_tokens": 7,
-      "live_chains": 14,
-      "issuer_halted": []
-    },
     "KO": {
       "live_tokens": 7,
       "live_chains": 15,
+      "issuer_halted": []
+    },
+    "RDDT": {
+      "live_tokens": 7,
+      "live_chains": 14,
       "issuer_halted": []
     },
     "LLY": {
@@ -428,16 +437,6 @@
     },
     "UNH": {
       "live_tokens": 4,
-      "live_chains": 14,
-      "issuer_halted": []
-    },
-    "CRWD": {
-      "live_tokens": 5,
-      "live_chains": 14,
-      "issuer_halted": []
-    },
-    "NOW": {
-      "live_tokens": 6,
       "live_chains": 14,
       "issuer_halted": []
     },
@@ -451,26 +450,34 @@
       "live_chains": 14,
       "issuer_halted": []
     },
-    "DELL": {
-      "live_tokens": 6,
-      "live_chains": 12,
-      "issuer_halted": []
-    },
     "NKE": {
       "live_tokens": 6,
       "live_chains": 13,
       "issuer_halted": []
     },
-    "LRCX": {
-      "live_tokens": 4,
+    "NOW": {
+      "live_tokens": 6,
+      "live_chains": 14,
+      "issuer_halted": []
+    },
+    "CRWD": {
+      "live_tokens": 5,
+      "live_chains": 14,
+      "issuer_halted": []
+    },
+    "DELL": {
+      "live_tokens": 6,
       "live_chains": 12,
-      "issuer_halted": [
-        "lrcxon"
-      ]
+      "issuer_halted": []
     },
     "GS": {
       "live_tokens": 5,
       "live_chains": 14,
+      "issuer_halted": []
+    },
+    "LRCX": {
+      "live_tokens": 4,
+      "live_chains": 12,
       "issuer_halted": []
     },
     "USAR": {
@@ -488,12 +495,12 @@
       "live_chains": 13,
       "issuer_halted": []
     },
-    "FWDI": {
+    "BTGO": {
       "live_tokens": 4,
-      "live_chains": 11,
+      "live_chains": 12,
       "issuer_halted": []
     },
-    "KLAC": {
+    "FWDI": {
       "live_tokens": 4,
       "live_chains": 11,
       "issuer_halted": []
@@ -503,12 +510,10 @@
       "live_chains": 15,
       "issuer_halted": []
     },
-    "BTGO": {
+    "KLAC": {
       "live_tokens": 4,
-      "live_chains": 12,
-      "issuer_halted": [
-        "btgoon"
-      ]
+      "live_chains": 11,
+      "issuer_halted": []
     },
     "IONQ": {
       "live_tokens": 6,
@@ -528,6 +533,11 @@
     "WMT": {
       "live_tokens": 5,
       "live_chains": 14,
+      "issuer_halted": []
+    },
+    "PANW": {
+      "live_tokens": 4,
+      "live_chains": 13,
       "issuer_halted": []
     },
     "APLD": {
@@ -574,17 +584,17 @@
       "live_chains": 13,
       "issuer_halted": []
     },
-    "ARCO": {
+    "CNTN": {
       "live_tokens": 0,
       "live_chains": 0
     },
-    "CNTN": {
+    "ARCO": {
       "live_tokens": 0,
       "live_chains": 0
     }
   },
   "coverage": {
-    "deployments_read": 1924,
-    "deployments": 1924
+    "deployments_read": 1928,
+    "deployments": 1928
   }
 }
