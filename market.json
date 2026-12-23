@@ -1,6 +1,6 @@
 {
-  "token_date": "2026-12-22T09:33:57Z",
-  "split_date": "2026-12-22T09:33:57Z",
+  "token_date": "2026-12-23T09:06:34Z",
+  "split_date": "2026-12-23T09:06:34Z",
   "split_calendar": {
     "name": "Stock Analysis",
     "through": "2026-12-23",
@@ -11,13 +11,13 @@
       "ticker": "FLD",
       "ratio": "1:25",
       "effective": "2026-12-23",
-      "upcoming": true,
+      "upcoming": false,
       "tokenizers": [
         {
           "name": "Dinari dShares",
           "total": 4,
-          "reflected": 0,
-          "not_checkable": 0,
+          "reflected": 2,
+          "not_checkable": 2,
           "review": 0,
           "no_baseline": 0
         }
@@ -320,14 +320,14 @@
       "live_chains": 7,
       "issuer_halted": []
     },
-    "CBRS": {
-      "live_tokens": 5,
-      "live_chains": 13,
-      "issuer_halted": []
-    },
     "MRNA": {
       "live_tokens": 8,
       "live_chains": 14,
+      "issuer_halted": []
+    },
+    "CBRS": {
+      "live_tokens": 5,
+      "live_chains": 13,
       "issuer_halted": []
     },
     "CSCO": {
@@ -360,23 +360,23 @@
       "live_chains": 15,
       "issuer_halted": []
     },
-    "WDC": {
-      "live_tokens": 7,
-      "live_chains": 14,
-      "issuer_halted": []
-    },
     "SMCI": {
       "live_tokens": 6,
       "live_chains": 12,
       "issuer_halted": []
     },
-    "RKLB": {
-      "live_tokens": 9,
+    "WDC": {
+      "live_tokens": 7,
       "live_chains": 14,
       "issuer_halted": []
     },
     "BE": {
       "live_tokens": 6,
+      "live_chains": 14,
+      "issuer_halted": []
+    },
+    "RKLB": {
+      "live_tokens": 9,
       "live_chains": 14,
       "issuer_halted": []
     },
@@ -415,19 +415,14 @@
       "live_chains": 14,
       "issuer_halted": []
     },
-    "WFC": {
-      "live_tokens": 3,
-      "live_chains": 12,
-      "issuer_halted": []
-    },
-    "KO": {
-      "live_tokens": 7,
-      "live_chains": 15,
-      "issuer_halted": []
-    },
     "RDDT": {
       "live_tokens": 7,
       "live_chains": 14,
+      "issuer_halted": []
+    },
+    "WFC": {
+      "live_tokens": 3,
+      "live_chains": 12,
       "issuer_halted": []
     },
     "LLY": {
@@ -435,9 +430,19 @@
       "live_chains": 15,
       "issuer_halted": []
     },
+    "KO": {
+      "live_tokens": 7,
+      "live_chains": 15,
+      "issuer_halted": []
+    },
     "UNH": {
       "live_tokens": 4,
       "live_chains": 14,
+      "issuer_halted": []
+    },
+    "USAR": {
+      "live_tokens": 5,
+      "live_chains": 12,
       "issuer_halted": []
     },
     "SPGI": {
@@ -450,6 +455,11 @@
       "live_chains": 14,
       "issuer_halted": []
     },
+    "CRWD": {
+      "live_tokens": 5,
+      "live_chains": 14,
+      "issuer_halted": []
+    },
     "NKE": {
       "live_tokens": 6,
       "live_chains": 13,
@@ -457,11 +467,6 @@
     },
     "NOW": {
       "live_tokens": 6,
-      "live_chains": 14,
-      "issuer_halted": []
-    },
-    "CRWD": {
-      "live_tokens": 5,
       "live_chains": 14,
       "issuer_halted": []
     },
@@ -480,11 +485,6 @@
       "live_chains": 12,
       "issuer_halted": []
     },
-    "USAR": {
-      "live_tokens": 5,
-      "live_chains": 12,
-      "issuer_halted": []
-    },
     "ADBE": {
       "live_tokens": 7,
       "live_chains": 14,
@@ -495,14 +495,14 @@
       "live_chains": 13,
       "issuer_halted": []
     },
-    "BTGO": {
-      "live_tokens": 4,
-      "live_chains": 12,
-      "issuer_halted": []
-    },
     "FWDI": {
       "live_tokens": 4,
       "live_chains": 11,
+      "issuer_halted": []
+    },
+    "BTGO": {
+      "live_tokens": 4,
+      "live_chains": 12,
       "issuer_halted": []
     },
     "JPM": {
@@ -515,14 +515,14 @@
       "live_chains": 11,
       "issuer_halted": []
     },
-    "IONQ": {
-      "live_tokens": 6,
-      "live_chains": 14,
-      "issuer_halted": []
-    },
     "HPE": {
       "live_tokens": 5,
       "live_chains": 13,
+      "issuer_halted": []
+    },
+    "IONQ": {
+      "live_tokens": 6,
+      "live_chains": 14,
       "issuer_halted": []
     },
     "GLXY": {
