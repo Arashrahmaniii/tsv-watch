@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T09:04:05Z",
-  "token_date": "2026-12-23T09:06:34Z",
+  "generated_at": "2026-12-24T09:18:37Z",
+  "token_date": "2026-12-24T09:22:35Z",
   "records": [
     {
       "venue": "tsvllc",
@@ -38,7 +38,7 @@
       "latest_date": "2026-12-10",
       "latest_url": "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf",
       "objected": false,
-      "tokens": 8,
+      "tokens": 7,
       "chains": 15
     },
     {

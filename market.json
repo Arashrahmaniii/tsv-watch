@@ -1,6 +1,6 @@
 {
-  "token_date": "2026-12-23T09:06:34Z",
-  "split_date": "2026-12-23T09:06:34Z",
+  "token_date": "2026-12-24T09:22:35Z",
+  "split_date": "2026-12-24T09:22:35Z",
   "split_calendar": {
     "name": "Stock Analysis",
     "through": "2026-12-23",
@@ -198,13 +198,13 @@
       "live_chains": 19,
       "issuer_halted": []
     },
-    "SPCX": {
-      "live_tokens": 12,
+    "CRCL": {
+      "live_tokens": 10,
       "live_chains": 15,
       "issuer_halted": []
     },
-    "CRCL": {
-      "live_tokens": 10,
+    "SPCX": {
+      "live_tokens": 12,
       "live_chains": 15,
       "issuer_halted": []
     },
@@ -239,7 +239,7 @@
       "issuer_halted": []
     },
     "INTC": {
-      "live_tokens": 10,
+      "live_tokens": 9,
       "live_chains": 15,
       "issuer_halted": []
     },
@@ -263,14 +263,14 @@
       "live_chains": 15,
       "issuer_halted": []
     },
-    "META": {
-      "live_tokens": 12,
-      "live_chains": 16,
-      "issuer_halted": []
-    },
     "AVGO": {
       "live_tokens": 9,
       "live_chains": 15,
+      "issuer_halted": []
+    },
+    "META": {
+      "live_tokens": 12,
+      "live_chains": 16,
       "issuer_halted": []
     },
     "SOFI": {
@@ -279,7 +279,7 @@
       "issuer_halted": []
     },
     "HOOD": {
-      "live_tokens": 8,
+      "live_tokens": 7,
       "live_chains": 15,
       "issuer_halted": []
     },
@@ -328,11 +328,6 @@
     "CBRS": {
       "live_tokens": 5,
       "live_chains": 13,
-      "issuer_halted": []
-    },
-    "CSCO": {
-      "live_tokens": 6,
-      "live_chains": 14,
       "issuer_halted": []
     },
     "PLTR": {
@@ -410,6 +405,11 @@
       "live_chains": 12,
       "issuer_halted": []
     },
+    "USAR": {
+      "live_tokens": 5,
+      "live_chains": 12,
+      "issuer_halted": []
+    },
     "APP": {
       "live_tokens": 5,
       "live_chains": 14,
@@ -420,14 +420,14 @@
       "live_chains": 14,
       "issuer_halted": []
     },
-    "WFC": {
-      "live_tokens": 3,
-      "live_chains": 12,
-      "issuer_halted": []
-    },
     "LLY": {
       "live_tokens": 8,
       "live_chains": 15,
+      "issuer_halted": []
+    },
+    "WFC": {
+      "live_tokens": 3,
+      "live_chains": 12,
       "issuer_halted": []
     },
     "KO": {
@@ -438,11 +438,6 @@
     "UNH": {
       "live_tokens": 4,
       "live_chains": 14,
-      "issuer_halted": []
-    },
-    "USAR": {
-      "live_tokens": 5,
-      "live_chains": 12,
       "issuer_halted": []
     },
     "SPGI": {
@@ -475,18 +470,23 @@
       "live_chains": 12,
       "issuer_halted": []
     },
-    "GS": {
-      "live_tokens": 5,
-      "live_chains": 14,
-      "issuer_halted": []
-    },
     "LRCX": {
       "live_tokens": 4,
       "live_chains": 12,
       "issuer_halted": []
     },
+    "CSCO": {
+      "live_tokens": 6,
+      "live_chains": 14,
+      "issuer_halted": []
+    },
     "ADBE": {
       "live_tokens": 7,
+      "live_chains": 14,
+      "issuer_halted": []
+    },
+    "GS": {
+      "live_tokens": 5,
       "live_chains": 14,
       "issuer_halted": []
     },
@@ -594,7 +594,7 @@
     }
   },
   "coverage": {
-    "deployments_read": 1928,
-    "deployments": 1928
+    "deployments_read": 1924,
+    "deployments": 1924
   }
 }
