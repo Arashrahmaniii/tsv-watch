@@ -1,6 +1,6 @@
 {
-  "token_date": "2026-12-24T09:22:35Z",
-  "split_date": "2026-12-24T09:22:35Z",
+  "token_date": "2026-12-25T09:33:10Z",
+  "split_date": "2026-12-25T09:33:10Z",
   "split_calendar": {
     "name": "Stock Analysis",
     "through": "2026-12-23",
@@ -16,8 +16,8 @@
         {
           "name": "Dinari dShares",
           "total": 4,
-          "reflected": 2,
-          "not_checkable": 2,
+          "reflected": 1,
+          "not_checkable": 3,
           "review": 0,
           "no_baseline": 0
         }
@@ -395,19 +395,19 @@
       "live_chains": 13,
       "issuer_halted": []
     },
-    "COST": {
+    "USAR": {
+      "live_tokens": 5,
+      "live_chains": 12,
+      "issuer_halted": []
+    },
+    "NOW": {
       "live_tokens": 6,
       "live_chains": 14,
       "issuer_halted": []
     },
-    "AMAT": {
-      "live_tokens": 5,
-      "live_chains": 12,
-      "issuer_halted": []
-    },
-    "USAR": {
-      "live_tokens": 5,
-      "live_chains": 12,
+    "COST": {
+      "live_tokens": 6,
+      "live_chains": 14,
       "issuer_halted": []
     },
     "APP": {
@@ -415,9 +415,9 @@
       "live_chains": 14,
       "issuer_halted": []
     },
-    "RDDT": {
-      "live_tokens": 7,
-      "live_chains": 14,
+    "AMAT": {
+      "live_tokens": 5,
+      "live_chains": 12,
       "issuer_halted": []
     },
     "LLY": {
@@ -435,6 +435,11 @@
       "live_chains": 15,
       "issuer_halted": []
     },
+    "RDDT": {
+      "live_tokens": 7,
+      "live_chains": 14,
+      "issuer_halted": []
+    },
     "UNH": {
       "live_tokens": 4,
       "live_chains": 14,
@@ -450,18 +455,13 @@
       "live_chains": 14,
       "issuer_halted": []
     },
-    "CRWD": {
-      "live_tokens": 5,
-      "live_chains": 14,
-      "issuer_halted": []
-    },
     "NKE": {
       "live_tokens": 6,
       "live_chains": 13,
       "issuer_halted": []
     },
-    "NOW": {
-      "live_tokens": 6,
+    "CRWD": {
+      "live_tokens": 5,
       "live_chains": 14,
       "issuer_halted": []
     },
@@ -490,14 +490,14 @@
       "live_chains": 14,
       "issuer_halted": []
     },
-    "INTU": {
-      "live_tokens": 4,
-      "live_chains": 13,
-      "issuer_halted": []
-    },
     "FWDI": {
       "live_tokens": 4,
       "live_chains": 11,
+      "issuer_halted": []
+    },
+    "INTU": {
+      "live_tokens": 4,
+      "live_chains": 13,
       "issuer_halted": []
     },
     "BTGO": {
@@ -548,9 +548,7 @@
     "HD": {
       "live_tokens": 4,
       "live_chains": 14,
-      "issuer_halted": [
-        "hdon"
-      ]
+      "issuer_halted": []
     },
     "CAT": {
       "live_tokens": 3,
@@ -562,17 +560,15 @@
       "live_chains": 3,
       "issuer_halted": []
     },
+    "EXOD": {
+      "live_tokens": 3,
+      "live_chains": 5,
+      "issuer_halted": []
+    },
     "VZ": {
       "live_tokens": 3,
       "live_chains": 12,
       "issuer_halted": []
-    },
-    "EXOD": {
-      "live_tokens": 3,
-      "live_chains": 5,
-      "issuer_halted": [
-        "exodon"
-      ]
     },
     "CI": {
       "live_tokens": 2,
