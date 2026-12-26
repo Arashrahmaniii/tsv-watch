@@ -7,7 +7,8 @@ const ago = t => (Date.now()-Date.parse(t))/60000;
 const decoder = new TextDecoder(), encoder = new TextEncoder();
 const digest = async bytes => Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),x=>x.toString(16).padStart(2,"0")).join("");
 const b64 = s => Uint8Array.from(atob(s),x=>x.charCodeAt(0));
-const root = "api/v1/", pin = "e70a0609dfb2caf1e023f979b40b2e5e9d5528c648b0b4dd68df377d46f257d9";
+const evidencePage = document.body.hasAttribute("data-evidence");
+const root = evidencePage ? "api/v1/evidence/" : "api/v1/", pin = "e70a0609dfb2caf1e023f979b40b2e5e9d5528c648b0b4dd68df377d46f257d9";
 async function bytes(url, salt) {
   const r=await fetch(url+"?v="+salt,{cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(22000)});
   if(!r.ok)throw Error("No response from "+url);
@@ -32,11 +33,11 @@ async function loadSigned(files) {
   const values=await Promise.all(files.map(async file=>JSON.parse(decoder.decode(await checked(file)))));
   if(values.some(x=>x.at!==manifest.signed_at))throw Error("Mixed releases");
   function time(){
-    const late=ago(manifest.signed_at)>90;
+    const late=ago(manifest.signed_at)>(evidencePage?720:90);
     $("trust").textContent=late?"Signed · update overdue":"Signature verified";
     $("trust").classList.toggle("late",late);
     $("asof").textContent=utc(manifest.signed_at);
-    if(late) problem("This snapshot is over 90 minutes old. Reload for the latest release and review the publication history before relying on it.");
+    if(late) problem("This snapshot is over "+(evidencePage?"12 hours":"90 minutes")+" old. Reload for the latest release and review the publication history before relying on it.");
   }
   time(); setInterval(time,60000);
   document.addEventListener("visibilitychange",time);
