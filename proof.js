@@ -36,6 +36,7 @@ async function loadSigned(files) {
     $("trust").textContent=late?"Signed · update overdue":"Signature verified";
     $("trust").classList.toggle("late",late);
     $("asof").textContent=utc(manifest.signed_at);
+    if(late) problem("This snapshot is over 90 minutes old. Reload for the latest release and review the publication history before relying on it.");
   }
   time(); setInterval(time,60000);
   document.addEventListener("visibilitychange",time);

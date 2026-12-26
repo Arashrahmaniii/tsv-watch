@@ -15,6 +15,7 @@
 <section id="live" hidden>
 <div class="totals" id="totals"></div>
 <div class="strip" id="health"></div>
+<div class="actions"><a href="api/v1/status.html">Publication history ↗</a><a href="api/v1/nasdaq-gaps.csv">Monthly volume gaps ↓</a></div>
 <div class="bar"><div><h2 id="scope">All securities</h2><p id="subtitle"></p></div>
 <div class="actions"><button id="lists" class="primary">Private lists</button><button id="csv">Audit CSV ↓</button><button id="print">Print / PDF</button></div></div>
 <div class="panel">
@@ -39,6 +40,8 @@
 <a href="api/v1/snapshot.json"><code>GET /api/v1/snapshot.json</code><span>Open checks and source health ↗</span></a>
 <a href="api/v1/changes.json"><code>GET /api/v1/changes.json</code><span>Recent changes ↗</span></a>
 <a href="api/v1/alerts.xml"><code>GET /api/v1/alerts.xml</code><span>Subscribe via RSS ↗</span></a>
+<a href="api/v1/status.json"><code>GET /api/v1/status.json</code><span>Hourly coverage and missed reports ↗</span></a>
+<a href="api/v1/ledger-history.csv"><code>GET /api/v1/ledger-history.csv</code><span>RWA observations, up to 30 days ↓</span></a>
 <a href="api/v1/audit.csv"><code>GET /api/v1/audit.csv</code><span>Public audit export ↓</span></a>
 <a href="api/v1/manifest.json"><code>GET /api/v1/manifest.json</code><span>Daily archives and file hashes ↗</span></a>
 <a href="watch.json"><code>GET /watch.json</code><span>Daily directory and filings ↗</span></a>

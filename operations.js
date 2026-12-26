@@ -4,7 +4,7 @@ start(["snapshot.json","changes.json"],({values:[data,history],manifest,checked}
   const sources=Object.values(data.sources), names=Object.keys(labels);
   let tab="active",page=0,list=null,view=[],size=15;
   for(const name of names)$("type").add(new Option(labels[name],name));
-  const status=s=>'<span class="badge '+(s.status==="fresh"?"":"warn")+'">'+esc(s.name)+' · '+esc(s.status)+'</span>';
+  const status=s=>'<span class="badge '+(s.status==="fresh"?"":"warn")+'">'+esc(s.name)+' · '+esc(s.status==="fresh"?"read":s.status)+'</span>';
   $("health").innerHTML=sources.map(status).join("")+status({name:"Daily checks",status:data.daily_fresh?"fresh":"overdue"});
   $("times").innerHTML=sources.map(s=>'<p>'+anchor(s.url,s.name)+' · '+utc(s.observed_at)+' · '+(s.status==="unavailable"?"no reading":s.tickers+" matched")+'</p>').join("")+'<p>Daily release · '+utc(data.daily_at)+'</p>';
   $("checksum").textContent="Daily manifest SHA-256 · "+data.daily_hash;

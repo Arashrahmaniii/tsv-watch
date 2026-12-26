@@ -1202,7 +1202,11 @@ function openURL(){
   const tk=new URLSearchParams(location.hash.slice(1)).get("stock")?.toUpperCase();
   if(tk && STOCK.has(tk))openSheet(lookup(tk));
 }
-$("stock").onclose=()=>{if(location.hash.startsWith("#stock="))history.replaceState(null,"","#monitor");};
+$("stock").onclose=()=>{
+  // The dialog close event may arrive after a new deep link has been selected.
+  const ticker=new URLSearchParams(location.hash.slice(1)).get("stock");
+  if(!$("stock").open&&ticker&&ticker.toUpperCase()===selected?.tk)history.replaceState(null,"","#monitor");
+};
 window.addEventListener("hashchange",openURL);
 function doPrint(rows){
   const report=$("share-report");
