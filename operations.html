@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operations · TSV Watch</title>
+<meta name="description" content="Review hourly token provider flags and US stock halts alongside daily split and network checks. Filter a private list, trace changes and export evidence.">
+<link rel="canonical" href="https://arashrahmaniii.github.io/tsv-watch/operations.html">
+<link rel="stylesheet" href="operations.css"><script defer src="proof.js"></script><script defer src="operations.js"></script>
+</head><body>
+<header><nav class="wrap"><a class="brand" href="./"><i aria-hidden="true"></i>TSV Watch</a><a href="assets.html">RWA Explorer</a><a href="research.html">Research</a><a href="#developers">API</a><a class="button" href="./#serve">Team pricing</a></nav>
+<div class="wrap head"><div><p class="eyebrow">MARKET OPERATIONS</p><h1>Exception monitor</h1>
+<p>Review product pauses, conflicting observations and gaps in the evidence.</p></div>
+<div class="proof"><strong id="trust">Checking signature…</strong><span id="asof"></span></div></div></header>
+<main class="wrap">
+<p id="error" role="alert" hidden></p>
+<section id="live" hidden>
+<div class="totals" id="totals"></div>
+<div class="strip" id="health"></div>
+<div class="bar"><div><h2 id="scope">All securities</h2><p id="subtitle"></p></div>
+<div class="actions"><button id="lists" class="primary">Private lists</button><button id="csv">Audit CSV ↓</button><button id="print">Print / PDF</button></div></div>
+<div class="panel">
+<div class="tools"><div class="tabs"><button id="active" aria-pressed="true">Open checks</button><button id="history" aria-pressed="false">Change history</button></div>
+<div class="inputs"><input id="q" type="search" aria-label="Find a ticker or product" placeholder="Find ticker or product">
+<select id="type" aria-label="Filter by check"><option value="">All checks</option></select></div></div>
+<div class="line"><strong id="counter" role="status"></strong><button class="link" id="reset">Reset filters</button></div>
+<div id="items"></div>
+<div class="line pagination"><span id="range"></span><div class="actions"><button id="back">Previous</button><button id="next">Next</button></div></div>
+</div>
+<p class="hint">A difference is a reason to compare products. Providers can have different terms, trading hours and controls. “No longer observed” describes the snapshot and does not establish a resolution.</p>
+<details id="archive"><summary>Signed history and source times</summary><div id="times"></div>
+<div class="actions"><select id="date" aria-label="Select UTC date"></select><button id="day">Download day JSON ↓</button>
+<a href="api/v1/manifest.json">Hourly manifest</a><a href="verify/manifest.json">Daily manifest</a></div>
+<p class="hint" id="checksum"></p></details>
+</section>
+<section class="panel docs" id="developers">
+<p class="eyebrow">DEVELOPER ACCESS</p><h2>Connect to TSV Watch</h2>
+<p>Read public JSON over HTTPS without a key. Each check has a ticker, source time, evidence links and a stable ID. A new change has its own event ID. Deduplicate deliveries with that ID.</p>
+<div class="endpoints">
+<a href="api/v1/assets.json"><code>GET /api/v1/assets.json</code><span>RWA ledger readings ↗</span></a>
+<a href="api/v1/snapshot.json"><code>GET /api/v1/snapshot.json</code><span>Open checks and source health ↗</span></a>
+<a href="api/v1/changes.json"><code>GET /api/v1/changes.json</code><span>Recent changes ↗</span></a>
+<a href="api/v1/alerts.xml"><code>GET /api/v1/alerts.xml</code><span>Subscribe via RSS ↗</span></a>
+<a href="api/v1/audit.csv"><code>GET /api/v1/audit.csv</code><span>Public audit export ↓</span></a>
+<a href="api/v1/manifest.json"><code>GET /api/v1/manifest.json</code><span>Daily archives and file hashes ↗</span></a>
+<a href="watch.json"><code>GET /watch.json</code><span>Daily directory and filings ↗</span></a>
+</div>
+<p>Paths start at <code>https://arashrahmaniii.github.io/tsv-watch</code>. Poll hourly. Check <code>sources</code> and <code>observed_at</code> before acting. Recent changes cover up to 30 days or 25,000 events. The feed carries 200. Use the dated files for older history.</p>
+<details><summary>Example query, signing and webhook format</summary>
+<pre>const root = "https://arashrahmaniii.github.io/tsv-watch/";
+const r = await fetch(root + "api/v1/snapshot.json");
+if (!r.ok) throw Error(r.status);
+const data = await r.json();
+console.table(data.findings.filter(x =&gt; x.ticker === "NVDA"));</pre>
+<p>Verify the exact bytes of <a href="api/v1/manifest.json">manifest.json</a> using its <a href="api/v1/manifest.sig">base64 Ed25519 signature</a> and the <a href="verify/public_key.pem">public key</a>, then compare the SHA-256 digest of each downloaded file against its entry. The daily release has its own signature.</p>
+<p>Operator-configured webhooks POST JSON with <code>id</code>, <code>at</code>, <code>events</code>, <code>active</code> and <code>sources</code>. Verify the HMAC-SHA256 of the raw body with your shared secret against <code>X-TSVW-Signature</code> (prefix <code>sha256=</code>) before parsing. Deduplicate <code>X-TSVW-Delivery</code> and return a 2xx response. No destinations are configured in this public page.</p>
+</details>
+<a class="button primary" href="./#serve">Review Team monitoring ↗</a>
+</section>
+<footer>TSV Watch · Public observations for review · <a href="./#method">Method and limitations</a></footer>
+</main>
+<dialog id="vault" aria-labelledby="vault-title"><form id="form">
+<div class="line"><h2 id="vault-title">Private watchlists</h2><button type="button" id="close" aria-label="Close">×</button></div>
+<p>Filter stock reports in this tab. The browser never uploads your list. Cloud alerts require separate onboarding. Lock it in a password-protected file to reopen it later.</p>
+<label>List name<input id="name" maxlength="60" placeholder="Portfolio review" spellcheck="false" autocomplete="off"></label>
+<label>Up to 500 public ticker symbols<textarea id="symbols" rows="4" placeholder="QQQ, NVDA, SPY" spellcheck="false"></textarea></label>
+<div class="actions"><button type="button" id="saved">Use starred tickers</button><button type="button" id="sample">Use example</button></div>
+<label>File password · at least 12 characters<input type="password" id="password" autocomplete="new-password"></label>
+<p class="hint">Needed only to lock or open a file. Passwords cannot be recovered. The CSV and PDF exports are unencrypted.</p>
+<div class="actions"><button type="button" id="lock">Save encrypted file</button><button type="button" id="unlock">Open encrypted file</button><input id="file" type="file" accept=".tsvw" hidden></div>
+<p id="problem" role="alert"></p>
+<div class="actions"><button class="primary" type="submit">Apply list</button><button type="button" id="all">Clear private list</button></div>
+</form></dialog>
+</body></html>

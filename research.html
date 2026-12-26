@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Six listings on the wrong network · TSV Watch Research</title>
+<meta name="description" content="How two BNB Chain nodes and a Sonic contract check changed six tokenized stock listings. Review the addresses, sources and limits of the finding.">
+<link rel="canonical" href="https://arashrahmaniii.github.io/tsv-watch/research.html"><link rel="stylesheet" href="operations.css"></head>
+<body><header><nav class="wrap"><a class="brand" href="./"><i aria-hidden="true"></i>TSV Watch</a><a href="assets.html">RWA Explorer</a><a href="operations.html">Operations</a><a class="button" href="./#serve">Team pricing</a></nav>
+<div class="wrap head"><div><p class="eyebrow">RESEARCH &nbsp; / &nbsp; 26 DEC 2026</p><h1>Six listings on the wrong network</h1>
+<p>Why a valid token address can still produce a bad inventory.</p></div></div></header>
+<main class="wrap"><section class="panel docs story">
+<p class="eyebrow">NETWORK RECONCILIATION &nbsp; / &nbsp; 25 DEC 2026 · 09:33 UTC</p>
+<p>Consider a position file with one row for bNVDA on BNB Chain. The address has 40 hexadecimal characters and looks valid. Two BNB Chain nodes returned no contract code there. Looking up the same address on Sonic produced a contract whose symbol matched bNVDA.</p>
+<p>We found this pattern on six rows in the listing data we checked. We excluded all six from the BNB Chain count. Each matching Sonic contract reported zero supply at the time of this check.</p>
+<h2>How to reproduce the check</h2>
+<p>Compare the network and address with <a href="https://api.backed.fi/api/v1/token">Backed’s product data</a>. Confirm the chain ID on each node. Request the deployed code at the address on BNB Chain using two independent endpoints. On Sonic, read the token symbol, decimals and total supply. Record the block and time when you repeat the check. Current results may differ from the observation below.</p>
+<div class="case"><strong><a href="./#stock=NVDA">bNVDA</a> · NVDA</strong>
+<code>0xa34c5e0abe843e10461e2c9586ea03e55dbcc495</code><div class="actions"><a href="https://bscscan.com/address/0xa34c5e0abe843e10461e2c9586ea03e55dbcc495">BNB Chain ↗</a>
+<a href="https://sonicscan.org/token/0xa34c5e0abe843e10461e2c9586ea03e55dbcc495">Sonic ↗</a></div></div><div class="case"><strong><a href="./#stock=GME">bGME</a> · GME</strong>
+<code>0x7212088a11b4d8f6fc90fbb3dfe793b45dd72323</code><div class="actions"><a href="https://bscscan.com/address/0x7212088a11b4d8f6fc90fbb3dfe793b45dd72323">BNB Chain ↗</a>
+<a href="https://sonicscan.org/token/0x7212088a11b4d8f6fc90fbb3dfe793b45dd72323">Sonic ↗</a></div></div><div class="case"><strong><a href="./#stock=GOOGL">bGOOGL</a> · GOOGL</strong>
+<code>0xebee37aaf2905b7bda7e3b928043862e982e8f32</code><div class="actions"><a href="https://bscscan.com/address/0xebee37aaf2905b7bda7e3b928043862e982e8f32">BNB Chain ↗</a>
+<a href="https://sonicscan.org/token/0xebee37aaf2905b7bda7e3b928043862e982e8f32">Sonic ↗</a></div></div><div class="case"><strong><a href="./#stock=MSTR">bMSTR</a> · MSTR</strong>
+<code>0xac28c9178acc8ba4a11a29e013a3a2627086e422</code><div class="actions"><a href="https://bscscan.com/address/0xac28c9178acc8ba4a11a29e013a3a2627086e422">BNB Chain ↗</a>
+<a href="https://sonicscan.org/token/0xac28c9178acc8ba4a11a29e013a3a2627086e422">Sonic ↗</a></div></div><div class="case"><strong><a href="./#stock=MSFT">bMSFT</a> · MSFT</strong>
+<code>0x374a457967ba24fd3ae66294cab08244185574b0</code><div class="actions"><a href="https://bscscan.com/address/0x374a457967ba24fd3ae66294cab08244185574b0">BNB Chain ↗</a>
+<a href="https://sonicscan.org/token/0x374a457967ba24fd3ae66294cab08244185574b0">Sonic ↗</a></div></div><div class="case"><strong><a href="./#stock=TSLA">bTSLA</a> · TSLA</strong>
+<code>0x14a5f2872396802c3cc8942a39ab3e4118ee5038</code><div class="actions"><a href="https://bscscan.com/address/0x14a5f2872396802c3cc8942a39ab3e4118ee5038">BNB Chain ↗</a>
+<a href="https://sonicscan.org/token/0x14a5f2872396802c3cc8942a39ab3e4118ee5038">Sonic ↗</a></div></div>
+<h2>What to change in an inventory</h2>
+<p>Use the combination of network ID and contract address as the identifier. Keep the original row, flag the network mismatch, and ask the source to confirm the intended deployment. Do not automatically move balances between networks or mark a holding worthless.</p>
+<p>Zero supply describes the contract reading at that time. The observation says nothing about redemption rights, trading availability, asset backing or ownership. These checks do not attribute an error to an issuer.</p>
+<div class="actions"><a class="button primary" href="operations.html">Check current exceptions</a><a href="watch.json">Latest network observations</a><a href="operations.html#archive">Signed history</a></div>
+<h2>Compare your coverage</h2><p>Bring ten public symbols to a review. We’ll show which checks apply, walk through the supporting records and identify any gaps before you decide whether to subscribe.</p>
+<a class="button primary" href="./#serve">See Team monitoring · €99 per month</a>
+</section><footer>TSV Watch · Independent research · <a href="./#method">Method and limitations</a></footer></main></body></html>

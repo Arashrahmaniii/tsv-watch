@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RWA Explorer · TSV Watch</title>
+<meta name="description" content="Check onchain quantities for BUIDL, BENJI, OUSG, USDY, PAXG, USDC and EURC. Trace each observation to a network, address, time and issuer reference.">
+<link rel="canonical" href="https://arashrahmaniii.github.io/tsv-watch/assets.html">
+<link rel="stylesheet" href="operations.css"><script defer src="proof.js"></script><script defer src="assets.js"></script>
+</head><body>
+<header><nav class="wrap"><a class="brand" href="./"><i aria-hidden="true"></i>TSV Watch</a><a href="./#monitor">Stocks</a><a href="operations.html">Operations</a><a href="research.html">Research</a><a class="button" href="./#serve">Team pricing</a></nav>
+<div class="wrap head"><div><p class="eyebrow">REAL-WORLD ASSETS</p><h1>RWA Explorer</h1>
+<p>Trace a token to its network, issuer reference and latest ledger reading.</p></div>
+<div class="proof"><strong id="trust">Checking signature…</strong><span id="asof"></span></div></div></header>
+<main class="wrap"><p id="error" role="alert" hidden></p>
+<section id="live" hidden><div class="totals" id="totals"></div>
+<div class="bar"><div><h2>Asset directory</h2><p id="counter" role="status"></p></div>
+<div class="actions"><a href="#method">How to read this</a><button id="csv">Export CSV ↓</button><button id="print">Print / PDF</button></div></div>
+<div class="panel">
+<div class="tools"><input type="search" placeholder="Search name, symbol or address" id="q" aria-label="Search assets">
+<div class="inputs"><select id="category" aria-label="Asset class"><option value="">All asset classes</option></select>
+<select id="chain" aria-label="Network"><option value="">All networks</option></select><button class="link" id="reset">Reset</button></div></div>
+<div class="asset headline"><span>Asset</span><span>Network</span><span>Quantity in token units</span><span>Change since prior read</span><span>Evidence</span></div>
+<div id="items"></div></div><p class="hint">Select a row for the full reading and evidence. A dash means no comparable reading. Changes use the previous successful check for the same deployment. Times are UTC.</p></section>
+<section class="panel docs" id="method"><p class="eyebrow">MEASUREMENT GUIDE</p><h2>What the numbers mean</h2>
+<p>TSV Watch samples a selected registry. A token can have multiple deployments. The same ticker on two networks does not imply the same contract, rights or redemption route.</p>
+<div class="guide"><div><strong>Contract total supply</strong><p>We check the network ID and token symbol and read supply and decimals at a specific recent block. A chain reorganization can change a recent reading.</p></div>
+<div><strong>Stellar balances</strong><p>We match the issuer and asset code, then read the authorized trustline balances from Horizon. Other balances and positions can sit outside that measure.</p></div>
+<div><strong>Algorand asset total</strong><p>We check the asset ID and unit name. The configured total includes reserved units. It can greatly exceed the number in public hands.</p></div></div>
+<p>These figures do not measure outstanding claims across networks, circulating supply, AUM, price, net asset value or backing. We do not add them together. A signature identifies the publisher and protects file integrity. It cannot certify an issuer or a reserve.</p>
+<p>The registry pairs product information with network records. Some issuer links describe the product only. Verify each contract independently before use. A retained value keeps its original time when a check fails. The update target is hourly and may be delayed.</p>
+<div class="actions"><a class="button primary" href="api/v1/assets.json">Read the JSON data ↗</a><a href="operations.html#archive">Download daily history</a><a href="operations.html#developers">Verify signatures</a><a href="research.html">Network case study</a></div>
+</section><footer>TSV Watch · Independent public observations · <a href="./#serve">Contact the team</a></footer></main></body></html>
