@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T09:24:58Z",
+  "generated_at": "2026-12-28T10:20:44Z",
   "newest_notice": "2026-12-10",
-  "token_date": "2026-12-27T09:28:55Z",
+  "token_date": "2026-12-28T10:23:13Z",
   "companies": [
     {
       "company": "The Goldman Sachs Group, Inc.",
@@ -1440,7 +1440,9 @@
       "earliest": "2026-11-03",
       "tokens": 4,
       "chains": 14,
-      "issuer_halted": []
+      "issuer_halted": [
+        "hdon"
+      ]
     },
     {
       "company": "UnitedHealth Group Incorporated",
