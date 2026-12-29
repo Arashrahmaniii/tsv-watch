@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T10:20:44Z",
+  "generated_at": "2026-12-29T00:17:57Z",
   "newest_notice": "2026-12-10",
-  "token_date": "2026-12-28T10:23:13Z",
+  "token_date": "2026-12-29T00:20:29Z",
   "companies": [
     {
       "company": "The Goldman Sachs Group, Inc.",
@@ -610,7 +610,9 @@
       "earliest": "2026-10-30",
       "tokens": 5,
       "chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "hpeon"
+      ]
     },
     {
       "company": "Intel Corporation",

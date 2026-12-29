@@ -1,9 +1,9 @@
 {
-  "token_date": "2026-12-28T10:23:13Z",
-  "split_date": "2026-12-28T10:23:13Z",
+  "token_date": "2026-12-29T00:20:29Z",
+  "split_date": "2026-12-29T00:20:29Z",
   "split_calendar": {
     "name": "Stock Analysis",
-    "through": "2026-12-29",
+    "through": "2026-12-30",
     "url": "https://stockanalysis.com/actions/splits/"
   },
   "splits": [
@@ -214,13 +214,13 @@
       "live_chains": 19,
       "issuer_halted": []
     },
-    "SPCX": {
-      "live_tokens": 12,
+    "CRCL": {
+      "live_tokens": 10,
       "live_chains": 15,
       "issuer_halted": []
     },
-    "CRCL": {
-      "live_tokens": 10,
+    "SPCX": {
+      "live_tokens": 12,
       "live_chains": 15,
       "issuer_halted": []
     },
@@ -311,14 +311,14 @@
       "live_chains": 15,
       "issuer_halted": []
     },
-    "AMD": {
-      "live_tokens": 9,
-      "live_chains": 14,
-      "issuer_halted": []
-    },
     "MRVL": {
       "live_tokens": 8,
       "live_chains": 15,
+      "issuer_halted": []
+    },
+    "AMD": {
+      "live_tokens": 9,
+      "live_chains": 14,
       "issuer_halted": []
     },
     "GOOG": {
@@ -401,19 +401,14 @@
       "live_chains": 14,
       "issuer_halted": []
     },
-    "USAR": {
-      "live_tokens": 5,
-      "live_chains": 12,
-      "issuer_halted": []
-    },
-    "NOW": {
-      "live_tokens": 6,
-      "live_chains": 14,
-      "issuer_halted": []
-    },
     "ARM": {
       "live_tokens": 7,
       "live_chains": 13,
+      "issuer_halted": []
+    },
+    "USAR": {
+      "live_tokens": 5,
+      "live_chains": 12,
       "issuer_halted": []
     },
     "GLW": {
@@ -421,9 +416,19 @@
       "live_chains": 13,
       "issuer_halted": []
     },
+    "NOW": {
+      "live_tokens": 6,
+      "live_chains": 14,
+      "issuer_halted": []
+    },
     "COST": {
       "live_tokens": 6,
       "live_chains": 14,
+      "issuer_halted": []
+    },
+    "AMAT": {
+      "live_tokens": 5,
+      "live_chains": 12,
       "issuer_halted": []
     },
     "APP": {
@@ -434,11 +439,6 @@
     "LLY": {
       "live_tokens": 8,
       "live_chains": 15,
-      "issuer_halted": []
-    },
-    "AMAT": {
-      "live_tokens": 5,
-      "live_chains": 12,
       "issuer_halted": []
     },
     "KO": {
@@ -471,14 +471,14 @@
       "live_chains": 14,
       "issuer_halted": []
     },
-    "CRWD": {
-      "live_tokens": 5,
-      "live_chains": 14,
-      "issuer_halted": []
-    },
     "NKE": {
       "live_tokens": 6,
       "live_chains": 13,
+      "issuer_halted": []
+    },
+    "CRWD": {
+      "live_tokens": 5,
+      "live_chains": 14,
       "issuer_halted": []
     },
     "DELL": {
@@ -529,7 +529,9 @@
     "HPE": {
       "live_tokens": 5,
       "live_chains": 13,
-      "issuer_halted": []
+      "issuer_halted": [
+        "hpeon"
+      ]
     },
     "KLAC": {
       "live_tokens": 4,
@@ -544,7 +546,9 @@
     "GLXY": {
       "live_tokens": 5,
       "live_chains": 14,
-      "issuer_halted": []
+      "issuer_halted": [
+        "glxyon"
+      ]
     },
     "WMT": {
       "live_tokens": 5,
@@ -600,11 +604,11 @@
       "live_chains": 13,
       "issuer_halted": []
     },
-    "ARCO": {
+    "CNTN": {
       "live_tokens": 0,
       "live_chains": 0
     },
-    "CNTN": {
+    "ARCO": {
       "live_tokens": 0,
       "live_chains": 0
     }
