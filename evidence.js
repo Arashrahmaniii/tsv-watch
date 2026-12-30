@@ -129,7 +129,7 @@ start(["latest.json"], ({values:[d],manifest,checked,manifestHash})=>{
    for(const select of desk.querySelectorAll("[data-choice]"))select.onchange=()=>{
      selected[Number(select.dataset.choice)]=select.value;location.hash=href("compare",selected.join(","));
    };
-   $("pair-export").onclick=()=>csv(exportRows,"tsv-comparison-"+d.at.slice(0,10));
+   $("pair-export").onclick=()=>csv(exportRows,"tsd-watch-comparison-"+d.at.slice(0,10));
  }
  function directory(rows,labels,filters,row,match="",per=20){
    const choices=filters.map(([label,read])=>{
@@ -294,7 +294,7 @@ start(["latest.json"], ({values:[d],manifest,checked,manifestHash})=>{
 curl 'http://127.0.0.1:8765/api/v1/assets/x-nvda/history?field=total_supply&amp;limit=20'</pre><p>Collection responses include at, total, offset, limit and items. GET endpoints include assets, issuers, deployments, networks, reconciliation, sources, discrepancies, alerts and analytics/market-overview.</p></div>`;
  }
  async function exportFile(name){
-   try{download(await checked(name),"text/csv;charset=utf-8","tsv-watch-"+d.at.slice(0,10)+"-"+name)}
+   try{download(await checked(name),"text/csv;charset=utf-8","tsd-watch-"+d.at.slice(0,10)+"-"+name)}
    catch{problem("The file no longer matches this release. Reload before downloading.")}
  }
  desk.addEventListener("click",event=>{const el=event.target.closest("[data-file]");if(el)exportFile(el.dataset.file)});
@@ -309,7 +309,7 @@ curl 'http://127.0.0.1:8765/api/v1/assets/x-nvda/history?field=total_supply&amp;
      desk.innerHTML=heading("Observation",assets.get(o.asset_id).symbol+" · "+title(o.field),link("asset",o.asset_id,"← Product record"))+evidence(o);
    }else if(key==="asset"||key==="observation")desk.innerHTML=empty("Record unavailable in the current window.")+'<a href="#products">View products →</a>';
    else ({overview,positions,compare:sideBySide,products,comparisons:()=>compare(arg,false),alerts:()=>compare(arg,true),issuers:issuerView,networks,sources,developers})[selected](arg);
-   document.title=(desk.querySelector("h2")?.textContent||views[selected])+" · TSV Watch";
+   document.title=(desk.querySelector("h2")?.textContent||views[selected])+" · TSD Watch";
  }
  window.addEventListener("hashchange",()=>{render();desk.focus({preventScroll:true});$("views").scrollIntoView()});
  render();
@@ -547,7 +547,7 @@ COINx,ethereum,0x364f210f430ec2448fc68a49203040f6124096f0,7,2026-12-21T00:00:00Z
     box.oninput=()=>{ticket++;raw=box.value;sample=false;$("example-status").textContent="";message()};
     $("example-positions").onclick=()=>{set(demo,true);$("run-positions").focus()};
     $("clear-positions").onclick=()=>{rows=[];query=filter="";set("");box.focus()};
-    $("position-template").onclick=()=>download(kit.columns.join(",")+"\r\n","text/csv;charset=utf-8","tsv-watch-template.csv");
+    $("position-template").onclick=()=>download(kit.columns.join(",")+"\r\n","text/csv;charset=utf-8","tsd-watch-template.csv");
     async function read(files){
       set("");
       const id=ticket;
@@ -644,7 +644,7 @@ COINx,ethereum,0x364f210f430ec2448fc68a49203040f6124096f0,7,2026-12-21T00:00:00Z
     for(const [id,delta] of [["pos-prev",-1],["pos-next",1]])$(id).onclick=()=>{page+=delta;draw();q.focus()};
     $("edit-positions").onclick=()=>{input();refreshCoverage();$("positions-paste").focus()};
     $("remove-positions").onclick=()=>{rows=[];raw=query=filter="";sample=false;input();refreshCoverage();$("positions-paste").focus()};
-    const filename="tsv-watch-"+(sample?"example-":"")+"positions-"+d.at.slice(0,10);
+    const filename="tsd-watch-"+(sample?"example-":"")+"positions-"+d.at.slice(0,10);
     $("pos-csv").onclick=()=>updateReview()&&csv([[...fields,...Object.keys(audit)],...view.map(r=>[...fields.map(k=>r[k]),...Object.values(audit)])],filename);
     $("pos-json").onclick=()=>updateReview()&&download(JSON.stringify({schema:"tsv-watch/positions-1",...audit,rows},null,2),"application/json",filename+".json");
     checkOpenReview=updateReview;

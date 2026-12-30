@@ -3,16 +3,16 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
-<title>API &amp; MCP · TSV Watch</title>
-<meta name="description" content="Explore verified public data, run a local REST API and connect a read-only MCP client to TSV Watch.">
+<title>API &amp; MCP · TSD Watch</title>
+<meta name="description" content="Explore verified public data, run a local REST API and connect a read-only MCP client to TSD Watch.">
 <link rel="canonical" href="https://arashrahmaniii.github.io/tsv-watch/developers.html">
 <link rel="stylesheet" href="operations.css?v=c5e0ff41bb41ffab" integrity="sha256-xeD/QbtB/6tyD/1rxbiEPA+oFZ0yv3qqA2Wx+TCG8zY="><link rel="stylesheet" href="developers.css?v=ac7bab3be303e325" integrity="sha256-rHurO+MD4yW0+mhcjBXiTZhEF4L/J9mApOojGN9syN8=">
-<script defer src="proof.js?v=e77cc9a3e6a3e4cb" integrity="sha256-53zJo+aj5Mu3gjtgBbVIIBNicH/O2ru69QepEugLOQo="></script><script defer src="developers.js?v=10024e1f1a998afa" integrity="sha256-EAJOHxqZivpyDUdAV2kki4s47yFlOCoZtOTxIiLPxkQ="></script>
+<script defer src="proof.js?v=cc3b7940f2a0c50f" integrity="sha256-zDt5QPKgxQ+sAzxYKbBBaTTIvzV+qS+vM/D9u+n+sgc="></script><script defer src="developers.js?v=10024e1f1a998afa" integrity="sha256-EAJOHxqZivpyDUdAV2kki4s47yFlOCoZtOTxIiLPxkQ="></script>
 </head><body>
-<header><nav class="wrap"><a class="brand" href="./"><i aria-hidden="true"></i>TSV Watch</a><a href="./#monitor">Stocks</a><a href="operations.html">Operations</a><a href="evidence.html">Evidence</a><a href="operations.html#trust-center">Trust center</a><a class="button" href="./#serve">Team Pro</a></nav>
+<header><nav class="wrap"><a class="brand" href="./"><i aria-hidden="true"></i>TSD Watch</a><a href="./#monitor">Stocks</a><a href="operations.html">Operations</a><a href="evidence.html">Evidence</a><a href="operations.html#trust-center">Trust center</a><a class="button" href="./#serve">Team Pro</a></nav>
 <div class="wrap head"><div><p class="eyebrow">DEVELOPERS</p><h1>API &amp; MCP</h1>
 <p>Read signed files directly or query them locally from your application or AI assistant.</p></div>
-<div class="actions"><a href="public.openapi.json" download>Public OpenAPI ↓</a><a class="button primary" href="tsvwatch_bridge.py" download>Download Python adapter ↓</a></div></div></header>
+<div class="actions"><a href="public.openapi.json" download>Public OpenAPI ↓</a><a class="button primary" href="tsdwatch_bridge.py" download>Download Python adapter ↓</a></div></div></header>
 <main class="wrap">
 <div class="jump"><a href="#public">Public API</a><a href="#local">Local REST</a><a href="#mcp">MCP setup</a><a href="#integrity">Verification</a></div>
 <section id="public" class="panel">
@@ -34,14 +34,14 @@
 <div class="columns">
 <section id="local" class="panel">
 <p class="eyebrow">02 &nbsp; / &nbsp; LOCAL REST</p><h2>Query one ticker</h2>
-<p>Download <a href="tsvwatch_bridge.py" download>tsvwatch_bridge.py</a>. Review the script, then run it from its folder with <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> and Python 3.11 or later. The first run installs dependencies.</p>
-<div class="terminal"><pre id="serve">uv run --script tsvwatch_bridge.py serve</pre><button data-copy="serve">Copy</button></div>
+<p>Download <a href="tsdwatch_bridge.py" download>tsdwatch_bridge.py</a>. Review the script, then run it from its folder with <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> and Python 3.11 or later. The first run installs dependencies.</p>
+<div class="terminal"><pre id="serve">uv run --script tsdwatch_bridge.py serve</pre><button data-copy="serve">Copy</button></div>
 <p>In another terminal, check coverage and review a ticker.</p>
 <div class="terminal"><pre id="query">curl -fsS http://127.0.0.1:8766/api/v1/health
 curl -fsS http://127.0.0.1:8766/api/v1/securities/SNDK
 curl -fsS "http://127.0.0.1:8766/api/v1/exceptions?ticker=MSFT"</pre><button data-copy="query">Copy</button></div>
 <p>The local service exposes its schema at <code>/openapi.json</code>. List requests accept <code>limit</code> from 1 to 50 and a zero-based <code>offset</code>. A null <code>next_offset</code> ends the list. An unknown ticker returns <code>matched: false</code>.</p>
-<p>Downloads follow your configured HTTP, HTTPS or SOCKS proxy. Only requests for fixed public files leave the adapter. For offline use, add <code>--directory /path/to/tsv-watch</code> with a full public checkout. Keep the service on your own computer.</p>
+<p>Downloads follow your configured HTTP, HTTPS or SOCKS proxy. Only requests for fixed public files leave the adapter. For offline use, add <code>--directory /path/to/public-checkout</code> with a full public checkout. Keep the service on your own computer.</p>
 </section>
 <section id="mcp" class="panel">
 <p class="eyebrow">03 &nbsp; / &nbsp; MODEL CONTEXT PROTOCOL</p><h2>Connect an assistant</h2>
@@ -50,10 +50,10 @@ curl -fsS "http://127.0.0.1:8766/api/v1/exceptions?ticker=MSFT"</pre><button dat
 <p>For a stdio client, use this configuration instead. Replace the example path with the absolute path to the downloaded file. The client starts the process.</p>
 <div class="terminal"><pre id="config">{
   "mcpServers": {
-    "tsv-watch": {
+    "tsd-watch": {
       "command": "uv",
       "args": ["run", "--script",
-        "/path/to/tsvwatch_bridge.py", "mcp"]
+        "/path/to/tsdwatch_bridge.py", "mcp"]
     }
   }
 }</pre><button data-copy="config">Copy</button></div>
@@ -75,7 +75,7 @@ curl -fsS "http://127.0.0.1:8766/api/v1/exceptions?ticker=MSFT"</pre><button dat
 <p>The adapter verifies Ed25519 signatures against a pinned public key and checks each file’s SHA-256 digest. Failed verification stops that query. The health tool reports partial coverage if only some releases are available. Verified data stays cached for up to 90 seconds online and 15 seconds offline. File changes trigger a fresh check. After a failure the adapter waits five seconds before retrying that release.</p>
 <p>To update, download the latest adapter and restart your client or local server. Keep it on your own computer. It accepts local clients and rejects browser requests marked as coming from other origins. The server limits concurrency to 16 connections and handles MCP calls as stateless JSON requests with a 50-second timeout. Use the stdio option if you don’t need an HTTP service.</p>
 <p>Read warnings and observation times. Operations is flagged after 40 minutes, the directory after 28 hours and evidence after 12 hours. Compare manifest hashes across pages. A source may be older than its release. Missing evidence cannot confirm eligibility, solvency or asset backing.</p>
-<p>Review the adapter source before running it. Compare its SHA-256 digest with this build fingerprint and the <a href="https://github.com/Arashrahmaniii/tsv-watch/blob/main/tsvwatch_bridge.py">GitHub copy</a>. The data signatures cover the listed data files only.</p><code id="fingerprint">cd2cbe994085110cacf34cf6a98dc187ed69404835fb3a8c14243b04c7a4e536</code>
+<p>Review the adapter source before running it. Compare its SHA-256 digest with this build fingerprint and the <a href="https://github.com/Arashrahmaniii/tsv-watch/blob/main/tsdwatch_bridge.py">GitHub copy</a>. The data signatures cover the listed data files only.</p><code id="fingerprint">dcacc73320bb199eb92eff5b23f7edbdfa2e476a971ef5b5aa7ff0d59751b20e</code>
 <p><a href="operations.html#trust-center">Verify release history</a> · <a href="evidence.html#developers">Evidence methodology</a> · <a href="./#serve">Discuss coverage</a></p></section>
-</main><footer class="wrap"><p>TSV Watch · Public research. Confirm product details with the provider.</p></footer>
+</main><footer class="wrap"><p>TSD Watch · Public research. Confirm product details with the provider.</p></footer>
 </body></html>

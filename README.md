@@ -1,11 +1,11 @@
-# TSV Watch · Tokenized stock monitor
+# TSD Watch · Tokenized Securities Data
 
 Venue notices name issuers and funds that object to tokenized trading. Check the first
 and latest source notices for each venue. Dates refer to the notices, not receipt dates.
 
 - Search or save tickers at https://arashrahmaniii.github.io/tsv-watch/
 - [API and MCP guide](https://arashrahmaniii.github.io/tsv-watch/developers.html) · [Public OpenAPI](https://arashrahmaniii.github.io/tsv-watch/public.openapi.json)
-  Download tsvwatch_bridge.py and run `uv run --script tsvwatch_bridge.py serve` to query signed
+  Download [tsdwatch_bridge.py](https://arashrahmaniii.github.io/tsv-watch/tsdwatch_bridge.py) and run `uv run --script tsdwatch_bridge.py serve` to query signed
   data on your computer. Use `mcp` instead of `serve` for standard input/output clients.
 - Download objections.csv (one row per issuer and venue), objections.json (grouped by issuer),
   named.json (securities named without a recorded objection at that venue) and venues.json.
@@ -16,7 +16,7 @@ and latest source notices for each venue. Dates refer to the notices, not receip
   subscribe to https://arashrahmaniii.github.io/tsv-watch/stocks/A/watch-AAPL.xml in any RSS reader.
   Verify feeds.json against the signed daily manifest, then check the feed against its digest.
   Entries marked "retired" keep the same URL with a coverage notice and no items until
-  coverage resumes. This label only describes TSV Watch coverage.
+  coverage resumes. This label only describes TSD Watch coverage.
 - watch.json includes the matched issuer directory, source timestamps, provider status flags,
   covered SEC filings and event history. Treat missing data as unknown. Calendar coverage varies.
   A provider flag refers to that product only. The site does not provide trading clearance.
@@ -29,5 +29,5 @@ The original public key signs the exact bytes of verify/cloud-key.json in verify
 The record identifies the authorized cloud signing key. The original key is preserved in
 verify/original_public_key.pem and in the site history before the transition.
 
-Data licence — CC BY 4.0. Cite TSV Watch, “Issuer objections to tokenized trading”, https://arashrahmaniii.github.io/tsv-watch/
+Data licence — CC BY 4.0. Cite TSD Watch, “Issuer objections to tokenized trading”, https://arashrahmaniii.github.io/tsv-watch/
 Contact arashrahmaniii696@gmail.com

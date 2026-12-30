@@ -177,7 +177,7 @@ function calendarFile(events,release){
     return result;
   };
   const stamp=new Date(release.manifest.signed_at).toISOString().slice(0,19).replace(/[-:]/g,"")+"Z";
-  const lines=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//TSV Watch//Market dates//EN","CALSCALE:GREGORIAN"];
+  const lines=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//TSD Watch//Market dates//EN","CALSCALE:GREGORIAN"];
   for(const e of events){
     const summary=clean(e.ticker+" · "+e.title);
     const description=clean("Check the issuer before acting. Market date only. Snapshot "+release.manifest.signed_at+" UTC. Manifest SHA-256 "+release.manifestHash);

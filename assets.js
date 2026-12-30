@@ -73,7 +73,7 @@ start(["assets.json"],({values:[data],checked,manifestHash})=>{
       range.oninput=show;show();
       $("points-csv").onclick=()=>{
         const keys=["ticker","network","address","measure","quantity","observed_at","change","compared_at","height","source","explorer"];
-        csv([[...keys,"signed_utc","manifest_sha256"],...series.map(r=>[...keys.map(k=>r[k]),data.at,manifestHash])],"tsv-history-"+asset.ticker+"-"+asset.network);
+        csv([[...keys,"signed_utc","manifest_sha256"],...series.map(r=>[...keys.map(k=>r[k]),data.at,manifestHash])],"tsd-watch-history-"+asset.ticker+"-"+asset.network);
       };
     }
     select.onchange=period.onchange=draw;draw();
@@ -101,7 +101,7 @@ start(["assets.json"],({values:[data],checked,manifestHash})=>{
   $("print").onclick=()=>window.print();
   $("csv").onclick=()=>{
     const fields=["ticker","name","category","network","chain_id","address","measure","quantity","change","compared_at","status","observed_at","height","block_hash","block_at","source","explorer"];
-    csv([[...fields,"signed_utc","manifest_sha256"],...view.map(r=>[...fields.map(k=>r[k]),data.at,manifestHash])],"tsv-rwa-"+data.at.slice(0,10));
+    csv([[...fields,"signed_utc","manifest_sha256"],...view.map(r=>[...fields.map(k=>r[k]),data.at,manifestHash])],"tsd-watch-rwa-"+data.at.slice(0,10));
   };
   render();
   historyPanel().catch(()=>{$("trend-status").textContent="Could not display history. Use the ledger history CSV below.";$("trend").hidden=true;});

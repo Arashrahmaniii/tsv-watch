@@ -79,7 +79,7 @@ function trustCenter(){
         return {folder,signed_at:r.manifest.signed_at,manifest_sha256:r.manifestHash,manifest_text:r.raw,
           signature:r.signature,checked_files:[...r.verified].sort(),age_limit_minutes:releases[folder].minutes};
       })};
-    download(JSON.stringify(receipt,null,2),"application/json","tsv-verification-"+checkedAt.slice(0,10)+".json");
+    download(JSON.stringify(receipt,null,2),"application/json","tsd-watch-verification-"+checkedAt.slice(0,10)+".json");
   };
   again.onclick=check;
   panel.ontoggle=()=>{if(panel.open&&!loaded)check();};
@@ -96,7 +96,7 @@ trustCenter();
 start(["snapshot.json","changes.json"],({values:[data,history],manifest,checked,manifestHash})=>{
   if(data.daily_hash!==manifest.daily_hash||data.active!==data.findings.length)throw Error("Inconsistent operations release");
   $("gaps").onclick=async()=>{
-    try {download(await checked("nasdaq-gaps.csv"),"text/csv;charset=utf-8","tsv-watch-nasdaq-gaps.csv");}
+    try {download(await checked("nasdaq-gaps.csv"),"text/csv;charset=utf-8","tsd-watch-nasdaq-gaps.csv");}
     catch {problem("Could not verify the volume gaps. Refresh for the latest signed files.");}
   };
   const labels={network:"Network",halt:"Halt",pause:"Pause flag",split:"Split",difference:"Provider difference",notice:"Notice",objection:"Objection",filing:"Filing",dividend:"Dividend"};
@@ -141,7 +141,7 @@ start(["snapshot.json","changes.json"],({values:[data,history],manifest,checked,
   for(const key of Object.keys(manifest.files).filter(f=>/^history\/\d{4}-\d\d-\d\d\.json$/.test(f)).sort().reverse())$("date").add(new Option(key.slice(8,18),key));
   $("day").onclick=async()=>{
     const file=$("date").value;
-    try{download(await checked(file),"application/json","tsv-watch-"+file.slice(8));}
+    try{download(await checked(file),"application/json","tsd-watch-"+file.slice(8));}
     catch {problem("That file could not be verified. Reload the page for the latest signed index.");}
   };
   if(location.hash==="#archive"){$("archive").open=true;setTimeout(()=>$("archive").scrollIntoView(),0);}
@@ -200,7 +200,7 @@ start(["snapshot.json","changes.json"],({values:[data,history],manifest,checked,
     const fields=["ticker","kind","title","transition","at","observed_at","first_seen","fresh","id","review","url","sources"];
     const columns=[...fields,"finding_id","local_decision","decision_utc","signed_utc","manifest_sha256","release_overdue"];
     csv([columns,...view.map(r=>[...fields.map(k=>k==="sources"?r.sources.join(" | "):r[k]),r.finding_id||r.id,
-      tab==="active"?decision(r):"",tab==="active"?decisions.get(r.id)?.at||"":"",data.at,manifestHash,ago(data.at)>40])],"tsv-"+tab+"-"+data.at.slice(0,10));
+      tab==="active"?decision(r):"",tab==="active"?decisions.get(r.id)?.at||"":"",data.at,manifestHash,ago(data.at)>40])],"tsd-watch-"+tab+"-"+data.at.slice(0,10));
   };
   $("print").onclick=()=>{let keep=page;size=Math.max(view.length,1);page=0;render();window.print();size=15;page=keep;render();};
   const vault=$("vault"), say=s=>$("problem").textContent=s;

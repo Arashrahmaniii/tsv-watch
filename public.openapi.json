@@ -1,7 +1,7 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "title": "TSV Watch public data",
+    "title": "TSD Watch public data",
     "version": "1.0.0",
     "description": "Read signed snapshots over HTTPS. Public files are complete downloads. Use the local adapter for filtered queries. Verify manifest.sig over the raw manifest bytes before trusting file hashes."
   },
