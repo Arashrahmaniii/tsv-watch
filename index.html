@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-i/w8BIg/R1g6zpc2cQbzvQR8FHCWryjyFQThgiTZ0BU='; style-src 'sha256-BSvkpZIdWUIleWg6652zleE9fSKHY8djJdL56rjXcgg='; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-EsPmRnejrv11MRovnUvz70QCBZms5yrL1DWARu8ftrk='; style-src 'sha256-geB59rztAHdlGTeCF+jm0Ntg+/KcaCg3VvMjnlz3NDA='; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TSV Watch | RWA data and tokenized stock monitor</title>
 <meta name="description" content="Check tokenized stocks and funds against venue notices and ledger evidence. Match positions by network and contract, review dated factors and export a CSV locally.">
@@ -418,15 +418,23 @@ a.btn:not(.primary):not(.team){color:#144778}
  .filters button span{display:none}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-#contact{display:grid;grid-template-columns:1.55fr 1fr;gap:46px;align-items:center;margin-top:30px;padding:36px;background:linear-gradient(116deg,#102338,#163d4b)}
+#contact{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:start;margin-top:30px;padding:36px;background:linear-gradient(116deg,#102338,#163d4b)}
 #contact .links{justify-content:flex-start;display:flex;flex-wrap:wrap;margin-top:20px;gap:10px}
 #contact .btn:not(.primary){background:white;color:#163b56}
 #serve{scroll-margin:32px}
-#serve .team-eyebrow{font:600 11px var(--mono);letter-spacing:1.2px;color:#7ce6c4}
-#serve h2{color:white;font-size:clamp(22px,2.4vw,30px);line-height:1.25;margin:8px 0 14px}
-#serve p{line-height:1.55;font-size:15px;max-width:62ch}
+.team-intro .team-eyebrow{font:600 11px var(--mono);letter-spacing:1.2px;color:#7ce6c4}
+.team-intro h2{color:white;font-size:clamp(22px,2.4vw,30px);line-height:1.25;margin:8px 0 14px}
+.team-intro p{line-height:1.55;font-size:15px;max-width:62ch}
 .team-offer{padding:22px;border-radius:12px;border:1px solid #769eaa65;background:#071e2e75}
-.team-offer h3{font-size:15px;color:#fff;margin:0}
+.team-offer h3,.team-steps h3{font-size:17px;color:#fff;margin:0}
+.team-steps{margin-top:24px;padding-top:20px;border-top:1px solid #ffffff38}
+.team-steps ol{padding-left:20px;margin:12px 0 0}
+.team-steps li{padding-left:5px;margin:10px 0;color:#d2e7ec;font-size:14px;line-height:1.5}
+.team-steps li::marker{font-weight:bold;color:#76e3c2}
+.team-steps strong{color:white}
+#contact .team-offer .btn.trial{display:flex;justify-content:center;color:#a6f1dc;background:transparent;border-color:#76e3c2;text-decoration:none}
+#contact .team-offer .btn.trial:hover{background:#1b4856}
+#contact .team-offer .btn.primary:hover{background:#9df2db}
 .team-price{font-size:14px;color:#c1d9e8;margin:2px 0 12px}
 .team-price strong{color:#fff;font-size:35px;letter-spacing:-1px;margin-right:5px}
 #contact .team-offer .btn.primary{display:flex;justify-content:center;background:#76e3c2;color:#0c2438;min-height:43px}
@@ -450,8 +458,8 @@ a.btn:not(.primary):not(.team){color:#144778}
 #contact .manual summary{cursor:pointer;color:#a6f1dc}
 #contact .manual textarea{width:100%;min-height:145px;margin-top:8px;font:14px/1.5 system-ui;color:#112943;border-radius:6px;padding:10px}
 #contact .manual code{display:block;color:white;overflow-wrap:anywhere;margin:8px 0}
-@media(max-width:850px){#contact{grid-template-columns:1fr;gap:20px;padding:22px}.team-offer{padding:18px}}
-@media(max-width:470px){#contact{padding:18px}#contact .links .btn{width:100%;justify-content:center}#serve p{font-size:14px}}
+@media(max-width:850px){#contact{grid-template-columns:1fr;gap:20px;padding:22px}.team-offer{padding:18px;order:-1}}
+@media(max-width:470px){#contact{padding:18px}#contact .links .btn{width:100%;justify-content:center}.team-intro p{font-size:14px}}
 @media print{
  body{background:white!important;color:#111;overflow:visible!important}
  body>header,body>main,body>footer,dialog,dialog::backdrop{display:none!important}
@@ -484,7 +492,7 @@ a.btn:not(.primary):not(.team){color:#144778}
   <a class="section-link" href="#calendar">Calendar</a><a class="section-link" href="#data">Data</a>
   <a class="section-link" href="developers.html">API &amp; MCP</a>
   <a class="section-link" href="operations.html#trust-center">Trust center</a>
-  <a class="rss" href="alerts.xml">Alerts ↗</a><a class="btn team" href="#serve">Team pricing</a>
+  <a class="rss" href="alerts.xml">Alerts ↗</a><a class="btn team" href="#serve">Team Pro</a>
 </nav>
 <div class="hero">
   <div class="intro">
@@ -682,14 +690,22 @@ a.btn:not(.primary):not(.team){color:#144778}
   </div>
 </section>
   <section id="contact" aria-labelledby="team-title">
-    <div id="serve">
+    <div class="team-intro">
       <span class="team-eyebrow">FREE MONITOR</span>
       <h2 id="team-title">Check a list whenever you need to</h2>
       <p>Scan up to 500 tickers at a time, save a watchlist in this browser and export your results. Source links, signed files and RSS stay free. No account required.</p>
-      <div class="links"><button type="button" class="btn" id="team-check">Check my list free</button><button id="example-csv" class="btn" type="button">Sample Team CSV ↓</button></div>
+      <div class="links"><button type="button" class="btn" id="team-check">Check my list free</button><button id="example-csv" class="btn" type="button">Sample Team Pro CSV ↓</button></div>
       <p role="status" id="sample-note"></p>
+      <div class="team-steps">
+        <h3>How to start Team Pro</h3>
+        <ol>
+          <li><strong>Contact us.</strong> We’ll check coverage with you and agree on a list, a recipient and a delivery time.</li>
+          <li><strong>Choose a transfer method.</strong> We’ll send a payment reference and private instructions for a card or wallet transfer. Confirm the amount and destination with your contact before paying.</li>
+          <li><strong>Receive your reports.</strong> Once we confirm payment, we’ll email your service dates and deliver the daily summary and CSV to your agreed inbox.</li>
+        </ol>
+      </div>
       <details class="value-check">
-        <summary>How much time would Team need to save?</summary>
+        <summary>How much time would Team Pro need to save?</summary>
         <div class="value-inputs">
           <label>Reviews per month<input id="review-count" type="number" value="20" min="1" max="1000" step="1" autocomplete="off"></label>
           <label>Staff cost (€ per hour)<input id="review-cost" type="number" value="40" min="0.01" max="10000" step="0.01" autocomplete="off"></label>
@@ -698,22 +714,23 @@ a.btn:not(.primary):not(.team){color:#144778}
         <small>Example inputs. Compare actual review times during the evaluation. Your entries stay here.</small>
       </details>
     </div>
-    <div class="team-offer">
-      <h3>Team · Daily change report</h3>
+    <div class="team-offer" id="serve">
+      <h3>Team Pro · Daily change report</h3>
       <div class="team-price"><strong>€99</strong> per team / month</div>
-      <p>We compare each daily release with the previous one for one agreed list of up to 500 tickers. Your summary and CSV separate new records, outstanding provider and split checks, and missing evidence.</p>
+      <p>Get a daily email for up to 500 tickers. See new records, unresolved provider and split checks, and missing evidence in a summary and CSV with source links.</p>
+      <p>One prepaid month. Renew by request. No automatic charges.</p>
+      <a class="btn primary" id="team-direct" href="#contact">Request Team Pro</a>
       <p><strong>Try 10 public tickers free for 14 days.</strong> We confirm coverage, delivery and the start date with you. The evaluation ends automatically. Your free tools stay available.</p>
-      <a class="btn primary" id="pilot" href="#contact">Request a free evaluation ↗</a>
-      <p><a id="team-direct" href="#contact">Discuss Team at €99/month ↗</a></p>
-      <p>Both links open an email draft. No watchlist is attached. No payment or subscription starts here. Leave out holdings and account details.</p>
+      <a class="btn trial" id="pilot" href="#contact">Request a free evaluation</a>
+      <p>Both links open an email draft without your watchlist. Never send card details, passwords, wallet keys or recovery phrases.</p>
       <details class="manual"><summary>Delivery, privacy and corrections</summary>
-        <p>Before starting, agree on the covered products, recipient, delivery time, retention period and cancellation terms. Reports are prepared and delivered manually. Never email account numbers, credentials or position sizes.</p>
+        <p>We agree on retention and cancellation terms before starting. Reports use consecutive signed releases. If verification fails or the daily release is late, we hold the report. Leave out holdings, account numbers and position sizes.</p>
         <p>Keep using your usual checks. If a release is late or incomplete, check <a href="api/v1/status.html">publication history</a>. To flag a missed delivery, request a correction or stop a report, reply to your onboarding contact with the report date and ticker.</p>
       </details>
       <details class="manual"><summary>Prefer webmail?</summary>
         <code id="team-address"></code>
         <label for="team-choice">Request</label>
-        <select id="team-choice"><option value="pilot">Free evaluation</option><option value="team-direct">Team onboarding</option></select>
+        <select id="team-choice"><option value="pilot">Free evaluation</option><option value="team-direct">Team Pro</option></select>
         <label for="team-text">Copy this request</label>
         <textarea id="team-text" readonly spellcheck="false"></textarea>
         <button id="copy-inquiry" type="button">Copy request</button> <span role="status" id="copy-result"></span>
@@ -1264,10 +1281,10 @@ $("example-csv").onclick=async e=>{
     download(bytes,"text/csv;charset=utf-8",warning?"team-sample-earlier.csv":"team-sample.csv");
     note.textContent=when+(warning||"No new records can still mean earlier checks remain open.");
     acknowledgedSample="";
-    button.textContent="Sample Team CSV ↓";
+    button.textContent="Sample Team Pro CSV ↓";
   }catch{
     acknowledgedSample="";
-    button.textContent="Sample Team CSV ↓";
+    button.textContent="Sample Team Pro CSV ↓";
     note.textContent="The sample could not be verified. Reload and try again.";
   }finally{button.disabled=false;}
 };
@@ -1496,7 +1513,7 @@ function teamFit(rows,companies){
   const count=rows.filter(r=>Object.hasOwn(companies,r.tk)).length;
   if(!count)return "";
   const scope=count+" of "+rows.length+" in your full list match the daily directory. ";
-  if(rows.length>500)return scope+"Choose up to 500 for Team. Your saved list stays intact.";
+  if(rows.length>500)return scope+"Choose up to 500 for Team Pro. Your saved list stays intact.";
   if(rows.length>10)return scope+"Try up to 10 for 14 days. Your full list stays free to check.";
   return scope+"Try daily monitoring free for 14 days.";
 }
@@ -1516,7 +1533,7 @@ updateValue();
 // Never derive an email or a URL from a scan, saved list, cost input or review.
 const promptFields="\n\nCompany and role — \nWhat we check today — \nPreferred delivery — \n\nPlease leave out holdings, account numbers and confidential lists.";
 $("pilot").href=mail("Free evaluation · 14 days","Please confirm coverage and delivery for up to 10 public tickers for 14 days. I understand the evaluation ends without a subscription."+promptFields);
-$("team-direct").href=mail("Team onboarding · €99 per month","I’m interested in a daily report for one list of up to 500 tickers at €99 per team per month. Please send terms and delivery options."+promptFields);
+$("team-direct").href=mail("Team Pro · €99 for one month","I’m interested in a daily email summary and CSV for up to 500 tickers. Please confirm coverage, terms and delivery before sending private payment instructions for one prepaid month at €99. No automatic renewal.\nPreferred transfer method (card or wallet, no account details) — "+promptFields);
 $("team-address").textContent=cfg.contact_email;
 function updateInquiry(){
   const inquiry=new URL($($("team-choice").value).href).searchParams;
