@@ -4,6 +4,9 @@ Venue notices name issuers and funds that object to tokenized trading. Check the
 and latest source notices for each venue. Dates refer to the notices, not receipt dates.
 
 - Search or save tickers at https://arashrahmaniii.github.io/tsv-watch/
+- [API and MCP guide](https://arashrahmaniii.github.io/tsv-watch/developers.html) · [Public OpenAPI](https://arashrahmaniii.github.io/tsv-watch/public.openapi.json)
+  Download tsvwatch_bridge.py and run `uv run --script tsvwatch_bridge.py serve` to query signed
+  data on your computer. Use `mcp` instead of `serve` for standard input/output clients.
 - Download objections.csv (one row per issuer and venue), objections.json (grouped by issuer),
   named.json (securities named without a recorded objection at that venue) and venues.json.
 - market.json contains the dated public token counts, split checks and calendar source.

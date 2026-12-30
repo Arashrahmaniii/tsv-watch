@@ -1,6 +1,6 @@
 {
-  "token_date": "2026-12-30T05:12:55Z",
-  "split_date": "2026-12-30T05:12:55Z",
+  "token_date": "2026-12-30T07:52:36Z",
+  "split_date": "2026-12-30T07:52:36Z",
   "split_calendar": {
     "name": "Stock Analysis",
     "through": "2026-12-30",
@@ -615,6 +615,7 @@
       "live_chains": 0
     }
   },
+  "retained": false,
   "coverage": {
     "deployments_read": 1927,
     "deployments": 1927
