@@ -26,6 +26,9 @@ from mcp.types import ToolAnnotations
 from pydantic import Field
 
 SITE = "https://arashrahmaniii.github.io/tsv-watch/"
+DIRECTORY_TTL = 15
+RETRY_DELAY = 5
+MCP_TIMEOUT = 50
 PUBLIC_KEY = b"""-----BEGIN PUBLIC KEY-----
 MCowBQYDK2VwAyEAKp9IXgfuLglzUAMHFL+irI/s1q5OuE8KLa68TNjy3bE=
 -----END PUBLIC KEY-----
@@ -67,7 +70,19 @@ class Publications:
     def __init__(self, directory=None):
         self.directory = directory
         self.cache = {}
+        self.versions = {}
+        self.retry_after = {}
         self.locks = {k: asyncio.Lock() for k in RELEASES}
+
+    def version(self, name):
+        """Invalidate a local cache hit promptly if any input changes."""
+        if self.directory is None:
+            return None
+        folder, _, _, filenames = RELEASES[name]
+        prefix = "" if name == "daily" else folder
+        paths = [folder+"manifest.json", folder+"manifest.sig", *(prefix+f for f in filenames)]
+        return tuple((s.st_dev, s.st_ino, s.st_size, s.st_mtime_ns, s.st_ctime_ns)
+                     for s in ((self.directory / path).stat() for path in paths))
 
     async def read(self, client, path, bound):
         if self.directory:
@@ -124,14 +139,23 @@ class Publications:
 
     async def get(self, name):
         async with self.locks[name]:
+            message = f"Could not retrieve and verify the {name} release. Try again shortly."
+            if time.monotonic() < self.retry_after.get(name, 0):
+                raise Unavailable(message)
             cached = self.cache.get(name)
-            if not cached or time.monotonic() >= cached[0]:
-                try:
+            try:
+                version = self.version(name)
+                if not cached or time.monotonic() >= cached[0] or version != self.versions[name]:
                     async with asyncio.timeout(40):
                         signed, digest, files = await self.fetch(name)
-                except (InvalidSignature, ValueError, KeyError, TypeError, OSError, httpx.HTTPError) as exc:
-                    raise Unavailable(f"Could not retrieve and verify the {name} release. Try again shortly.") from exc
-                self.cache[name] = (time.monotonic() + (0 if self.directory else 90), signed, digest, files)
+                    if version != self.version(name):
+                        raise ValueError("Directory changed while reading")
+                    self.versions[name] = version
+                    ttl = DIRECTORY_TTL if self.directory else 90
+                    self.cache[name] = (time.monotonic() + ttl, signed, digest, files)
+            except (InvalidSignature, ValueError, KeyError, TypeError, OSError, httpx.HTTPError) as exc:
+                self.retry_after[name] = time.monotonic() + RETRY_DELAY
+                raise Unavailable(message) from exc
             _, signed, digest, files = self.cache[name]
         folder, _, minutes, _ = RELEASES[name]
         age = time.time() - signed.timestamp()
@@ -191,9 +215,22 @@ def build(directory=None, port=8766):
 
     @app.middleware("http")
     async def local_only(request: Request, call_next):
-        if request.headers.get("host") not in hosts or request.headers.get("origin", origins[0]) not in origins:
+        headers = request.headers
+        host = headers.getlist("host")
+        origin = headers.getlist("origin")
+        site = headers.getlist("sec-fetch-site")
+        # Native clients normally send neither Origin nor browser metadata.
+        # Check Fetch Metadata independently, including on GET without Origin.
+        if (len(host) != 1 or host[0] not in hosts
+                or (origin and origin != ["http://" + host[0]])
+                or (site and site not in (["same-origin"], ["none"]))
+                or (not site and any(k.startswith("sec-fetch-") for k in headers))):
             return JSONResponse({"detail": "Local clients only"}, 403)
-        if request.url.path != "/mcp":
+        if request.url.path.rstrip("/") == "/mcp":
+            # Stateless JSON replies only. There are no server-initiated events.
+            if request.method != "POST":
+                return JSONResponse({"detail": "Use MCP POST"}, 405, headers={"Allow": "POST"})
+        else:
             if request.method != "GET":
                 return JSONResponse({"detail": "Read only"}, 405)
             if len(request.url.query)>2048 or request.headers.get("content-length","0")!="0" or "transfer-encoding" in request.headers:
@@ -313,7 +350,27 @@ def build(directory=None, port=8766):
         rows = [r for r in docs["sources.json"]["items"] if not failed_only or r["status"]=="failed"]
         return page(info, rows, limit, offset)
 
-    app.mount("/", mcp.streamable_http_app())
+    mcp_app = mcp.streamable_http_app()
+
+    async def bounded_mcp(scope, receive, send):
+        # Bound the actual ASGI task, including reading the body and sending the reply.
+        started = False
+
+        async def forward(message):
+            nonlocal started
+            if message["type"] == "http.response.start":
+                started = True
+            await send(message)
+
+        try:
+            async with asyncio.timeout(MCP_TIMEOUT):
+                await mcp_app(scope, receive, forward)
+        except TimeoutError:
+            if started or scope["type"] != "http":
+                raise
+            await JSONResponse({"detail": "MCP request timed out"}, 504)(scope, receive, send)
+
+    app.mount("/", bounded_mcp)
     return app, mcp
 
 
@@ -330,7 +387,8 @@ def main():
     app, server = build(args.directory, args.port)
     if args.mode == "serve":
         import uvicorn
-        uvicorn.run(app, host="127.0.0.1", port=args.port, access_log=False, proxy_headers=False)
+        uvicorn.run(app, host="127.0.0.1", port=args.port, access_log=False, proxy_headers=False,
+                    limit_concurrency=16, timeout_keep_alive=5)
     elif args.mode == "mcp":
         server.run(transport="stdio")
     else:

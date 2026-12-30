@@ -14,6 +14,9 @@ and latest source notices for each venue. Dates refer to the notices, not receip
 - Subscribe to feed.xml for venue changes or alerts.xml for the wider monitoring feed.
 - feeds.json lists the path and SHA-256 digest for each individual ticker feed. For example,
   subscribe to https://arashrahmaniii.github.io/tsv-watch/stocks/A/watch-AAPL.xml in any RSS reader.
+  Verify feeds.json against the signed daily manifest, then check the feed against its digest.
+  Entries marked "retired" keep the same URL with a coverage notice and no items until
+  coverage resumes. This label only describes TSV Watch coverage.
 - watch.json includes the matched issuer directory, source timestamps, provider status flags,
   covered SEC filings and event history. Treat missing data as unknown. Calendar coverage varies.
   A provider flag refers to that product only. The site does not provide trading clearance.
