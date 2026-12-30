@@ -1,4 +1,27 @@
 "use strict";
+const downloads=document.querySelectorAll("[data-download]");
+function downloadNote(message){
+  for(const node of document.querySelectorAll(".download-note"))node.textContent=message;
+}
+if(!officialPage(location.href)){
+  downloadNote("Open "+publisherSite+"developers.html to verify downloads.");
+}else for(const button of downloads){
+  button.disabled=false;
+  button.onclick=async()=>{
+    const name=button.dataset.download;
+    for(const b of downloads)b.disabled=true;
+    downloadNote("Checking the signature, release time and exact file…");
+    try{
+      const {raw,at}=await verifiedDownload(name,location.href,$("fingerprint").textContent);
+      download(raw,"application/octet-stream",name);
+      downloadNote(name+" verified against the "+utc(at)+" UTC release. Review before use.");
+    }catch{
+      downloadNote("Download stopped. Could not verify a current signed copy. Reload and check the Trust center.");
+    }finally{
+      for(const b of downloads)b.disabled=false;
+    }
+  };
+}
 const pick=$("dataset"), run=$("load"), output=$("preview"), result=$("result");
 function selection(){
   const path=pick.value;

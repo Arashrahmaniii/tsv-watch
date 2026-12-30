@@ -1,7 +1,10 @@
 .wrap{max-width:1120px}
 header .head .primary{background:#87ebc9;color:#103246;border:0}
 header .head .primary:hover{background:#b3f7de;color:#103246}
-.head .actions{gap:20px}
+.head .actions{gap:16px;flex-wrap:wrap}
+.download-note,[data-download]{overflow-wrap:anywhere;max-width:100%}
+.head .download-note{font-size:14px;flex-basis:100%;margin:0}
+#local [data-download]{margin-top:14px;white-space:normal}
 .jump,.pick{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
 .jump{margin:24px 0}
 .pick{align-items:flex-end;margin:20px 0 0}

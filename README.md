@@ -5,7 +5,7 @@ and latest source notices for each venue. Dates refer to the notices, not receip
 
 - Search or save tickers at https://arashrahmaniii.github.io/tsv-watch/
 - [API and MCP guide](https://arashrahmaniii.github.io/tsv-watch/developers.html) · [Public OpenAPI](https://arashrahmaniii.github.io/tsv-watch/public.openapi.json)
-  Download [tsdwatch_bridge.py](https://arashrahmaniii.github.io/tsv-watch/tsdwatch_bridge.py) and run `uv run --script tsdwatch_bridge.py serve` to query signed
+  Use [Verify & download](https://arashrahmaniii.github.io/tsv-watch/developers.html#integrity) before running `uv run --script tsdwatch_bridge.py serve` to query signed
   data on your computer. Use `mcp` instead of `serve` for standard input/output clients.
 - Download objections.csv (one row per issuer and venue), objections.json (grouped by issuer),
   named.json (securities named without a recorded objection at that venue) and venues.json.
@@ -29,5 +29,17 @@ The original public key signs the exact bytes of verify/cloud-key.json in verify
 The record identifies the authorized cloud signing key. The original key is preserved in
 verify/original_public_key.pem and in the site history before the transition.
 
-Data licence — CC BY 4.0. Cite TSD Watch, “Issuer objections to tokenized trading”, https://arashrahmaniii.github.io/tsv-watch/
-Contact arashrahmaniii696@gmail.com
+## Official releases and reuse
+
+Start at https://arashrahmaniii.github.io/tsv-watch/. The signed daily manifest identifies our site and support address.
+Check the signature using a previously trusted key before comparing download hashes.
+Both Python adapter names and both OpenAPI descriptions have signed hashes.
+The adapter's third-party dependencies are installed separately.
+
+Public data · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Credit TSD Watch, link to the original release and licence, and note any changes.
+Do not imply endorsement. The data licence does not grant trademark rights.
+Third-party materials retain their own terms.
+
+Report suspected impersonation, altered downloads or security concerns privately to arashrahmaniii696@gmail.com.
+Include the public URL and time. Omit account details, access credentials and customer files.

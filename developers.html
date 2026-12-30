@@ -6,13 +6,14 @@
 <title>API &amp; MCP · TSD Watch</title>
 <meta name="description" content="Explore verified public data, run a local REST API and connect a read-only MCP client to TSD Watch.">
 <link rel="canonical" href="https://arashrahmaniii.github.io/tsv-watch/developers.html">
-<link rel="stylesheet" href="operations.css?v=c5e0ff41bb41ffab" integrity="sha256-xeD/QbtB/6tyD/1rxbiEPA+oFZ0yv3qqA2Wx+TCG8zY="><link rel="stylesheet" href="developers.css?v=ac7bab3be303e325" integrity="sha256-rHurO+MD4yW0+mhcjBXiTZhEF4L/J9mApOojGN9syN8=">
-<script defer src="proof.js?v=cc3b7940f2a0c50f" integrity="sha256-zDt5QPKgxQ+sAzxYKbBBaTTIvzV+qS+vM/D9u+n+sgc="></script><script defer src="developers.js?v=10024e1f1a998afa" integrity="sha256-EAJOHxqZivpyDUdAV2kki4s47yFlOCoZtOTxIiLPxkQ="></script>
+<link rel="stylesheet" href="operations.css?v=e26ba8ad9fce4a9b" integrity="sha256-4muorZ/OSpuCyQU0T0U8LWKVb7dpe79+W9TTjCuaUSk="><link rel="stylesheet" href="developers.css?v=7e6bbc383a8e8f13" integrity="sha256-fmu8ODqOjxO3SKbkNEHXAq3bJcnyLnKk9lku7YWxEmk=">
+<script defer src="proof.js?v=d9565eb8e51f3e91" integrity="sha256-2VZeuOUfPpFO6Rj3bLHLTZzZOj/YmbzxtoETFYzIgsc="></script><script defer src="developers.js?v=02d82cef3913299d" integrity="sha256-Atgs7zkTKZ3Ry4RbupUrPgoLz8o7D4DjLmUOYouu9zw="></script>
 </head><body>
 <header><nav class="wrap"><a class="brand" href="./"><i aria-hidden="true"></i>TSD Watch</a><a href="./#monitor">Stocks</a><a href="operations.html">Operations</a><a href="evidence.html">Evidence</a><a href="operations.html#trust-center">Trust center</a><a class="button" href="./#serve">Team Pro</a></nav>
 <div class="wrap head"><div><p class="eyebrow">DEVELOPERS</p><h1>API &amp; MCP</h1>
 <p>Read signed files directly or query them locally from your application or AI assistant.</p></div>
-<div class="actions"><a href="public.openapi.json" download>Public OpenAPI ↓</a><a class="button primary" href="tsdwatch_bridge.py" download>Download Python adapter ↓</a></div></div></header>
+<div class="actions"><button data-download="public.openapi.json" disabled>Public OpenAPI ↓</button><button class="primary" data-download="tsdwatch_bridge.py" disabled>Verify &amp; download adapter ↓</button></div>
+<p class="download-note" role="status">Each download checks the signed daily release before saving.</p></div></header>
 <main class="wrap">
 <div class="jump"><a href="#public">Public API</a><a href="#local">Local REST</a><a href="#mcp">MCP setup</a><a href="#integrity">Verification</a></div>
 <section id="public" class="panel">
@@ -34,7 +35,9 @@
 <div class="columns">
 <section id="local" class="panel">
 <p class="eyebrow">02 &nbsp; / &nbsp; LOCAL REST</p><h2>Query one ticker</h2>
-<p>Download <a href="tsdwatch_bridge.py" download>tsdwatch_bridge.py</a>. Review the script, then run it from its folder with <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> and Python 3.11 or later. The first run installs dependencies.</p>
+<button class="primary" data-download="tsdwatch_bridge.py" disabled>Verify &amp; download tsdwatch_bridge.py ↓</button>
+<p class="download-note" role="status">Review the script before running it.</p>
+<p>Run it from its folder with <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> and Python 3.11 or later. The first run installs third-party dependencies separately.</p>
 <div class="terminal"><pre id="serve">uv run --script tsdwatch_bridge.py serve</pre><button data-copy="serve">Copy</button></div>
 <p>In another terminal, check coverage and review a ticker.</p>
 <div class="terminal"><pre id="query">curl -fsS http://127.0.0.1:8766/api/v1/health
@@ -75,7 +78,9 @@ curl -fsS "http://127.0.0.1:8766/api/v1/exceptions?ticker=MSFT"</pre><button dat
 <p>The adapter verifies Ed25519 signatures against a pinned public key and checks each file’s SHA-256 digest. Failed verification stops that query. The health tool reports partial coverage if only some releases are available. Verified data stays cached for up to 90 seconds online and 15 seconds offline. File changes trigger a fresh check. After a failure the adapter waits five seconds before retrying that release.</p>
 <p>To update, download the latest adapter and restart your client or local server. Keep it on your own computer. It accepts local clients and rejects browser requests marked as coming from other origins. The server limits concurrency to 16 connections and handles MCP calls as stateless JSON requests with a 50-second timeout. Use the stdio option if you don’t need an HTTP service.</p>
 <p>Read warnings and observation times. Operations is flagged after 40 minutes, the directory after 28 hours and evidence after 12 hours. Compare manifest hashes across pages. A source may be older than its release. Missing evidence cannot confirm eligibility, solvency or asset backing.</p>
-<p>Review the adapter source before running it. Compare its SHA-256 digest with this build fingerprint and the <a href="https://github.com/Arashrahmaniii/tsv-watch/blob/main/tsdwatch_bridge.py">GitHub copy</a>. The data signatures cover the listed data files only.</p><code id="fingerprint">dcacc73320bb199eb92eff5b23f7edbdfa2e476a971ef5b5aa7ff0d59751b20e</code>
+<p>Download buttons verify the publisher, signature, age and file digest before saving the verified bytes. Direct URLs and command-line downloads bypass the browser check. Check an existing copy in the <a href="operations.html#trust-center">Trust center</a>.</p>
+<p>Review the <a href="https://github.com/Arashrahmaniii/tsv-watch/blob/main/tsdwatch_bridge.py">adapter source</a>. For independent verification, use a previously trusted public key to verify the <a href="verify/manifest.sig">signature</a> over the exact <a href="verify/manifest.json">manifest</a> bytes. Compare the script’s SHA-256 with its signed entry.</p>
+<p>Adapter SHA-256 for this build</p><code id="fingerprint">dcacc73320bb199eb92eff5b23f7edbdfa2e476a971ef5b5aa7ff0d59751b20e</code>
 <p><a href="operations.html#trust-center">Verify release history</a> · <a href="evidence.html#developers">Evidence methodology</a> · <a href="./#serve">Discuss coverage</a></p></section>
 </main><footer class="wrap"><p>TSD Watch · Public research. Confirm product details with the provider.</p></footer>
 </body></html>

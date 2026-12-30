@@ -36,8 +36,17 @@ async function importSigner(pem,expected){
   const der=b64(decoder.decode(pem).replace(/-----[^-]+-----|\s/g,""));
   return crypto.subtle.importKey("spki",der,"Ed25519",false,["verify"]);
 }
+const publisherSite="https://arashrahmaniii.github.io/tsv-watch/";
+function officialPage(url){
+  return new URL(".",url).href===publisherSite;
+}
+function publishedHere(manifest,url){
+  const p=manifest.publisher;
+  return officialPage(url)&&p?.name==="TSD Watch"&&p.site===publisherSite&&
+    typeof p.contact==="string"&&/^[\w.+-]+@[\w.-]+$/.test(p.contact);
+}
 async function checkAuthorization(){
-  const origin="https://arashrahmaniii.github.io/tsv-watch/";
+  const origin=publisherSite;
   const originalPin="908b89f53e857610a1b073d2ee85bd65bd5592ea53b75edaa582a764d69052eb";
   const salt=Date.now();
   const [original,cert,sig]=await Promise.all(["original_public_key.pem","cloud-key.json","cloud-key.sig"].map(x=>bytes("verify/"+x,salt)));
@@ -90,6 +99,19 @@ async function loadSigned(files) {
   time(); setInterval(time,60000);
   document.addEventListener("visibilitychange",time);
   return info;
+}
+async function verifiedDownload(name,url,buildHash){
+  if(!["tsdwatch_bridge.py","public.openapi.json"].includes(name)||!officialPage(url))
+    throw Error("Open the official developer page");
+  const release=await readRelease("verify/",[]);
+  const meta=release.manifest;
+  if(!publishedHere(meta,url)||ago(meta.signed_at)>releases["verify/"].minutes)
+    throw Error("Current publisher verification unavailable");
+  if(name==="tsdwatch_bridge.py"&&
+    (meta.files[name]!==buildHash||meta.files[name]!==meta.files["tsvwatch_bridge.py"]))
+    throw Error("Reload to match the latest release");
+  const raw=await release.checked(name);
+  return {raw,at:meta.signed_at};
 }
 function problem(message){
   $("error").hidden=false;

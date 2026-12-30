@@ -1,4 +1,20 @@
 "use strict";
+async function matchPublicFile(file,results){
+  if(!file.size||file.size>32*1024*1024)throw Error("Choose a file up to 32 MB.");
+  const hash=await digest(await file.arrayBuffer());
+  for(const release of results){
+    if(!release)continue;
+    const {manifest,folder}=release;
+    const paths=Object.keys(manifest.files).filter(name=>manifest.files[name]===hash);
+    if(paths.length){
+      const late=ago(manifest.signed_at)>releases[folder].minutes;
+      return {warning:late,message:"Exact match · "+paths.map(p=>releases[folder].base+p).join(" or ")+
+        " · "+utc(manifest.signed_at)+" UTC"+(late?" · Release overdue. Check for updates.":"")};
+    }
+  }
+  return {warning:true,message:results.includes(null)||!results.length?"No match in the available releases. Some checks are incomplete.":
+    "No match in the current manifests. The file could be older, modified or unlisted. Verify its source before use."};
+}
 function trustCenter(){
   const panel=$("trust-center"),summary=$("trust-message"),again=$("check-again"),full=$("check-files"),report=$("receipt");
   const specs=[
@@ -7,8 +23,33 @@ function trustCenter(){
     ["api/v1/evidence/",["health.json","sources.json"]]
   ];
   let busy=false,loaded=false,results=[],authorization,checkedAt,fullCheck;
+  const local=$("local-proof"),note=$("proof-result"),contact=$("publisher-status");
+  local.onchange=async()=>{
+    const file=local.files[0],current=results;
+    if(!file)return;
+    local.disabled=true;
+    note.textContent="Checking the file on this device…";
+    try{
+      const match=await matchPublicFile(file,current);
+      if(current===results){
+        note.textContent=match.message;
+        note.classList.toggle("caution",match.warning);
+      }
+    }catch{
+      note.textContent="Could not check this file. Choose a nonempty public file up to 32 MB.";
+      note.classList.add("caution");
+    }finally{
+      local.value="";
+      local.disabled=busy||!officialPage(location.href);
+    }
+  };
   function draw(){
     const [ops,daily]=results, cards=$("release-cards");
+    const current=daily&&publishedHere(daily.manifest,location.href)&&
+      ago(daily.manifest.signed_at)<=releases["verify/"].minutes;
+    contact.classList.toggle("caution",!current);
+    contact.textContent=current?"Signed contact · "+daily.manifest.publisher.contact:
+      "Contact unverified. Open "+publisherSite+" and check the current daily release before paying.";
     cards.innerHTML=specs.map(([folder],i)=>{
       const release=results[i],rule=releases[folder];
       const head=`<h3>${esc(rule.label)}</h3>`;
@@ -39,10 +80,13 @@ function trustCenter(){
   }
   function toggle(value){
     busy=value;again.disabled=busy;report.disabled=busy||!loaded;full.disabled=busy||!loaded||results.includes(null);
+    local.disabled=busy||!officialPage(location.href)||!results.some(Boolean);
   }
   async function check(){
     if(busy)return;
+    if(local.files.length)return;
     toggle(true);fullCheck=null;summary.textContent="Checking the three releases…";
+    note.textContent="";contact.textContent="Checking the signed publisher record…";
     $("release-cards").replaceChildren();$("rotation").textContent="Checking authorization…";
     const outcome=await Promise.allSettled([checkAuthorization(),...specs.map(([folder,files])=>readRelease(folder,files))]);
     authorization=outcome.shift().value||null;
