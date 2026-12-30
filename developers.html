@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>API &amp; MCP · TSV Watch</title>
+<meta name="description" content="Explore verified public data, run a local REST API and connect a read-only MCP client to TSV Watch.">
+<link rel="canonical" href="https://arashrahmaniii.github.io/tsv-watch/developers.html">
+<link rel="stylesheet" href="operations.css?v=c5e0ff41bb41ffab" integrity="sha256-xeD/QbtB/6tyD/1rxbiEPA+oFZ0yv3qqA2Wx+TCG8zY="><link rel="stylesheet" href="developers.css?v=ac7bab3be303e325" integrity="sha256-rHurO+MD4yW0+mhcjBXiTZhEF4L/J9mApOojGN9syN8=">
+<script defer src="proof.js?v=e77cc9a3e6a3e4cb" integrity="sha256-53zJo+aj5Mu3gjtgBbVIIBNicH/O2ru69QepEugLOQo="></script><script defer src="developers.js?v=10024e1f1a998afa" integrity="sha256-EAJOHxqZivpyDUdAV2kki4s47yFlOCoZtOTxIiLPxkQ="></script>
+</head><body>
+<header><nav class="wrap"><a class="brand" href="./"><i aria-hidden="true"></i>TSV Watch</a><a href="./#monitor">Stocks</a><a href="operations.html">Operations</a><a href="evidence.html">Evidence</a><a href="operations.html#trust-center">Trust center</a><a class="button" href="./#serve">Team pricing</a></nav>
+<div class="wrap head"><div><p class="eyebrow">DEVELOPERS</p><h1>API &amp; MCP</h1>
+<p>Read signed files directly or query them locally from your application or AI assistant.</p></div>
+<div class="actions"><a href="public.openapi.json" download>Public OpenAPI ↓</a><a class="button primary" href="tsvwatch_bridge.py" download>Download Python adapter ↓</a></div></div></header>
+<main class="wrap">
+<div class="jump"><a href="#public">Public API</a><a href="#local">Local REST</a><a href="#mcp">MCP setup</a><a href="#integrity">Verification</a></div>
+<section id="public" class="panel">
+<div class="line"><div><p class="eyebrow">01 &nbsp; / &nbsp; PUBLIC API</p><h2>Explore a signed response</h2></div><a href="public.openapi.json">18 GET endpoints ↗</a></div>
+<p>No sign-up or API key. Public URLs return full files. Choose a response to check its signature and preview the first records in your browser.</p>
+<div class="pick"><label>Dataset<select id="dataset">
+<option value="api/v1/snapshot.json">Operations · open checks</option>
+<option value="api/v1/evidence/health.json">Evidence · coverage</option>
+<option value="api/v1/evidence/assets.json">Evidence · products</option>
+<option value="api/v1/evidence/sources.json">Evidence · sources</option>
+<option value="api/v1/status.json">Operations · publication history</option>
+<option value="market.json">Directory · split checks</option>
+<option value="watch.json">Directory · issuer events</option></select></label>
+<button class="primary" id="load">Verify and preview</button><a id="raw" href="api/v1/snapshot.json">Full JSON ↗</a></div>
+<div class="terminal"><pre id="command">curl -fsS https://arashrahmaniii.github.io/tsv-watch/api/v1/snapshot.json</pre><button data-copy="command">Copy</button></div>
+<p id="result" role="status">Choose Verify and preview to load the public file.</p>
+<pre id="preview" hidden></pre><a id="manifest" href="api/v1/manifest.json" hidden>Open signed manifest ↗</a>
+</section>
+<div class="columns">
+<section id="local" class="panel">
+<p class="eyebrow">02 &nbsp; / &nbsp; LOCAL REST</p><h2>Query one ticker</h2>
+<p>Download <a href="tsvwatch_bridge.py" download>tsvwatch_bridge.py</a>. Review the script, then run it from its folder with <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> and Python 3.11 or later. The first run installs dependencies.</p>
+<div class="terminal"><pre id="serve">uv run --script tsvwatch_bridge.py serve</pre><button data-copy="serve">Copy</button></div>
+<p>In another terminal, check coverage and review a ticker.</p>
+<div class="terminal"><pre id="query">curl -fsS http://127.0.0.1:8766/api/v1/health
+curl -fsS http://127.0.0.1:8766/api/v1/securities/SNDK
+curl -fsS "http://127.0.0.1:8766/api/v1/exceptions?ticker=MSFT"</pre><button data-copy="query">Copy</button></div>
+<p>The local service exposes its schema at <code>/openapi.json</code>. List requests accept <code>limit</code> from 1 to 50 and a zero-based <code>offset</code>. A null <code>next_offset</code> ends the list. An unknown ticker returns <code>matched: false</code>.</p>
+<p>Downloads follow your configured HTTP, HTTPS or SOCKS proxy. Only requests for fixed public files leave the adapter. For offline use, add <code>--directory /path/to/tsv-watch</code> with a full public checkout. Keep the service on your own computer.</p>
+</section>
+<section id="mcp" class="panel">
+<p class="eyebrow">03 &nbsp; / &nbsp; MODEL CONTEXT PROTOCOL</p><h2>Connect an assistant</h2>
+<p>For a local client supporting Streamable HTTP, start the REST service and set the MCP server URL to the address below. This address runs on your computer.</p>
+<div class="terminal"><pre id="endpoint">http://127.0.0.1:8766/mcp</pre><button data-copy="endpoint">Copy</button></div>
+<p>For a stdio client, use this configuration instead. Replace the example path with the absolute path to the downloaded file. The client starts the process.</p>
+<div class="terminal"><pre id="config">{
+  "mcpServers": {
+    "tsv-watch": {
+      "command": "uv",
+      "args": ["run", "--script",
+        "/path/to/tsvwatch_bridge.py", "mcp"]
+    }
+  }
+}</pre><button data-copy="config">Copy</button></div>
+<p>Try asking “Which MSFT product had a pause flag? Show the source and UTC time. Flag any overdue data.”</p>
+<p>The adapter uses public data. Your AI client can receive your prompts and results. Leave out holdings, account numbers and credentials.</p>
+</section></div>
+<section class="panel"><h2>Seven read-only tools</h2>
+<p>Each local GET path starts with <code>/api/v1/</code>. The REST and MCP interfaces use the same verified data.</p>
+<div class="routes">
+<div><code>publication_health</code><code>health</code><span>Release ages, missed hours and source failures</span></div>
+<div><code>get_security</code><code>securities/{ticker}</code><span>Daily products, flags and open split checks</span></div>
+<div><code>list_exceptions</code><code>exceptions?ticker=MSFT</code><span>Hourly findings and suggested checks</span></div>
+<div><code>list_events</code><code>events?ticker=NVDA</code><span>Filings, corporate actions and notices</span></div>
+<div><code>list_assets</code><code>assets?ticker=COIN</code><span>Product identifiers and issuer mappings</span></div>
+<div><code>compare_evidence</code><code>reconciliation?asset_id=x-coin</code><span>Network deployments and comparison results</span></div>
+<div><code>list_sources</code><code>sources?failed_only=true</code><span>Source status and last successful checks</span></div>
+</div></section>
+<section class="panel" id="integrity"><h2>Check the evidence before relying on it</h2>
+<p>The adapter verifies Ed25519 signatures against a pinned public key and checks each file’s SHA-256 digest. Failed verification stops that query. The health tool reports partial coverage if only some releases are available. Files are cached in memory for up to 90 seconds.</p>
+<p>Read warnings and observation times. Operations is flagged after 40 minutes, the directory after 28 hours and evidence after 12 hours. Compare manifest hashes across pages. A source may be older than its release. Missing evidence cannot confirm eligibility, solvency or asset backing.</p>
+<p>Review the adapter source before running it. Compare its SHA-256 digest with this build fingerprint and the <a href="https://github.com/Arashrahmaniii/tsv-watch/blob/main/tsvwatch_bridge.py">GitHub copy</a>. The data signatures cover the listed data files only.</p><code id="fingerprint">5f10c55493bdd0e29b514b8f08f5a54873e102c7f1199928358e6f90de872b08</code>
+<p><a href="operations.html#trust-center">Verify release history</a> · <a href="evidence.html#developers">Evidence methodology</a> · <a href="./#serve">Discuss coverage</a></p></section>
+</main><footer class="wrap"><p>TSV Watch · Public research. Confirm product details with the provider.</p></footer>
+</body></html>

@@ -1,17 +1,37 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
 <title>RWA Explorer · TSV Watch</title>
 <meta name="description" content="Check onchain quantities for BUIDL, BENJI, OUSG, USDY, PAXG, USDC and EURC. Trace each observation to a network, address, time and issuer reference.">
 <link rel="canonical" href="https://arashrahmaniii.github.io/tsv-watch/assets.html">
-<link rel="stylesheet" href="operations.css"><script defer src="proof.js"></script><script defer src="assets.js"></script>
+<link rel="stylesheet" href="operations.css?v=c5e0ff41bb41ffab" integrity="sha256-xeD/QbtB/6tyD/1rxbiEPA+oFZ0yv3qqA2Wx+TCG8zY="><script defer src="proof.js?v=e77cc9a3e6a3e4cb" integrity="sha256-53zJo+aj5Mu3gjtgBbVIIBNicH/O2ru69QepEugLOQo="></script><script defer src="assets.js?v=122301f7ac395067" integrity="sha256-EiMB96w5UGc73fOuwPQpsLU9bLVA7a5G0e0q+NYVvhY="></script>
 </head><body>
-<header><nav class="wrap"><a class="brand" href="./"><i aria-hidden="true"></i>TSV Watch</a><a href="./#monitor">Stocks</a><a href="operations.html">Operations</a><a href="evidence.html">Reconciliation</a><a href="research.html">Research</a><a class="button" href="./#serve">Team pricing</a></nav>
+<header><nav class="wrap"><a class="brand" href="./"><i aria-hidden="true"></i>TSV Watch</a><a href="./#monitor">Stocks</a><a href="operations.html">Operations</a><a href="evidence.html">Reconciliation</a><a href="research.html">Research</a><a href="operations.html#trust-center">Trust center</a><a class="button" href="./#serve">Team pricing</a></nav>
 <div class="wrap head"><div><p class="eyebrow">REAL-WORLD ASSETS</p><h1>RWA Explorer</h1>
 <p>Trace a token to its network, issuer reference and latest ledger reading.</p></div>
 <div class="proof"><strong id="trust">Checking signature…</strong><span id="asof"></span></div></div></header>
 <main class="wrap"><p id="error" role="alert" hidden></p>
 <section id="live" hidden><div class="totals" id="totals"></div>
+<section class="panel ledger" aria-labelledby="trend-title">
+<div class="bar"><div><p class="eyebrow">LEDGER HISTORY</p><h2 id="trend-title">Quantity by deployment</h2></div>
+<div class="actions"><select id="instrument" aria-label="Select deployment"></select>
+<select id="window" aria-label="History window"><option value="1">24 hours</option><option value="7" selected>7 days</option><option value="30">30 days</option></select>
+<button id="points-csv" disabled>Export readings</button></div></div>
+<p id="trend-status" role="status">Verifying the signed history…</p>
+<div id="trend" hidden>
+  <div class="ledger-grid">
+    <div><p class="eyebrow" id="measure"></p><strong id="quantity"></strong>
+      <p id="point-date"></p><p id="point-change"></p>
+      <a id="open-deployment">View contract and sources</a></div>
+    <div><div id="bounds" class="dates"></div><div id="plot"></div>
+      <div class="dates"><span id="trend-start"></span><span id="trend-end"></span></div>
+      <input type="range" min="0" step="1" id="scrub" aria-label="Inspect reading by observation number">
+    </div>
+  </div>
+  <p class="hint">Each dot represents a successful reading. Use the slider to inspect exact values. Missing and retained readings are omitted. Day ranges end at the signed snapshot. No cross-network totals or valuation estimates.</p>
+</div></section>
 <div class="bar"><div><h2>Asset directory</h2><p id="counter" role="status"></p></div>
 <div class="actions"><a href="#method">How to read this</a><button id="csv">Export CSV ↓</button><button id="print">Print / PDF</button></div></div>
 <div class="panel">

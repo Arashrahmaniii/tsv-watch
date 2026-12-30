@@ -1,32 +1,58 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
 <title>Operations · TSV Watch</title>
 <meta name="description" content="Review hourly token provider flags and US stock halts alongside daily split and network checks. Filter a private list, trace changes and export evidence.">
 <link rel="canonical" href="https://arashrahmaniii.github.io/tsv-watch/operations.html">
-<link rel="stylesheet" href="operations.css"><script defer src="proof.js"></script><script defer src="operations.js"></script>
+<link rel="stylesheet" href="operations.css?v=c5e0ff41bb41ffab" integrity="sha256-xeD/QbtB/6tyD/1rxbiEPA+oFZ0yv3qqA2Wx+TCG8zY="><script defer src="proof.js?v=e77cc9a3e6a3e4cb" integrity="sha256-53zJo+aj5Mu3gjtgBbVIIBNicH/O2ru69QepEugLOQo="></script><script defer src="operations.js?v=a911c7134a9ada04" integrity="sha256-qRHHE0qa2gSxi2Hoa3CMNkAkLURHAMl9yhPyRKu46rc="></script>
 </head><body>
-<header><nav class="wrap"><a class="brand" href="./"><i aria-hidden="true"></i>TSV Watch</a><a href="assets.html">RWA Explorer</a><a href="evidence.html">Reconciliation</a><a href="research.html">Research</a><a href="#developers">API</a><a class="button" href="./#serve">Team pricing</a></nav>
+<header><nav class="wrap"><a class="brand" href="./"><i aria-hidden="true"></i>TSV Watch</a><a href="assets.html">RWA Explorer</a><a href="evidence.html">Reconciliation</a><a href="research.html">Research</a><a href="#developers">API</a><a href="#trust-center">Trust center</a><a class="button" href="./#serve">Team pricing</a></nav>
 <div class="wrap head"><div><p class="eyebrow">MARKET OPERATIONS</p><h1>Exception monitor</h1>
-<p>Review product pauses, conflicting observations and gaps in the evidence.</p></div>
+<p>Trace changes, review flagged securities and export your decisions.</p></div>
 <div class="proof"><strong id="trust">Checking signature…</strong><span id="asof"></span></div></div></header>
 <main class="wrap">
 <p id="error" role="alert" hidden></p>
+<details class="panel" id="trust-center">
+<summary>Trust center <span>Release integrity, source health and privacy</span></summary>
+<div class="trust-body">
+<div class="bar"><div><h2>Publication checks</h2><p>Checks run in this browser against the published files. Times are UTC.</p></div>
+<div class="actions"><button id="check-again">Recheck</button><button id="receipt" disabled>Save verification report</button></div></div>
+<div id="release-cards"></div>
+<p id="trust-message" role="status">Open this section to check the three releases.</p>
+<div class="actions"><button id="check-files" class="primary" disabled>Verify all listed files</button><a href="api/v1/status.html">Publication history</a><a href="evidence.html#sources/failed">Failed sources</a></div>
+<div class="guide">
+<div><h3>Signing key</h3><p id="rotation">Checking the original publisher’s authorization…</p>
+<a href="verify/cloud-key.json">Key certificate</a> · <a href="verify/public_key.pem">Public key</a></div>
+<div><h3>What a check proves</h3><p>Ed25519 authenticates each manifest. SHA-256 connects a listed file to its exact bytes. A signature cannot establish the accuracy of upstream records, reserves or legal rights.</p></div>
+<div><h3>Customer data</h3><p>Position imports and operations lists stay in the tab. Stars and directory reviews persist in browser storage until cleared. Reports are unencrypted. The host can log file requests. Following a source or sending an email shares information with that service.</p></div>
+</div>
+<p class="hint">A browser check trusts the page delivering its code. For independent verification, check the key fingerprint against a previously trusted copy. The JSON report records local checks and includes the signed manifests. It carries no customer lists and is not an independent audit.</p>
+<div class="actions"><a href="./#method">Report a data correction</a><a href="./#monitor">Manage saved data</a><a href="#developers">Verification instructions</a></div>
+</div></details>
 <section id="live" hidden>
 <div class="totals" id="totals"></div>
 <div class="strip" id="health"></div>
-<div class="actions"><a href="api/v1/status.html">Publication history ↗</a><a href="api/v1/nasdaq-gaps.csv">Monthly volume gaps ↓</a></div>
+<div class="actions"><a href="api/v1/status.html">Publication history</a><button class="link" id="gaps">Monthly volume gaps</button><a href="evidence.html#positions">Check positions</a></div>
 <div class="bar"><div><h2 id="scope">All securities</h2><p id="subtitle"></p></div>
 <div class="actions"><button id="lists" class="primary">Private lists</button><button id="csv">Audit CSV ↓</button><button id="print">Print / PDF</button></div></div>
+<div id="coverage" class="coverage" role="status" hidden></div>
 <div class="panel">
 <div class="tools"><div class="tabs"><button id="active" aria-pressed="true">Open checks</button><button id="history" aria-pressed="false">Change history</button></div>
 <div class="inputs"><input id="q" type="search" aria-label="Find a ticker or product" placeholder="Find ticker or product">
 <select id="type" aria-label="Filter by check"><option value="">All checks</option></select></div></div>
+<div class="tools review-bar">
+<div class="inputs">
+<select id="period" aria-label="Time window"><option value="0">All dates</option><option value="24">Last 24 hours</option><option value="72">Last 3 days</option><option value="168">Last 7 days</option></select>
+<select id="stage" aria-label="Review state or transition"></select>
+<select id="order" aria-label="Sort results"><option value="priority">Review first</option><option value="recent">Newest first</option><option value="ticker">Ticker A–Z</option></select></div>
+<span id="review-count"></span></div>
 <div class="line"><strong id="counter" role="status"></strong><button class="link" id="reset">Reset filters</button></div>
 <div id="items"></div>
 <div class="line pagination"><span id="range"></span><div class="actions"><button id="back">Previous</button><button id="next">Next</button></div></div>
 </div>
-<p class="hint">A difference is a reason to compare products. Providers can have different terms, trading hours and controls. “No longer observed” describes the snapshot and does not establish a resolution.</p>
+<p class="hint" id="limits">Review first puts escalations, then pending checks first. Time filters use first detection for open checks and event time for changes, relative to the signed release. Decisions stay in this tab until cleared or reloaded. CSV and printed reports contain unencrypted data. “No longer observed” does not establish resolution.</p>
 <details id="archive"><summary>Signed history and source times</summary><div id="times"></div>
 <div class="actions"><select id="date" aria-label="Select UTC date"></select><button id="day">Download day JSON ↓</button>
 <a href="api/v1/manifest.json">Hourly manifest</a><a href="verify/manifest.json">Daily manifest</a></div>
@@ -48,11 +74,11 @@
 </div>
 <p>Paths start at <code>https://arashrahmaniii.github.io/tsv-watch</code>. Poll hourly. Check <code>sources</code> and <code>observed_at</code> before acting. Recent changes cover up to 30 days or 25,000 events. The feed carries 200. Use the dated files for older history.</p>
 <details><summary>Example query, signing and webhook format</summary>
-<pre>const root = "https://arashrahmaniii.github.io/tsv-watch/";
-const r = await fetch(root + "api/v1/snapshot.json");
-if (!r.ok) throw Error(r.status);
-const data = await r.json();
-console.table(data.findings.filter(x =&gt; x.ticker === "NVDA"));</pre>
+<p>To reproduce the in-page check, open this page’s browser console after the scripts load. This example uses the verifier supplied by this page. For independent checks, pin the public key separately.</p>
+<pre>const release = await readRelease("api/v1/", ["snapshot.json"]);
+const snapshot = release.values[0];
+if (ago(release.manifest.signed_at) &gt; 40) throw Error("Overdue");
+console.table(snapshot.findings.filter(x =&gt; x.ticker === "NVDA"));</pre>
 <p>Verify the exact bytes of <a href="api/v1/manifest.json">manifest.json</a> using its <a href="api/v1/manifest.sig">base64 Ed25519 signature</a> and the <a href="verify/public_key.pem">public key</a>, then compare the SHA-256 digest of each downloaded file against its entry. The daily release has its own signature.</p>
 <p>Operator-configured webhooks POST JSON with <code>id</code>, <code>at</code>, <code>events</code>, <code>active</code> and <code>sources</code>. Verify the HMAC-SHA256 of the raw body with your shared secret against <code>X-TSVW-Signature</code> (prefix <code>sha256=</code>) before parsing. Deduplicate <code>X-TSVW-Delivery</code> and return a 2xx response. No destinations are configured in this public page.</p>
 </details>
@@ -70,6 +96,6 @@ console.table(data.findings.filter(x =&gt; x.ticker === "NVDA"));</pre>
 <p class="hint">Needed only to lock or open a file. Passwords cannot be recovered. The CSV and PDF exports are unencrypted.</p>
 <div class="actions"><button type="button" id="lock">Save encrypted file</button><button type="button" id="unlock">Open encrypted file</button><input id="file" type="file" accept=".tsvw" hidden></div>
 <p id="problem" role="alert"></p>
-<div class="actions"><button class="primary" type="submit">Apply list</button><button type="button" id="all">Clear private list</button></div>
+<div class="actions"><button class="primary" type="submit">Apply list</button><button type="button" id="all">Clear list and decisions</button></div>
 </form></dialog>
 </body></html>

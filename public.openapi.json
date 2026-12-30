@@ -1,0 +1,725 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "TSV Watch public data",
+    "version": "1.0.0",
+    "description": "Read signed snapshots over HTTPS. Public files are complete downloads. Use the local adapter for filtered queries. Verify manifest.sig over the raw manifest bytes before trusting file hashes."
+  },
+  "servers": [
+    {
+      "url": "https://arashrahmaniii.github.io/tsv-watch"
+    }
+  ],
+  "paths": {
+    "/watch.json": {
+      "get": {
+        "operationId": "getDirectory",
+        "summary": "Daily directory, product flags and issuer events",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "as_of",
+                    "companies",
+                    "events",
+                    "sources"
+                  ],
+                  "properties": {
+                    "as_of": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "companies": {
+                      "type": "object",
+                      "additionalProperties": true
+                    },
+                    "events": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    },
+                    "sources": {
+                      "type": "object",
+                      "additionalProperties": true
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/market.json": {
+      "get": {
+        "operationId": "getMarket",
+        "summary": "Dated stock splits and deployment checks",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "split_date",
+                    "splits",
+                    "split_calendar"
+                  ],
+                  "properties": {
+                    "split_date": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "splits": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    },
+                    "split_calendar": {
+                      "type": "object",
+                      "additionalProperties": true
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/snapshot.json": {
+      "get": {
+        "operationId": "getOperations",
+        "summary": "Open checks and source observations",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "at",
+                    "active",
+                    "findings",
+                    "sources",
+                    "daily_hash"
+                  ],
+                  "properties": {
+                    "at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "active": {
+                      "type": "integer"
+                    },
+                    "findings": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    },
+                    "sources": {
+                      "type": "object",
+                      "additionalProperties": true
+                    },
+                    "daily_hash": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/changes.json": {
+      "get": {
+        "operationId": "getChanges",
+        "summary": "Rolling change history",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "at",
+                    "events"
+                  ],
+                  "properties": {
+                    "at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "events": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/status.json": {
+      "get": {
+        "operationId": "getHistory",
+        "summary": "Completed UTC hours and publication gaps",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "at",
+                    "days",
+                    "hours_with_run",
+                    "elapsed_hours"
+                  ],
+                  "properties": {
+                    "at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "days": {
+                      "type": "object",
+                      "additionalProperties": true
+                    },
+                    "hours_with_run": {
+                      "type": "integer"
+                    },
+                    "elapsed_hours": {
+                      "type": "integer"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/evidence/health.json": {
+      "get": {
+        "operationId": "getEvidenceHealth",
+        "summary": "Evidence counts and failures",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "at",
+                    "assets",
+                    "failed_sources",
+                    "statuses"
+                  ],
+                  "properties": {
+                    "at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "assets": {
+                      "type": "integer"
+                    },
+                    "failed_sources": {
+                      "type": "integer"
+                    },
+                    "statuses": {
+                      "type": "object",
+                      "additionalProperties": true
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/evidence/latest.json": {
+      "get": {
+        "operationId": "getEvidence",
+        "summary": "Complete evidence snapshot with comparison records",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "at",
+                    "assets",
+                    "sources",
+                    "summary",
+                    "history"
+                  ],
+                  "properties": {
+                    "at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "assets": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    },
+                    "sources": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    },
+                    "summary": {
+                      "type": "object",
+                      "additionalProperties": true
+                    },
+                    "history": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/evidence/assets.json": {
+      "get": {
+        "operationId": "listEvidenceAssets",
+        "summary": "Dated assets records",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "at",
+                    "items"
+                  ],
+                  "properties": {
+                    "at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/evidence/deployments.json": {
+      "get": {
+        "operationId": "listEvidenceDeployments",
+        "summary": "Dated deployments records",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "at",
+                    "items"
+                  ],
+                  "properties": {
+                    "at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/evidence/issuers.json": {
+      "get": {
+        "operationId": "listEvidenceIssuers",
+        "summary": "Dated issuers records",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "at",
+                    "items"
+                  ],
+                  "properties": {
+                    "at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/evidence/sources.json": {
+      "get": {
+        "operationId": "listEvidenceSources",
+        "summary": "Dated sources records",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "at",
+                    "items"
+                  ],
+                  "properties": {
+                    "at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/evidence/reconciliation.json": {
+      "get": {
+        "operationId": "listEvidenceReconciliation",
+        "summary": "Dated reconciliation records",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "at",
+                    "items"
+                  ],
+                  "properties": {
+                    "at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/evidence/history.json": {
+      "get": {
+        "operationId": "listEvidenceHistory",
+        "summary": "Dated history records",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "at",
+                    "items"
+                  ],
+                  "properties": {
+                    "at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/evidence/corporate_actions.json": {
+      "get": {
+        "operationId": "listEvidenceCorporate_actions",
+        "summary": "Dated corporate actions records",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "at",
+                    "items"
+                  ],
+                  "properties": {
+                    "at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/evidence/discrepancies.json": {
+      "get": {
+        "operationId": "listEvidenceDiscrepancies",
+        "summary": "Dated discrepancies records",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "at",
+                    "items"
+                  ],
+                  "properties": {
+                    "at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/verify/manifest.json": {
+      "get": {
+        "operationId": "getDailyManifest",
+        "summary": "Signing time and file digests",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "signed_at",
+                    "files",
+                    "public_key_sha256"
+                  ],
+                  "properties": {
+                    "signed_at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "files": {
+                      "type": "object",
+                      "additionalProperties": true
+                    },
+                    "public_key_sha256": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/manifest.json": {
+      "get": {
+        "operationId": "getOperationsManifest",
+        "summary": "Signing time and file digests",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "signed_at",
+                    "files",
+                    "public_key_sha256"
+                  ],
+                  "properties": {
+                    "signed_at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "files": {
+                      "type": "object",
+                      "additionalProperties": true
+                    },
+                    "public_key_sha256": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/evidence/manifest.json": {
+      "get": {
+        "operationId": "getEvidenceManifest",
+        "summary": "Signing time and file digests",
+        "responses": {
+          "200": {
+            "description": "Public UTF-8 snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "signed_at",
+                    "files",
+                    "public_key_sha256"
+                  ],
+                  "properties": {
+                    "signed_at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "files": {
+                      "type": "object",
+                      "additionalProperties": true
+                    },
+                    "public_key_sha256": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
