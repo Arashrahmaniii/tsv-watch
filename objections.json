@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T00:17:57Z",
+  "generated_at": "2026-12-30T05:08:54Z",
   "newest_notice": "2026-12-10",
-  "token_date": "2026-12-29T00:20:29Z",
+  "token_date": "2026-12-30T05:12:55Z",
   "companies": [
     {
       "company": "The Goldman Sachs Group, Inc.",
@@ -610,9 +610,7 @@
       "earliest": "2026-10-30",
       "tokens": 5,
       "chains": 13,
-      "issuer_halted": [
-        "hpeon"
-      ]
+      "issuer_halted": []
     },
     {
       "company": "Intel Corporation",
@@ -796,7 +794,9 @@
       "earliest": "2026-11-02",
       "tokens": 4,
       "chains": 12,
-      "issuer_halted": []
+      "issuer_halted": [
+        "lrcxon"
+      ]
     },
     {
       "company": "Marvell Technology, Inc.",
@@ -936,7 +936,9 @@
       "earliest": "2026-10-23",
       "tokens": 8,
       "chains": 14,
-      "issuer_halted": []
+      "issuer_halted": [
+        "mrnaon"
+      ]
     },
     {
       "company": "Nebius Group N.V.",
