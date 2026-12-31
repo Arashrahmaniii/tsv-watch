@@ -9,11 +9,23 @@ async function matchPublicFile(file,results){
     if(paths.length){
       const late=ago(manifest.signed_at)>releases[folder].minutes;
       return {warning:late,message:"Exact match · "+paths.map(p=>releases[folder].base+p).join(" or ")+
-        " · "+utc(manifest.signed_at)+" UTC"+(late?" · Release overdue. Check for updates.":"")};
+        " · "+utc(manifest.signed_at)+(late?" · Release overdue. Check for updates.":"")};
     }
   }
   return {warning:true,message:results.includes(null)||!results.length?"No match in the available releases. Some checks are incomplete.":
     "No match in the current manifests. The file could be older, modified or unlisted. Verify its source before use."};
+}
+function dailyStatus(ops,daily){
+  if(!ops||!daily)return "Could not verify both the hourly and daily releases.";
+  if(daily.values[0].retained)return "The daily directory contains retained data. Check source dates before use.";
+  const snapshot=ops.values[0];
+  if(!ops.manifest.daily_hash||ops.manifest.daily_hash!==snapshot.daily_hash)
+    return "Could not confirm which daily release Operations used.";
+  if(snapshot.daily_fresh!==true)return "Operations did not confirm a fresh daily input.";
+  if(ops.manifest.daily_hash===daily.manifestHash)return "";
+  if(Date.parse(ops.manifest.signed_at)<Date.parse(daily.manifest.signed_at))
+    return "The daily directory was updated after the hourly report. Check again after the next hourly release.";
+  return "Operations used a different daily release. Recheck before combining these files.";
 }
 function trustCenter(){
   const panel=$("trust-center"),summary=$("trust-message"),again=$("check-again"),full=$("check-files"),report=$("receipt");
@@ -71,9 +83,9 @@ function trustCenter(){
        <b>${verified.size} / ${Object.keys(manifest.files).length} file hashes checked</b>
        <details><summary>Manifest SHA-256</summary><code>${release.manifestHash}</code></details>${links}</section>`;
     }).join("");
-    const aligned=ops&&daily&&ops.manifest.daily_hash===daily.manifestHash&&ops.values[0].daily_hash===daily.manifestHash&&ops.values[0].daily_fresh===true&&!daily.values[0].retained;
-    summary.classList.toggle("caution",!aligned||!authorization||results.includes(null)||fullCheck?.failed.length>0);
-    summary.textContent=(aligned?"Operations used this daily release. ":"Daily input is out of sync, retained or unverified. ")+
+    const warning=dailyStatus(ops,daily);
+    summary.classList.toggle("caution",!!warning||!authorization||results.includes(null)||fullCheck?.failed.length>0);
+    summary.textContent=(warning||"Operations used this daily release.")+" "+
       (!authorization?"Key authorization could not be verified. ":"")+
       (fullCheck?(fullCheck.failed.length?"Verification incomplete. "+fullCheck.failed.map(f=>f.path+" ("+f.reason+")").join(", ")+". Recheck after publication.":"Every listed file matched the signed manifests."):
        "The initial check covers selected files. Verify all files to include history and exports.");

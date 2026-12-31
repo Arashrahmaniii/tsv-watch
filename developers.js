@@ -14,7 +14,7 @@ if(!officialPage(location.href)){
     try{
       const {raw,at}=await verifiedDownload(name,location.href,$("fingerprint").textContent);
       download(raw,"application/octet-stream",name);
-      downloadNote(name+" verified against the "+utc(at)+" UTC release. Review before use.");
+      downloadNote(name+" verified against the release signed "+utc(at)+". Review before use.");
     }catch{
       downloadNote("Download stopped. Could not verify a current signed copy. Reload and check the Trust center.");
     }finally{
