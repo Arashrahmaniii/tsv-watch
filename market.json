@@ -1,6 +1,6 @@
 {
-  "token_date": "2026-12-30T23:49:42Z",
-  "split_date": "2026-12-30T23:49:42Z",
+  "token_date": "2026-12-31T09:55:11Z",
+  "split_date": "2026-12-31T09:55:11Z",
   "split_calendar": {
     "name": "Stock Analysis",
     "through": "2026-12-30",
@@ -214,13 +214,13 @@
       "live_chains": 19,
       "issuer_halted": []
     },
-    "SPCX": {
-      "live_tokens": 12,
+    "CRCL": {
+      "live_tokens": 10,
       "live_chains": 15,
       "issuer_halted": []
     },
-    "CRCL": {
-      "live_tokens": 10,
+    "SPCX": {
+      "live_tokens": 12,
       "live_chains": 15,
       "issuer_halted": []
     },
@@ -294,17 +294,17 @@
       "live_chains": 13,
       "issuer_halted": []
     },
+    "HOOD": {
+      "live_tokens": 7,
+      "live_chains": 15,
+      "issuer_halted": []
+    },
     "MSFT": {
       "live_tokens": 12,
       "live_chains": 19,
       "issuer_halted": [
         "bmsft"
       ]
-    },
-    "HOOD": {
-      "live_tokens": 7,
-      "live_chains": 15,
-      "issuer_halted": []
     },
     "ORCL": {
       "live_tokens": 7,
@@ -371,19 +371,14 @@
       "live_chains": 15,
       "issuer_halted": []
     },
-    "WDC": {
-      "live_tokens": 7,
-      "live_chains": 14,
-      "issuer_halted": []
-    },
     "SMCI": {
       "live_tokens": 6,
       "live_chains": 12,
       "issuer_halted": []
     },
-    "AMAT": {
-      "live_tokens": 5,
-      "live_chains": 12,
+    "WDC": {
+      "live_tokens": 7,
+      "live_chains": 14,
       "issuer_halted": []
     },
     "RKLB": {
@@ -391,14 +386,19 @@
       "live_chains": 14,
       "issuer_halted": []
     },
-    "BE": {
-      "live_tokens": 6,
-      "live_chains": 14,
+    "AMAT": {
+      "live_tokens": 5,
+      "live_chains": 12,
       "issuer_halted": []
     },
     "GEV": {
       "live_tokens": 6,
       "live_chains": 12,
+      "issuer_halted": []
+    },
+    "BE": {
+      "live_tokens": 6,
+      "live_chains": 14,
       "issuer_halted": []
     },
     "NOW": {
@@ -436,13 +436,13 @@
       "live_chains": 14,
       "issuer_halted": []
     },
-    "LLY": {
-      "live_tokens": 8,
+    "KO": {
+      "live_tokens": 7,
       "live_chains": 15,
       "issuer_halted": []
     },
-    "KO": {
-      "live_tokens": 7,
+    "LLY": {
+      "live_tokens": 8,
       "live_chains": 15,
       "issuer_halted": []
     },
@@ -501,14 +501,14 @@
       "live_chains": 14,
       "issuer_halted": []
     },
-    "GS": {
-      "live_tokens": 5,
-      "live_chains": 14,
-      "issuer_halted": []
-    },
     "FWDI": {
       "live_tokens": 4,
       "live_chains": 11,
+      "issuer_halted": []
+    },
+    "GS": {
+      "live_tokens": 5,
+      "live_chains": 14,
       "issuer_halted": []
     },
     "INTU": {
@@ -521,16 +521,14 @@
       "live_chains": 15,
       "issuer_halted": []
     },
-    "HPE": {
-      "live_tokens": 5,
-      "live_chains": 13,
-      "issuer_halted": [
-        "hpeon"
-      ]
-    },
     "BTGO": {
       "live_tokens": 4,
       "live_chains": 12,
+      "issuer_halted": []
+    },
+    "HPE": {
+      "live_tokens": 5,
+      "live_chains": 13,
       "issuer_halted": []
     },
     "KLAC": {
@@ -546,13 +544,11 @@
     "GLXY": {
       "live_tokens": 5,
       "live_chains": 14,
-      "issuer_halted": [
-        "glxyon"
-      ]
+      "issuer_halted": []
     },
     "PANW": {
-      "live_tokens": 4,
-      "live_chains": 13,
+      "live_tokens": 5,
+      "live_chains": 14,
       "issuer_halted": []
     },
     "WMT": {
@@ -604,11 +600,11 @@
       "live_chains": 13,
       "issuer_halted": []
     },
-    "CNTN": {
+    "ARCO": {
       "live_tokens": 0,
       "live_chains": 0
     },
-    "ARCO": {
+    "CNTN": {
       "live_tokens": 0,
       "live_chains": 0
     }

@@ -1,21 +1,21 @@
 {
   "files": {
-    "alerts.xml": "91a434b640400cf6b5bfc97ce93bcf358866c85fe7c7b6efc2cb27c8377c019d",
+    "alerts.xml": "6da6f815cbc41748c5973bfd36edf0653414fa79fcbabf48ef39697967be51b2",
     "evidence.openapi.json": "40e7c0d96f96b2aaedecfdd4b4a1eb7718b3ecfe509f36a42960de79f77c4919",
     "feed.xml": "1b54f92d11fadfca580cbdf07441f2c3f2a502a29e2e7cc9a5b52a575ff58e2e",
-    "feeds.json": "4fced94dc8600b62aae1d775c2bdef701947dfe24318b36f6e3fbda7802c7018",
-    "market.json": "12b4f9989bbec656a651bd189de25f440e29f9e564090946317d20eeabe779ed",
-    "named.json": "ba0c99cc91e3bbc2ba7d1a149eaeba7f462693c658e126e2e7cbcbe6dabd1866",
+    "feeds.json": "04d0a7aa3addf7087a2cb05035cd226574cb1a84c7061c3a2e91f1e1719ab3af",
+    "market.json": "855c8e0c451243c1ff51e7f62ac18c4aecd5b6ab26a6579d18cbfb0832938fbd",
+    "named.json": "5343b80b7998e660f472e8436ecd99d3b79676363c255f55f83ce8720cfb6d26",
     "objections.csv": "854dcd1425090d67e83becfe2f82a898780175cb425f4470baa6f24b752deb6f",
-    "objections.json": "0d095d81d742ad052b3d6ee5341fcd577777b6fe54db868571e12c6d2b62bf08",
+    "objections.json": "25d34ee5d116f56b7e8119fa5a5b1b4fd6fc7d4da504a6bec5414255e79f8d6e",
     "public.openapi.json": "b6b2db454ea5344652f6fb789ee7483c0f8b3610fde2d0e73244f7b31cf849de",
-    "team-sample.csv": "6bedffd3d2ad258954a0707b7d307172deb3cb859a994c419e503659d6f09e88",
+    "team-sample.csv": "31d1e9945c2bc069ed64287e3cb9ba797fa97f9a990ac8a3a8da437b6dd0ba1a",
     "tsdwatch_bridge.py": "dcacc73320bb199eb92eff5b23f7edbdfa2e476a971ef5b5aa7ff0d59751b20e",
     "tsvwatch_bridge.py": "dcacc73320bb199eb92eff5b23f7edbdfa2e476a971ef5b5aa7ff0d59751b20e",
     "venues.json": "67cd52892cb33fed62f67da5b7a1498408940ce64c2b0b991d65d97e711a3316",
-    "watch.json": "75ac412d6bde7c65547a1cd88f66e08d2f67fa3c53db9371b8fb61c7fdb99a53"
+    "watch.json": "7fdf1c7148254242f6d63e87309d219c89cb3d23ca25274872b69a7985f4c87f"
   },
-  "previous_manifest_sha256": "0eee8900fdfd2e03ce57907359518ee9f2b5021cea3e57d38688c317149c7f3d",
+  "previous_manifest_sha256": "9c7095f8596d0d381ba692a42a7c08a2bd8d7eefba725a987d19d4fd4aec887e",
   "public_key_sha256": "e70a0609dfb2caf1e023f979b40b2e5e9d5528c648b0b4dd68df377d46f257d9",
   "publisher": {
     "contact": "arashrahmaniii696@gmail.com",
@@ -25,5 +25,5 @@
     "site": "https://arashrahmaniii.github.io/tsv-watch/"
   },
   "schema": 1,
-  "signed_at": "2026-12-30T23:51:25+00:00"
+  "signed_at": "2026-12-31T09:57:24+00:00"
 }
