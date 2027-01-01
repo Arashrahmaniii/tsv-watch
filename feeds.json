@@ -65,11 +65,11 @@
   },
   "AAL": {
     "path": "stocks/A/watch-AAL.xml",
-    "sha256": "c08c51d641f61f3500a78e23b670f4d064d97b62fe99db7b056d0bdcc9e33c64"
+    "sha256": "2f4356703ea4b103f3f6a46f84272edc68f6618e053a998fe1f0efe18c0ce457"
   },
   "AAME": {
     "path": "stocks/A/watch-AAME.xml",
-    "sha256": "60f66c37c429845061467fd11d8760cdfbc895b25cc76b2d455379ab7cc5bfb5"
+    "sha256": "c9c1ad4b8009ee1028937a4651411a7cb27ad2f60c5f0ae34cc617a2caa25f92"
   },
   "AAMI": {
     "path": "stocks/A/watch-AAMI.xml",
@@ -125,7 +125,7 @@
   },
   "ABBV": {
     "path": "stocks/A/watch-ABBV.xml",
-    "sha256": "f03ca1fd991ab23d87dee8c2b173678b465cf11816fdb3b66617ebd5dbe39254"
+    "sha256": "546d5d38d6425dae274d8343e52f320bd72b38fb3b4e1152f2c7119ea03159d8"
   },
   "ABCB": {
     "path": "stocks/A/watch-ABCB.xml",
@@ -169,7 +169,7 @@
   },
   "ABR": {
     "path": "stocks/A/watch-ABR.xml",
-    "sha256": "7523f7b3b4cc9c69d35ecc6190b248200b49c628531592d5bb26bcf6203f77bd"
+    "sha256": "1f0dde7fe8149d6eed438afceeeb2a2a54e918734edb2154d37d7c1ba5ffbe1e"
   },
   "ABSI": {
     "path": "stocks/A/watch-ABSI.xml",
@@ -177,7 +177,7 @@
   },
   "ABT": {
     "path": "stocks/A/watch-ABT.xml",
-    "sha256": "6a2d2678e7198310a8ccc44218a8e9da0a8d0dfd2bd15cb761da3064e683988b"
+    "sha256": "dcba5c6c340b099522078889efc68d0edf51e7b0ecaf66c4841e7a6519a8ecf7"
   },
   "ABTC": {
     "path": "stocks/A/watch-ABTC.xml",
@@ -193,7 +193,7 @@
   },
   "ABVC": {
     "path": "stocks/A/watch-ABVC.xml",
-    "sha256": "ab18ca98a0597cac19ae421242703641c2137adec475a2644f34341e0758c388"
+    "sha256": "c093f2aac4cc31324fc63e9b5922bb25f9975096a11c1982b8a2af26d6d3cfe6"
   },
   "ABVX": {
     "path": "stocks/A/watch-ABVX.xml",
@@ -453,7 +453,7 @@
   },
   "ADBT": {
     "path": "stocks/A/watch-ADBT.xml",
-    "sha256": "3aaa16fe7e16e46f6c7791b57a1cf3ac65281cb9cf4c2ff24b6f6d89188a0754"
+    "sha256": "a82d92cdd84f9ee547e04f9e52ce27de99587790278648d8b4d7d9660ba506cf"
   },
   "ADC": {
     "path": "stocks/A/watch-ADC.xml",
@@ -610,11 +610,11 @@
   },
   "AENT": {
     "path": "stocks/A/watch-AENT.xml",
-    "sha256": "2d8e6122d013c7754cc964482093ffa211ef9ace03b0c9c44453eb67f8015197"
+    "sha256": "027d27b6ec39785c6622ed24d912938fccb3d0fb8c109a1c359bdd9a26199859"
   },
   "AENTW": {
     "path": "stocks/A/watch-AENTW.xml",
-    "sha256": "69e4cba1559aaf285b5f427bd7181247f681b37d6595ac590ea384d8dc39b9eb"
+    "sha256": "3810f7775187d63426c5b54a734905d612f719db9f8d62f412fb3a91e34c9df6"
   },
   "AEO": {
     "path": "stocks/A/watch-AEO.xml",
@@ -794,7 +794,7 @@
   },
   "AGMH": {
     "path": "stocks/A/watch-AGMH.xml",
-    "sha256": "456103857d828a16a2ec157775161a22e93ea9ec4cbc1ff8e2064b21972502f7"
+    "sha256": "2da7a142d3e7acfe37a57282c29d89facda54b9ed0644d7c649318a279a746a4"
   },
   "AGNC": {
     "path": "stocks/A/watch-AGNC.xml",
@@ -854,7 +854,7 @@
   },
   "AGXI": {
     "path": "stocks/A/watch-AGXI.xml",
-    "sha256": "7e07ca4391cd903e9dc8d67b629dd57edf40ca0b8b3d62d211d5820768327c12"
+    "sha256": "b8555f77ccd2bbc92c56ee2a1f0ca9db3931f90dee4b791485b6ff00e89e839a"
   },
   "AGYS": {
     "path": "stocks/A/watch-AGYS.xml",
@@ -870,7 +870,7 @@
   },
   "AHMA": {
     "path": "stocks/A/watch-AHMA.xml",
-    "sha256": "c0c54fc127f8d636d44e9d7c46590f1b240249712d371292188d4017d8c98994"
+    "sha256": "f317b9056a0c686e528e1cc97f7e01e2601c3b38e6374cdaebd21c70d75d3b0e"
   },
   "AHR": {
     "path": "stocks/A/watch-AHR.xml",
@@ -1190,7 +1190,7 @@
   },
   "ALLO": {
     "path": "stocks/A/watch-ALLO.xml",
-    "sha256": "da9ff4d4c774458cbc4ad52f7d952f62861b739482f75bfbbf35f2cc279061b3"
+    "sha256": "82e407ffe42a187d4096215d192b681269a85de0b6064fb8b1110a8f56630a1d"
   },
   "ALLR": {
     "path": "stocks/A/watch-ALLR.xml",
@@ -1206,7 +1206,7 @@
   },
   "ALM": {
     "path": "stocks/A/watch-ALM.xml",
-    "sha256": "3b86e379051141b8aed990566e149424c2fd34ee5aa50d342659d70ed1267798"
+    "sha256": "c7205e10b4fc88375630da7188614c26b252114a0e5dc097188bb38def4409a9"
   },
   "ALMR": {
     "path": "stocks/A/watch-ALMR.xml",
@@ -1518,7 +1518,7 @@
   },
   "AMTD": {
     "path": "stocks/A/watch-AMTD.xml",
-    "sha256": "98ac04c1f2e625cacba14f7bcb96c175258a78420048a75d2d7265a03c4ce899"
+    "sha256": "7f7a9a0570f3ef17fa27ee93e314e851baeb7b2d6a50d1aa826b4f915c5510ce"
   },
   "AMTM": {
     "path": "stocks/A/watch-AMTM.xml",
@@ -1586,7 +1586,7 @@
   },
   "ANGX": {
     "path": "stocks/A/watch-ANGX.xml",
-    "sha256": "ea704ea622a417973ea2c861191bec2798f1c444b1e38a5c50070259a84eeaee"
+    "sha256": "63f28093f87321cf946d6bc1d64863ccf6302ee16b1c1730a246f8bdfd4d6993"
   },
   "ANIK": {
     "path": "stocks/A/watch-ANIK.xml",
@@ -1654,7 +1654,7 @@
   },
   "AOMN": {
     "path": "stocks/A/watch-AOMN.xml",
-    "sha256": "247319146819587728ffd130451a3a5a16ef7f66dc73ceddec6662460cc203d6"
+    "sha256": "22b0ba907ecab50594b4060f48215109c952d3c52bf01d9de8a6eea6210d63cf"
   },
   "AOMR": {
     "path": "stocks/A/watch-AOMR.xml",
@@ -1662,7 +1662,7 @@
   },
   "AON": {
     "path": "stocks/A/watch-AON.xml",
-    "sha256": "deccc8543edf9ca6ff94731efe33ac89c86581a6ba142519fb2d9f55f4f3d0d4"
+    "sha256": "f990762650187545a6f59de3999e0be5a70f959e5f0878a9c0fd7a4f2e37785a"
   },
   "AORT": {
     "path": "stocks/A/watch-AORT.xml",
@@ -1810,7 +1810,7 @@
   },
   "APUS": {
     "path": "stocks/A/watch-APUS.xml",
-    "sha256": "0f39b93aa68928d43599ce1230fa274d8d56d90cb47102b89252e6ee269eccb9"
+    "sha256": "8e38c0909fec4ac7ef86be7ee5cbdebad62a5958de73a7cfb536ebab33f355f4"
   },
   "APVO": {
     "path": "stocks/A/watch-APVO.xml",
@@ -2006,7 +2006,7 @@
   },
   "AROC": {
     "path": "stocks/A/watch-AROC.xml",
-    "sha256": "0d33bcb41e414051ba7d5b2fda53a176c16d46b417bc468b3de06bbcf6313f02"
+    "sha256": "b008b38ea9fa0631652600c1fb600e4e3f45f68f6ba03886d751e773f9569fd6"
   },
   "AROW": {
     "path": "stocks/A/watch-AROW.xml",
@@ -2162,7 +2162,7 @@
   },
   "ASPI": {
     "path": "stocks/A/watch-ASPI.xml",
-    "sha256": "6f85000a81918be0dfd959fad6dec51054f5090424105596740e477c15c503ec"
+    "sha256": "f2afc74c9c0f09b685e1070e2bd86e310eb9f628927bce7f6857bcbab81bcab8"
   },
   "ASPN": {
     "path": "stocks/A/watch-ASPN.xml",
@@ -2730,7 +2730,7 @@
   },
   "BAFN": {
     "path": "stocks/B/watch-BAFN.xml",
-    "sha256": "68b4a9a753d6924d04acef0da1941498783a2beaa34561504338b43971deee6d"
+    "sha256": "b367784d60dcfd5b88fc23d4ffe96c8da12911c0b1d3a2d69c3e4e5d62f45d6e"
   },
   "BAH": {
     "path": "stocks/B/watch-BAH.xml",
@@ -2798,7 +2798,7 @@
   },
   "BARK": {
     "path": "stocks/B/watch-BARK.xml",
-    "sha256": "f77a06040788f7ed66432dd8d57636ab528e2f7ba77718ff77e3f4c0c02966fd"
+    "sha256": "4b5eaf8e9e635f18b4c63a7d9c6b1372139c48a6c68cf1f8e126f054d0daae91"
   },
   "BATL": {
     "path": "stocks/B/watch-BATL.xml",
@@ -2870,7 +2870,7 @@
   },
   "BBN": {
     "path": "stocks/B/watch-BBN.xml",
-    "sha256": "bb2315127528ca63be0570ee39fd5a8a82de2063294457d73e432688d5cdcdc9"
+    "sha256": "404da2dd2d597899d92eb70849f3517915171e508179a02f119219bec6856eff"
   },
   "BBNX": {
     "path": "stocks/B/watch-BBNX.xml",
@@ -2918,11 +2918,11 @@
   },
   "BCAL": {
     "path": "stocks/B/watch-BCAL.xml",
-    "sha256": "af62bb752af9ed85e8e880f218f732de377060acd4c97442b6dfa1392544ced8"
+    "sha256": "10fdcc7d2c58041033891e5f8dccc5d8d06d75a7754fef81e86f94f6c3d6522d"
   },
   "BCAT": {
     "path": "stocks/B/watch-BCAT.xml",
-    "sha256": "e9da3c67c496f0b887f08d013d7feba2339f2f93200043db4e5c505350b10600"
+    "sha256": "ad359124f0de5d9eca744baef74aebd83502de4356185314bb3b50cb4bb736c4"
   },
   "BCAX": {
     "path": "stocks/B/watch-BCAX.xml",
@@ -2930,7 +2930,7 @@
   },
   "BCBP": {
     "path": "stocks/B/watch-BCBP.xml",
-    "sha256": "18d81d1c59b471552227a9e0d228305b8eec8c8d3cad94ef0098c37519e8c255"
+    "sha256": "519403a906fe179daec2fb7e65b0d695317120e36d9c6302743c93da3ce2f391"
   },
   "BCC": {
     "path": "stocks/B/watch-BCC.xml",
@@ -2977,7 +2977,7 @@
   },
   "BCIC": {
     "path": "stocks/B/watch-BCIC.xml",
-    "sha256": "7f5e651af89bc687f728234cf812202a02cd9562650130aba72d3f05a91a5b14"
+    "sha256": "07863d974a64d411b9ad6f6cf04b2a47a41f59e68e04ec80a7b1963a707d23c9"
   },
   "BCML": {
     "path": "stocks/B/watch-BCML.xml",
@@ -3025,7 +3025,7 @@
   },
   "BCX": {
     "path": "stocks/B/watch-BCX.xml",
-    "sha256": "1524a61996fc60ff07fa98ea56a056882dd7c4bdf90c8ea938477baf6675c7af"
+    "sha256": "6cd1a7e58c1318c03090241d0eab1cf5bd798cbf9602a836f5112336ccf8ef3c"
   },
   "BCYC": {
     "path": "stocks/B/watch-BCYC.xml",
@@ -3053,7 +3053,7 @@
   },
   "BDJ": {
     "path": "stocks/B/watch-BDJ.xml",
-    "sha256": "b540ee3aed250a3a5b962dc5d47c66840d833fbe236a8270741b4c2c3d29b597"
+    "sha256": "5b68c7c98fbf0deb11d0b08fd45ee27b965207eaa9b437591782d12daec9557f"
   },
   "BDL": {
     "path": "stocks/B/watch-BDL.xml",
@@ -3133,11 +3133,11 @@
   },
   "BELFA": {
     "path": "stocks/B/watch-BELFA.xml",
-    "sha256": "f9aa01c96b6d588ab779df48077a1b31938f9ee37d9e1fa412d1e38da2381940"
+    "sha256": "f8f1718e92783f13cf121bfcc68709fe653f2cfdbb018de27ee96b3504b9d8d8"
   },
   "BELFB": {
     "path": "stocks/B/watch-BELFB.xml",
-    "sha256": "794d47f8954ed20051cee537883b09df81652290af2d98b16ff9242d0a80ecd0"
+    "sha256": "0e040392bea077e6e713130993d8f91db25507e95f61d673fef5029ed2d75c60"
   },
   "BEN": {
     "path": "stocks/B/watch-BEN.xml",
@@ -3162,15 +3162,15 @@
   },
   "BEPH": {
     "path": "stocks/B/watch-BEPH.xml",
-    "sha256": "afc42ab4a09f6591076ff0fe7b1ba4ad6351da2eb25b14d46bcca1fd2a6934a8"
+    "sha256": "41e24cb998436beea42b59fcc25c08c23d059bb864e80ba84a774168499044a6"
   },
   "BEPI": {
     "path": "stocks/B/watch-BEPI.xml",
-    "sha256": "7f7f9bc89498d127d3c44bde8153b89ccbe4bdbeea7b11d72766ccdf2f50269b"
+    "sha256": "40aa050ae9f11ce27a3d190b79faef69bafc2b5dfba6bd4d6152fd7aaba07589"
   },
   "BEPJ": {
     "path": "stocks/B/watch-BEPJ.xml",
-    "sha256": "6232417742513a69d4d62965d37a3f28b5ea721d12e6955a6b874ac7c1483861"
+    "sha256": "83a8be80952c7dec48af269e88adc8305a4955056d48d4bbb3e2ab6d5d401b5b"
   },
   "BERZ": {
     "path": "stocks/B/watch-BERZ.xml",
@@ -3230,7 +3230,7 @@
   },
   "BFS": {
     "path": "stocks/B/watch-BFS.xml",
-    "sha256": "bc852c5cd5a9f5dc3505104add8693cc021c2dfcca4d89818d089a0745e06f7e"
+    "sha256": "a6aa8588ede1a2645b194143fe7af3edcb2ba4887b79625ebb8ffc55ff6bb0c6"
   },
   "BFST": {
     "path": "stocks/B/watch-BFST.xml",
@@ -3282,7 +3282,7 @@
   },
   "BGR": {
     "path": "stocks/B/watch-BGR.xml",
-    "sha256": "62e4669011c3af81e935d591834de418fdeeb495ca26291a4fe7390d9cd7f483"
+    "sha256": "4bec9c6b1b3e0d6e54f7e20abcaa508594cb60ded5e2c4916dc8bba70b6c1bd1"
   },
   "BGS": {
     "path": "stocks/B/watch-BGS.xml",
@@ -3298,7 +3298,7 @@
   },
   "BGT": {
     "path": "stocks/B/watch-BGT.xml",
-    "sha256": "60bf09b1af661a99bc415e918b024e0a469699cb5caf594bd13dea265a68ba66"
+    "sha256": "257d9d682f99e3c97a1799e2ee892e9f929c178b96a197946c07de26f8bffe8c"
   },
   "BGX": {
     "path": "stocks/B/watch-BGX.xml",
@@ -3378,11 +3378,11 @@
   },
   "BHK": {
     "path": "stocks/B/watch-BHK.xml",
-    "sha256": "155d28e396f4fbc9ec4f2dfb425ee3a11af5a1665239fade7563de556b5f3ec2"
+    "sha256": "2959fcc5cfc5448e7b68e764beba5160a9f8f4b45ec57660fba50ed1144e9a25"
   },
   "BHM": {
     "path": "stocks/B/watch-BHM.xml",
-    "sha256": "c5713066988c8b09fc1883292a100aecebd1d06c7c62c1aac2bcf18264079db8"
+    "sha256": "c0948d2dc4c313c3ea1aa14bb192253e21439b3a6bf0b33edbcfa6f7e3eaf01a"
   },
   "BHP": {
     "path": "stocks/B/watch-BHP.xml",
@@ -3402,7 +3402,7 @@
   },
   "BHV": {
     "path": "stocks/B/watch-BHV.xml",
-    "sha256": "1bf851c27558b1257f6c7ffa747d111dd9131652ff9bda93dfcb3a4ccedcc4a2"
+    "sha256": "76bf8d22612b805c1f094fcb833dd16480be2f9a57f56b3788ae5298e9dd9df7"
   },
   "BHVN": {
     "path": "stocks/B/watch-BHVN.xml",
@@ -3510,11 +3510,11 @@
   },
   "BIT": {
     "path": "stocks/B/watch-BIT.xml",
-    "sha256": "aee6da2dd6b7025aa77c8b077fd5c55a44b8626c217e6f54e0a3024bc1e69234"
+    "sha256": "3f9c806fa0793711368d97a1e6bf7d4991cabf58296cf195767fad1e14aea991"
   },
   "BITA": {
     "path": "stocks/B/watch-BITA.xml",
-    "sha256": "9d6c04f2c6ce8be4ad28f6a29001eed542e55481dd427336eda248f2157fb492"
+    "sha256": "db0979394ef27f260e3193b2474be03e8b8bfe27103a20e89690e31cea07bd13"
   },
   "BITB": {
     "path": "stocks/B/watch-BITB.xml",
@@ -3578,7 +3578,7 @@
   },
   "BKE": {
     "path": "stocks/B/watch-BKE.xml",
-    "sha256": "d6c08ecb74f5ade9741f5b3a14402f7c64440e999b10f815b9aae9b9f8ab2cb1"
+    "sha256": "fc54e9177ffb3cdb47cb60badeab12fdc489ab8ca141a31895eef4a6e699c9c1"
   },
   "BKKT": {
     "path": "stocks/B/watch-BKKT.xml",
@@ -3598,7 +3598,7 @@
   },
   "BKT": {
     "path": "stocks/B/watch-BKT.xml",
-    "sha256": "04d2024b7c12315aa61aff406a79de7e6140a67d619481bcb839aad091614d7f"
+    "sha256": "1af4d5a6c5a59f4a49a0629569478616e666f30e1bc67f8dee1368e90d0fdbc6"
   },
   "BKTI": {
     "path": "stocks/B/watch-BKTI.xml",
@@ -3718,7 +3718,7 @@
   },
   "BLW": {
     "path": "stocks/B/watch-BLW.xml",
-    "sha256": "3dbb9c6fbfff5908cec4204e8d6af3344b531887291ca605f1f78cbebd8acbba"
+    "sha256": "3a85d685e6452aa3ae81b1212b8233cfdf4832fa39ec714ad771dd3e9a3c8459"
   },
   "BLX": {
     "path": "stocks/B/watch-BLX.xml",
@@ -3742,7 +3742,7 @@
   },
   "BMA": {
     "path": "stocks/B/watch-BMA.xml",
-    "sha256": "0b97dd20b3a82149e93ecf193008cdc5e4d33edce71bcffed6a060ece19193f3"
+    "sha256": "789dc340f1583eb124cef606ab2d29659a97eb3a5406d16b9d0536180540a2ef"
   },
   "BMBL": {
     "path": "stocks/B/watch-BMBL.xml",
@@ -3750,7 +3750,7 @@
   },
   "BME": {
     "path": "stocks/B/watch-BME.xml",
-    "sha256": "eef12cb94a0d77d74257da7a40b03b84d4016b5d9f7cc395f4a40d9729bf78f9"
+    "sha256": "57f6a127ea3f599e81f186b9fe1a601fa8b319f8716a74cf72d9d8a1e6b4ebfa"
   },
   "BMEA": {
     "path": "stocks/B/watch-BMEA.xml",
@@ -3758,7 +3758,7 @@
   },
   "BMEZ": {
     "path": "stocks/B/watch-BMEZ.xml",
-    "sha256": "dff7063e4926f20d1fa7a9fd24e2c274e66706bf85f60f9061e76978d662e3c9"
+    "sha256": "e82d0dee76d96edd338a91109cdc54a0d1ba30f5cf40d4bf896a090c0e760e70"
   },
   "BMGL": {
     "path": "stocks/B/watch-BMGL.xml",
@@ -3774,7 +3774,7 @@
   },
   "BMM": {
     "path": "stocks/B/watch-BMM.xml",
-    "sha256": "dcefb48f0733a8ea93a135f0dceba7bba26704ace8c4cc83d157dcc1a311804d"
+    "sha256": "ccd02a81fb36c3c8a441cc5925725299dd88973da1662eca33cd329596a6ac8b"
   },
   "BMMX": {
     "path": "stocks/B/watch-BMMX.xml",
@@ -3782,7 +3782,7 @@
   },
   "BMN": {
     "path": "stocks/B/watch-BMN.xml",
-    "sha256": "5387c6c7e53910b93ed5f3ad415ffdcf7fd678bfd99c48d387bea961414e1a8e"
+    "sha256": "dfe7af1e75cc64ce18c378e93264ab9ec8c543f9d2166ba1ee0cccb017ddd1b4"
   },
   "BMNP": {
     "path": "stocks/B/watch-BMNP.xml",
@@ -3910,7 +3910,7 @@
   },
   "BOE": {
     "path": "stocks/B/watch-BOE.xml",
-    "sha256": "7b45b1aa5df3dec4d4459e4dac84e3dbb7ffecb1269c6fbde60ed7412d843347"
+    "sha256": "9309ccaf4831de8882c3934d30a7202e8bd27a0fffc80a1553c9ba3ebccf0556"
   },
   "BOF": {
     "path": "stocks/B/watch-BOF.xml",
@@ -3955,7 +3955,7 @@
   },
   "BOSC": {
     "path": "stocks/B/watch-BOSC.xml",
-    "sha256": "92fe2b9a8af7ced2c970fd171be19b4a5434bbe6161cf69a11a50a4603f4499b"
+    "sha256": "363f92071f899463b17b3cd1860d610abadef3954896170d4f9de471a05c5b70"
   },
   "BOT": {
     "path": "stocks/B/watch-BOT.xml",
@@ -3983,15 +3983,15 @@
   },
   "BPAC": {
     "path": "stocks/B/watch-BPAC.xml",
-    "sha256": "eb17bd0a5d101902428c4b64a2c87f45c97cc06ebbfc0102c425d07cfebf7416"
+    "sha256": "2b5596fa02cc56354e4c58744d3ddc0d3c4fc9881bfd03fd3e7c7a450453d4ab"
   },
   "BPACR": {
     "path": "stocks/B/watch-BPACR.xml",
-    "sha256": "3e97e7f0c1f1257420cd8b274ab2ca944bc0acacc25acddc8864aaa3d69a3b45"
+    "sha256": "b128e96c714ae426575e42bfc8f1f059e4410c1d8d5e96fab6b87942a6de5605"
   },
   "BPACU": {
     "path": "stocks/B/watch-BPACU.xml",
-    "sha256": "cdd68fb6827e00b6b59c785349e8b9e9ac88f4a6eb911a42652950462dcf8fbd"
+    "sha256": "0f8cba412ea0d0925e9b6668c350d130dcd2b58e3374a30172b653b39ccb0c7d"
   },
   "BPOP": {
     "path": "stocks/B/watch-BPOP.xml",
@@ -4252,7 +4252,7 @@
   },
   "BSEM": {
     "path": "stocks/B/watch-BSEM.xml",
-    "sha256": "2bf0314a369ae52fa68f6102fa362ca2db4011c710e9eceae7966b906458d409"
+    "sha256": "84f471cc429776f93000582bc1662fb9a50b6fc0e91bc1fa3d9ef6efbcbf69f9"
   },
   "BSET": {
     "path": "stocks/B/watch-BSET.xml",
@@ -4288,11 +4288,11 @@
   },
   "BST": {
     "path": "stocks/B/watch-BST.xml",
-    "sha256": "cf79b9a3bd5575c8eb04e53fbb9e86127cdb0333d802869116c996f172ddc14f"
+    "sha256": "eee35db4681f61e0580fd5126a4f983f3ce0b893064e2255db062640d3bf6600"
   },
   "BSTZ": {
     "path": "stocks/B/watch-BSTZ.xml",
-    "sha256": "1e36e90013cb63d67acd7c7f610c23af8b329116b316d5d14db29c408ed74eba"
+    "sha256": "a51fd0c2ac0e51942f8390f80332aabceac6ad79fc2b411e18808c026873e0ff"
   },
   "BSVN": {
     "path": "stocks/B/watch-BSVN.xml",
@@ -4376,7 +4376,7 @@
   },
   "BTOC": {
     "path": "stocks/B/watch-BTOC.xml",
-    "sha256": "e1796e458ad0d683dc6258014eb5d031485c5972710bba8186b32e1479e1a4bf"
+    "sha256": "0658232ab28dd53656f0685b381dadeba175a8b1a98324e536ab22e7010c2932"
   },
   "BTQ": {
     "path": "stocks/B/watch-BTQ.xml",
@@ -4392,7 +4392,7 @@
   },
   "BTT": {
     "path": "stocks/B/watch-BTT.xml",
-    "sha256": "abe28c54a9eed496f5545e0d466323154e15ef08b2514d60b1134dd177a68f36"
+    "sha256": "cd188864e20dcddd92e0616d33e1348ba3c493bece47c210c0f62bbfbe91c7f6"
   },
   "BTTC": {
     "path": "stocks/B/watch-BTTC.xml",
@@ -4420,7 +4420,7 @@
   },
   "BUI": {
     "path": "stocks/B/watch-BUI.xml",
-    "sha256": "bace8a1ca7c1c8cb8b6207fbc11d62b677592e836e553c63286cc0d622b38d51"
+    "sha256": "29f24b31e6b4964401fdec95b950a22cbac3602f8b3b98c5e442e90b5d3dd412"
   },
   "BULL": {
     "path": "stocks/B/watch-BULL.xml",
@@ -4604,7 +4604,7 @@
   },
   "BZUN": {
     "path": "stocks/B/watch-BZUN.xml",
-    "sha256": "b82d6e1acdf1d64161b9f4d29e88d525305f5b6004f1821d80a490e167662db9"
+    "sha256": "c5b947df79216059ef3ffdc1def6eda9d2ea2b5ce96f934d389b6063087567cb"
   },
   "C": {
     "path": "stocks/C/watch-C.xml",
@@ -4633,7 +4633,7 @@
   },
   "CAC": {
     "path": "stocks/C/watch-CAC.xml",
-    "sha256": "4138663ddcf320d5cfc54f079125bca810742a551401402fb92171c4fb8450d2"
+    "sha256": "bb39a5be7b2c92bccc5d8bb69291688c8447449bc079c806502e33f3849fb993"
   },
   "CACC": {
     "path": "stocks/C/watch-CACC.xml",
@@ -4693,7 +4693,7 @@
   },
   "CALC": {
     "path": "stocks/C/watch-CALC.xml",
-    "sha256": "9674418aee526606c52a02a2d7bab9b6cb9893f2a0b75af1b60272e3a0d572a6"
+    "sha256": "17f430d90794d753554798cfd8c5da8059db4f2bc16389b2f4b678c6872c5064"
   },
   "CALM": {
     "path": "stocks/C/watch-CALM.xml",
@@ -4909,7 +4909,7 @@
   },
   "CBRL": {
     "path": "stocks/C/watch-CBRL.xml",
-    "sha256": "f92f36d2abe219e30d15a5dc6b676cd09e0f5b3f147b2e2aa3b847d900fcd1b2"
+    "sha256": "4806db48989ac6797db82d6873c4209ee1f075ea23cd7ab96d931d0f6e9fec7c"
   },
   "CBRS": {
     "path": "stocks/C/watch-CBRS.xml",
@@ -5165,7 +5165,7 @@
   },
   "CEE": {
     "path": "stocks/C/watch-CEE.xml",
-    "sha256": "5863f44167570f0347815a268a65a84e5bb4221bf215542c7bd5650e609cfb77"
+    "sha256": "1e950a9e9ca19119443daa5e055a4d1f19b0d2128061c6bc1e2c5f27153ff8ce"
   },
   "CEF": {
     "path": "stocks/C/watch-CEF.xml",
@@ -5185,7 +5185,7 @@
   },
   "CELU": {
     "path": "stocks/C/watch-CELU.xml",
-    "sha256": "5993129ec9030e98e3089017f1756734a4238faf5f4ae9fe4775f03a6e58324e"
+    "sha256": "6091d7a79016d01ddb1919644a4ac323f88b53f54f695c84a8de70fbce73b97b"
   },
   "CELZ": {
     "path": "stocks/C/watch-CELZ.xml",
@@ -5209,7 +5209,7 @@
   },
   "CEPF": {
     "path": "stocks/C/watch-CEPF.xml",
-    "sha256": "d733582d49c2fc46f3d46559de9dd0a2545135b397705a111dc9916a851cc787"
+    "sha256": "4e35fe76da8728f6e3109903cb5eaeee2281a494163254d8f6b92dbe97060cf3"
   },
   "CEPL": {
     "path": "stocks/C/watch-CEPL.xml",
@@ -5217,7 +5217,7 @@
   },
   "CEPO": {
     "path": "stocks/C/watch-CEPO.xml",
-    "sha256": "82f03aa44937d5a2d16f978c279666d3cdb2bdfa533eadb41d702ac6fab0be0e"
+    "sha256": "dfd81e2788735dc4e73675ab07c46adfa88e834ba5be8250d394a912638cb76d"
   },
   "CEPS": {
     "path": "stocks/C/watch-CEPS.xml",
@@ -5229,7 +5229,7 @@
   },
   "CEPV": {
     "path": "stocks/C/watch-CEPV.xml",
-    "sha256": "bbd00ba661040b2aa3f7f58a720c7828142b499515dc3c20d2f670209b32abb0"
+    "sha256": "f9cce08c50732bf3372f696fb2fc5ac9382cddb849fc2fbfc670a9f444be5412"
   },
   "CERS": {
     "path": "stocks/C/watch-CERS.xml",
@@ -5249,7 +5249,7 @@
   },
   "CETY": {
     "path": "stocks/C/watch-CETY.xml",
-    "sha256": "14d4a6ec0af718f8268cde3a14e7ff74a389ec1cd5ac679dcfd94a05e3ee2225"
+    "sha256": "199f5e06ebdb19ceaff967954afe6d183775dc81b626fd03de73062ed9214004"
   },
   "CEV": {
     "path": "stocks/C/watch-CEV.xml",
@@ -5381,7 +5381,7 @@
   },
   "CHCO": {
     "path": "stocks/C/watch-CHCO.xml",
-    "sha256": "33b8350f1250e80622aa79dd4454419a3a0f0cdd229fa3e27a0acd131d237656"
+    "sha256": "8de17256d3997e93c1b909f14dd7993052d02e4193308714298ade0b99295dfb"
   },
   "CHCT": {
     "path": "stocks/C/watch-CHCT.xml",
@@ -5417,7 +5417,7 @@
   },
   "CHGA": {
     "path": "stocks/C/watch-CHGA.xml",
-    "sha256": "ffe9ad8f84987fc3c16493b7a2e9f54446151ab6582f2f2095cdde296887fa46"
+    "sha256": "b9e942001d3a9537f85cdf82f07cc6feb47049a6e025b319a53600bc6663ee63"
   },
   "CHGG": {
     "path": "stocks/C/watch-CHGG.xml",
@@ -5446,7 +5446,7 @@
   },
   "CHNR": {
     "path": "stocks/C/watch-CHNR.xml",
-    "sha256": "facd0184e0a5ceba9ed16f10a2bf45802e15b755c859afb7703e6d047c8380aa"
+    "sha256": "5a066d63c4e0baa5af66c28112c773496b062a06ef4ee382e458cd8e6f358348"
   },
   "CHOW": {
     "path": "stocks/C/watch-CHOW.xml",
@@ -5578,11 +5578,11 @@
   },
   "CIG": {
     "path": "stocks/C/watch-CIG.xml",
-    "sha256": "427f0413bd5edfdbb6b7486780d7d5a0c35b20b0aec4345a5964e61db6b77d09"
+    "sha256": "a03284530d25d6456f73006fcb20620fd60990533e8fc3409c7c352b0e376524"
   },
   "CIG.C": {
     "path": "stocks/C/watch-CIG.C.xml",
-    "sha256": "8d9298ba1ab1088c733de9bcf38917390946fc90ef5a76c68ec932852d56333a"
+    "sha256": "574d300be10f12b16c2db9b891a2fc8b91edc2af0d517f06d988e3688c468b4c"
   },
   "CIGI": {
     "path": "stocks/C/watch-CIGI.xml",
@@ -5590,11 +5590,11 @@
   },
   "CIGL": {
     "path": "stocks/C/watch-CIGL.xml",
-    "sha256": "7ee106d4e103432b1a250c50f8e15ead6d51b1a3c0ac40a8c189845328c663fe"
+    "sha256": "c61c54ca6c0116353bc4699b1c1adcb180f48cdf675eed4ea09cbe7fafb2df64"
   },
   "CII": {
     "path": "stocks/C/watch-CII.xml",
-    "sha256": "8b4dbc8f756e7d6779390893b96e72d471d16bce1545d84f98746713d06fa2c9"
+    "sha256": "a4f4913e3abd087e463b4eae9197e427e4e1d7a952a2de9bf8f85b95086f1ebc"
   },
   "CIIT": {
     "path": "stocks/C/watch-CIIT.xml",
@@ -5634,7 +5634,7 @@
   },
   "CION": {
     "path": "stocks/C/watch-CION.xml",
-    "sha256": "d418a50d54fabe720b8b2856640de683eac7dc9c0db8b67193b5dae44ace014b"
+    "sha256": "268dd1200ad4ada351d3229585d5f7bf98cb8bb328bfbf7f165d4b0ec4521e3d"
   },
   "CIRC": {
     "path": "stocks/C/watch-CIRC.xml",
@@ -5654,7 +5654,7 @@
   },
   "CIVB": {
     "path": "stocks/C/watch-CIVB.xml",
-    "sha256": "509e6b61e037fc83a374c93c81736dff7345048134c2c06c0c5473b666814acf"
+    "sha256": "a77eaa4db64b6fe383757a559b3852307b52a6dfffc76a91fa6d5534c80b18ee"
   },
   "CIX": {
     "path": "stocks/C/watch-CIX.xml",
@@ -5730,7 +5730,7 @@
   },
   "CLM": {
     "path": "stocks/C/watch-CLM.xml",
-    "sha256": "9dda140619925a55c99f739144bbed804a0a1e90789f172aeabe7a0ea6eed2bd"
+    "sha256": "30af1e6fef9a39f5526d6b43f1354c2d626454dde9dd913d48ae54b3c7e4a872"
   },
   "CLMB": {
     "path": "stocks/C/watch-CLMB.xml",
@@ -5782,7 +5782,7 @@
   },
   "CLRO": {
     "path": "stocks/C/watch-CLRO.xml",
-    "sha256": "f21eadfdb4eb944e01f2dc9e07942a388dbc5b1507a5d723ccdfa7aa62a35fe2"
+    "sha256": "fb2d9a5a7aaa00cf07947e568d01060334212cbd7342cc0dc3c6a3b02114323c"
   },
   "CLS": {
     "path": "stocks/C/watch-CLS.xml",
@@ -5810,7 +5810,7 @@
   },
   "CLWT": {
     "path": "stocks/C/watch-CLWT.xml",
-    "sha256": "005089d2a5fe4dea8e16eec122b333e280a859012e84eda5ca35dd13c8d68f6b"
+    "sha256": "6d06f9901d4eed4d1a3f5187f5b699d687650a710f0b125b6a063adf6fe42152"
   },
   "CLX": {
     "path": "stocks/C/watch-CLX.xml",
@@ -5934,7 +5934,7 @@
   },
   "CMTV": {
     "path": "stocks/C/watch-CMTV.xml",
-    "sha256": "a57ade637df92e04bead3662a1049b1aa23b9a7190e18318054c7aeaf88d49bb"
+    "sha256": "a6164abec0a41973cca0baaf29be6a0203f1cf68c340310f6ac15501adb7a956"
   },
   "CNA": {
     "path": "stocks/C/watch-CNA.xml",
@@ -5954,7 +5954,7 @@
   },
   "CNDT": {
     "path": "stocks/C/watch-CNDT.xml",
-    "sha256": "fde3620902d9954b6e5de827f9015ebf647c8788c501cbe24429bf1fe6c20d2f"
+    "sha256": "3a9c22af00df42ca2aa1a00a1cff7b1d8822afdf8af78f9384a210d557b738cd"
   },
   "CNET": {
     "path": "stocks/C/watch-CNET.xml",
@@ -6138,7 +6138,7 @@
   },
   "COLB": {
     "path": "stocks/C/watch-COLB.xml",
-    "sha256": "a5f832128c987a3624705cd83b48d244617d96a7239706a25760e3741b500fa6"
+    "sha256": "cbe4f981b471f019ef49e49a510a5e0587c67bdfc86dcdb4c3adc1b7a619cb31"
   },
   "COLD": {
     "path": "stocks/C/watch-COLD.xml",
@@ -6403,7 +6403,7 @@
   },
   "CRCL": {
     "path": "stocks/C/watch-CRCL.xml",
-    "sha256": "895c05d6e1b832eb497f3873d72fbd2a7c1d2072cc352dde940e4fc800381f2d"
+    "sha256": "de088be7138e8261c374f9fff7aa5613f2ba179f1578e07f04c7c8be9361e811"
   },
   "CRCT": {
     "path": "stocks/C/watch-CRCT.xml",
@@ -6439,11 +6439,11 @@
   },
   "CREX": {
     "path": "stocks/C/watch-CREX.xml",
-    "sha256": "5aa27dac56b9dfde2d64f57c26ddefd3f48c052f09443124c874c21ad8ab9ea0"
+    "sha256": "897b6da0db7b19c1283cf0bf436cbf40df2b5dc65d1908488a4f02dfa71faab4"
   },
   "CRF": {
     "path": "stocks/C/watch-CRF.xml",
-    "sha256": "299ea12642ae29addecceb4ee5c49706dda62d120d6ceec6e5ef14d906802d61"
+    "sha256": "ee71838b80b090c97fadcf036dfa91a114bd555d962f1f899467e35910771abb"
   },
   "CRGO": {
     "path": "stocks/C/watch-CRGO.xml",
@@ -6496,11 +6496,11 @@
   },
   "CRMN": {
     "path": "stocks/C/watch-CRMN.xml",
-    "sha256": "5317ce522836fe54caaf826352c240a278f10d0fdeca40c82cd1e73de1fed56f"
+    "sha256": "21e8f5fa83c9031b21ef7b9bc0abf1e8903b5e2bb859bd6fd19f99991b1fdd70"
   },
   "CRNC": {
     "path": "stocks/C/watch-CRNC.xml",
-    "sha256": "e4682e47f16fe00ad80433cb2089dc25d107ba0f4dba8015c27296f57afcb46d"
+    "sha256": "dfc8d2acbdb0b8e867836e53b35d6a1507fa1fa9bcc87217eb58ee5d590e0d55"
   },
   "CRNT": {
     "path": "stocks/C/watch-CRNT.xml",
@@ -6633,7 +6633,7 @@
   },
   "CSWC": {
     "path": "stocks/C/watch-CSWC.xml",
-    "sha256": "733bc94988ffc9450b5358949eac3e6691c617104db7d9df10a8b2720e5f8444"
+    "sha256": "b627948304d590ebb6a141e811e8bb17da455695ea627ee063abf541fe0906d4"
   },
   "CSX": {
     "path": "stocks/C/watch-CSX.xml",
@@ -6725,7 +6725,7 @@
   },
   "CTS": {
     "path": "stocks/C/watch-CTS.xml",
-    "sha256": "673317d98a82edd96946055bd21218ce1f027fa976fa15a1e49cd9bba0e2b270"
+    "sha256": "d643cee374b79cbed9120491db6c77c30d671c1bfadb9ab34c344d25acd7546e"
   },
   "CTSH": {
     "path": "stocks/C/watch-CTSH.xml",
@@ -6813,7 +6813,7 @@
   },
   "CUVL": {
     "path": "stocks/C/watch-CUVL.xml",
-    "sha256": "daf1470783cc29294395f1e94ec4ca20ca791b8b4a01c3bcb782c178e4ccc86e"
+    "sha256": "ef0484ffa57fa11b72e173362428a11a5e65b645fd1e4a7c3d23c7ec596cb7f5"
   },
   "CUZ": {
     "path": "stocks/C/watch-CUZ.xml",
@@ -6993,7 +6993,7 @@
   },
   "CYN": {
     "path": "stocks/C/watch-CYN.xml",
-    "sha256": "ddf45b137d1b80901bc77e5469ab72b3349b015d5cf9d90a7caacba43a2a3677"
+    "sha256": "6b9de8c65f68cc3bcbb3f64c02efd197c15ef4052678e66fb13e16f107b1521d"
   },
   "CYPH": {
     "path": "stocks/C/watch-CYPH.xml",
@@ -7057,7 +7057,7 @@
   },
   "DAIO": {
     "path": "stocks/D/watch-DAIO.xml",
-    "sha256": "170850b1510836df391b8c90ac340f48d206e20bd2bebb36dd9130c96f1f5c07"
+    "sha256": "7cdcbf9d8092598186cfd34112f1d71456402ac1b2e8714cf893f15251cdc4c4"
   },
   "DAKT": {
     "path": "stocks/D/watch-DAKT.xml",
@@ -7209,7 +7209,7 @@
   },
   "DCOY": {
     "path": "stocks/D/watch-DCOY.xml",
-    "sha256": "4e2410748c9683358bd5fa947b11ed03eb0739fc49cc01b91890682fd9c74335"
+    "sha256": "2a0f8824702101f2f1d00a6643466a2827b84b806ba66ee317ce2d2eedface7f"
   },
   "DCTH": {
     "path": "stocks/D/watch-DCTH.xml",
@@ -7285,7 +7285,7 @@
   },
   "DERM": {
     "path": "stocks/D/watch-DERM.xml",
-    "sha256": "ecf166894ba0b4859455bdaa04cc53382eaaaefb7c42854420fd53721b559655"
+    "sha256": "061da7d1d95d5328d887a819ff2d2507d773683443ba1c8051cb43248116c4b5"
   },
   "DETX": {
     "path": "stocks/D/watch-DETX.xml",
@@ -7309,11 +7309,11 @@
   },
   "DFLI": {
     "path": "stocks/D/watch-DFLI.xml",
-    "sha256": "b383fe4a30eb07750780583fb56d91bc7d75339878742df8d93e98c5331b4d3b"
+    "sha256": "a6246539b92027c1faf82f6d516c2d05c66a17c1ff459071b4377a2556252da0"
   },
   "DFLIW": {
     "path": "stocks/D/watch-DFLIW.xml",
-    "sha256": "30dc022160f3881b549d89572bdc8674a4cd7b178d6f0d50752c47991a5e56ba"
+    "sha256": "2bfc81f1e878d22018fa3f33885ce3096189c48880932f959c73106bb450f44e"
   },
   "DFNS": {
     "path": "stocks/D/watch-DFNS.xml",
@@ -7377,7 +7377,7 @@
   },
   "DGXX": {
     "path": "stocks/D/watch-DGXX.xml",
-    "sha256": "7030fea27f020e27d3d4d5a9645be8102cb6f6a662211d07fc818f15aa8c5fc3"
+    "sha256": "8247cc96d7556760a8c03830f0c39a9676ab16108646aec7a546008e6d980416"
   },
   "DGZ": {
     "path": "stocks/D/watch-DGZ.xml",
@@ -7505,7 +7505,7 @@
   },
   "DLPN": {
     "path": "stocks/D/watch-DLPN.xml",
-    "sha256": "c36824704a6069780599cf06a820cd78847d903784a097e55abb831d1c598bca"
+    "sha256": "b52f33f34bc472b5380d30e299520b4bff8fcf3697a3e10b5521c883d639535b"
   },
   "DLR": {
     "path": "stocks/D/watch-DLR.xml",
@@ -7581,7 +7581,7 @@
   },
   "DMRA": {
     "path": "stocks/D/watch-DMRA.xml",
-    "sha256": "cce57d9868b70a9bddf32ff4f3a256abb78c2a2393a9e29d496b6aa1b46cf9f0"
+    "sha256": "20221c8fd58244c1d4ca7a015d30370f04234dd0ecc2f9f198662d3d211a2aa6"
   },
   "DMRC": {
     "path": "stocks/D/watch-DMRC.xml",
@@ -7805,7 +7805,7 @@
   },
   "DSU": {
     "path": "stocks/D/watch-DSU.xml",
-    "sha256": "3185ee2969d1c071cc2830993eefb24cc5f3a30d53d3a7842d2c431af0387956"
+    "sha256": "3eaae16692913a081e3797900347cdf402f732c69153e1facedb96855cd65b4f"
   },
   "DSWL": {
     "path": "stocks/D/watch-DSWL.xml",
@@ -7845,7 +7845,7 @@
   },
   "DTF": {
     "path": "stocks/D/watch-DTF.xml",
-    "sha256": "d3e4bb556724937950d9cee387bb4fea32882027a92677ae7f4acdd1bf07eb27"
+    "sha256": "9d6e6b26182e72ce886b17afeb882549733bde8587571419a3a61b69347b99ca"
   },
   "DTG": {
     "path": "stocks/D/watch-DTG.xml",
@@ -7917,7 +7917,7 @@
   },
   "DUO": {
     "path": "stocks/D/watch-DUO.xml",
-    "sha256": "3689f22d396aa8352d68e4820794cf74d872dfc25ec381debb6424269c315c5c"
+    "sha256": "a12b6ab73d9329da9cff01090ebf68eba9747e322ea5bb84c55557d43b440dcc"
   },
   "DUOL": {
     "path": "stocks/D/watch-DUOL.xml",
@@ -8065,7 +8065,7 @@
   },
   "ECAT": {
     "path": "stocks/E/watch-ECAT.xml",
-    "sha256": "64cdb31ce6ebaabd35b56f85814c88e3521350056a3b074cf5e6f01396ecf5a5"
+    "sha256": "9617c5d843e27dcd507f69890784a8a8d0ce00b15b7aeab9ffa7b83efb0484d8"
   },
   "ECBK": {
     "path": "stocks/E/watch-ECBK.xml",
@@ -8162,7 +8162,7 @@
   },
   "EDN": {
     "path": "stocks/E/watch-EDN.xml",
-    "sha256": "649e25dacaf9a0f6f45265140005ce7b91b17b04226107f7c8610e1054fb22b4"
+    "sha256": "67a301b1868226ba4f5d667aa42ca2bf9003594b5da40d34fcde90e43b14498f"
   },
   "EDRY": {
     "path": "stocks/E/watch-EDRY.xml",
@@ -8278,15 +8278,15 @@
   },
   "EGHA": {
     "path": "stocks/E/watch-EGHA.xml",
-    "sha256": "9bd8ad6dba081c7246407f21ac23beddee171c301830c172ece8591dcb7c3a95"
+    "sha256": "8c84798a364be7d60f5e4241ebc606ac4cf102e358e5ba422dd971316616387a"
   },
   "EGHAR": {
     "path": "stocks/E/watch-EGHAR.xml",
-    "sha256": "e112e173effcbefff198f8a10d464a6604c20f1542fe407466c131aab92586a3"
+    "sha256": "30e024b58710291a0639ecf4fb1cbf9be3b7972d2b26397e4aea31cfb1a8375f"
   },
   "EGHAU": {
     "path": "stocks/E/watch-EGHAU.xml",
-    "sha256": "94db62169dee753ab7a477894e7da824878f88438b1b412a0d32fb4a08336739"
+    "sha256": "6548d471b26424767f2811d1f2b4e621c6d4323cbb92d0657317130ae90a47eb"
   },
   "EGHT": {
     "path": "stocks/E/watch-EGHT.xml",
@@ -8314,7 +8314,7 @@
   },
   "EHGO": {
     "path": "stocks/E/watch-EHGO.xml",
-    "sha256": "ad9369c02a9653bb875b420f510deae8cd69dd795b07603e74e7cc4de71c2b34"
+    "sha256": "149ff48d0dd167776da591c2d908e9689ee2f5eaf843fa00be30f32258ed7f31"
   },
   "EHI": {
     "path": "stocks/E/watch-EHI.xml",
@@ -8418,7 +8418,7 @@
   },
   "ELOG": {
     "path": "stocks/E/watch-ELOG.xml",
-    "sha256": "5234cd368fdb2844b069baca0baea86981e36ca6c412f6abc5ba512462b9c8a4"
+    "sha256": "f4e9e6495d4997e32fc0b45b20b8350280db764498e260805ed10605e150b0d4"
   },
   "ELOX": {
     "path": "stocks/E/watch-ELOX.xml",
@@ -8434,15 +8434,15 @@
   },
   "ELRY": {
     "path": "stocks/E/watch-ELRY.xml",
-    "sha256": "f63e0d212445bd7d061daef1e5b960ec2f69c4120b1d1e935d3da494f137d0ee"
+    "sha256": "93e9b8c009cdf05c5bf9902abecad2f399b5bb7ad4cd0db835d9228d10224123"
   },
   "ELRYW": {
     "path": "stocks/E/watch-ELRYW.xml",
-    "sha256": "a01f831513543383a92e21f24e47abb8f3c2675cd34261bae2de657a5fae17f6"
+    "sha256": "a54ce98e26c4ecd6b22b4888a0730119ddc581167ebe487b81753f61023fcc68"
   },
   "ELS": {
     "path": "stocks/E/watch-ELS.xml",
-    "sha256": "2d4132dfba1442dceee05d9503b2876ba1a463eb28058dac3d391f74295fd4b1"
+    "sha256": "da41816eb74eefbe1538f60c9114dd1c0ce4571a8083258e699e0511287b6eb8"
   },
   "ELTK": {
     "path": "stocks/E/watch-ELTK.xml",
@@ -8450,7 +8450,7 @@
   },
   "ELTX": {
     "path": "stocks/E/watch-ELTX.xml",
-    "sha256": "0a357f88ee31fea93a53f712133c3057f00cbb435bb451065a5036b06135ee81"
+    "sha256": "ca08d9c9ec200fcd6554a2676369f596131a3d690b3cf7c2a2dbf2db178a7590"
   },
   "ELUT": {
     "path": "stocks/E/watch-ELUT.xml",
@@ -8570,7 +8570,7 @@
   },
   "ENLT": {
     "path": "stocks/E/watch-ENLT.xml",
-    "sha256": "e4b3b5497baeac6a9b803789b0792c96846ed24910ac8a6acff408512fd99eaa"
+    "sha256": "263bd030658dcda3cd8cd3e06b8be3a00cfd3322f5a13ccf8c54af87611378fe"
   },
   "ENLV": {
     "path": "stocks/E/watch-ENLV.xml",
@@ -8606,7 +8606,7 @@
   },
   "ENSC": {
     "path": "stocks/E/watch-ENSC.xml",
-    "sha256": "e108d833e4972a8967bf8cb05f380e9f4fea23f332d619ca0295eb3f76c345ad"
+    "sha256": "1bd6eae520606369fce03f178ae5c8a73a3e09c7ab180cc45b7368477e594be3"
   },
   "ENSG": {
     "path": "stocks/E/watch-ENSG.xml",
@@ -8650,7 +8650,7 @@
   },
   "EOG": {
     "path": "stocks/E/watch-EOG.xml",
-    "sha256": "c1f4550714ae7ae578fd677c8b7c5d84f69a1a2515e420f54694c1051aef906a"
+    "sha256": "93cd839542f06ba65a65312b7beda2789b81b2670eaa4987c1dc6b3c97308b47"
   },
   "EOI": {
     "path": "stocks/E/watch-EOI.xml",
@@ -8658,7 +8658,7 @@
   },
   "EOLS": {
     "path": "stocks/E/watch-EOLS.xml",
-    "sha256": "ca0f2aed16581a334ab0f60d0024fd28ca2f52aef2261746d0369492ab2af7eb"
+    "sha256": "d8e063e48ac7b79922f5314f91f5ef863b7a1cf40edb08b483f89b9bff32dede"
   },
   "EONR": {
     "path": "stocks/E/watch-EONR.xml",
@@ -8854,7 +8854,7 @@
   },
   "ESOA": {
     "path": "stocks/E/watch-ESOA.xml",
-    "sha256": "d65086a23a2224974aa376f574581b3426e1e8391f35a564c7137f5d1172dc78"
+    "sha256": "678284679bca7eb87aa374c6c37a8fafccd0814a68e515af9a33153c8ec391f1"
   },
   "ESP": {
     "path": "stocks/E/watch-ESP.xml",
@@ -9262,7 +9262,7 @@
   },
   "EZGO": {
     "path": "stocks/E/watch-EZGO.xml",
-    "sha256": "65bf15f897765b46255441593405560830f7098cc8dc7d77965c96aa31c9826f"
+    "sha256": "857e0330c564648d7f927ddd62212b728ddb6b57ce5fecd36d61bf975247c9ae"
   },
   "EZPW": {
     "path": "stocks/E/watch-EZPW.xml",
@@ -9491,7 +9491,7 @@
   },
   "FCX": {
     "path": "stocks/F/watch-FCX.xml",
-    "sha256": "d2974d1b73c15ecb558a2c4677d342c5fd051ee90f6904bd8ea21c17ff33c4b6"
+    "sha256": "1dc9f16e1ddf17c4a01ed17008ab53c1ce486df16a73947ea1c066c2559252a9"
   },
   "FDBC": {
     "path": "stocks/F/watch-FDBC.xml",
@@ -9583,7 +9583,7 @@
   },
   "FENG": {
     "path": "stocks/F/watch-FENG.xml",
-    "sha256": "16e5255fd83b7503f7a6c3f6a7dfeefca13e02b03d0e10f7f14e7ccaa3ab15e7"
+    "sha256": "3e4b2cabcbd33740190d623f2eaefd22175c7b053fca2292702431a880cf64d3"
   },
   "FER": {
     "path": "stocks/F/watch-FER.xml",
@@ -9659,7 +9659,7 @@
   },
   "FFTT": {
     "path": "stocks/F/watch-FFTT.xml",
-    "sha256": "0743deb5b0ceabe065be8ea3eada9bda8d9d1fe9ca241de8448af73c2976a16e"
+    "sha256": "81660253fb845dba0abddd9fff51f0a2fb61a449db2e9d90eb108c1f0f486593"
   },
   "FG": {
     "path": "stocks/F/watch-FG.xml",
@@ -9875,7 +9875,7 @@
   },
   "FLEX": {
     "path": "stocks/F/watch-FLEX.xml",
-    "sha256": "ce4f3d58147dcd426489e8a6328cd110bdb531ba97e0364c5de466d8ec8cd08b"
+    "sha256": "fdf9a7a2186126bf032004524445f0a971b5bb1ba6976f87181c2b1e475413d2"
   },
   "FLEXV": {
     "path": "stocks/F/watch-FLEXV.xml",
@@ -9943,7 +9943,7 @@
   },
   "FLS": {
     "path": "stocks/F/watch-FLS.xml",
-    "sha256": "e479c4ca301c96da58c9e1d81f4a4d2a19ce274aab2cd96d0559a42da575f601"
+    "sha256": "e0bcc870c2b7be2a3abda25a2188fd1d364ec195932306def4819bd9ce794e12"
   },
   "FLSC": {
     "path": "stocks/F/watch-FLSC.xml",
@@ -9955,7 +9955,7 @@
   },
   "FLUX": {
     "path": "stocks/F/watch-FLUX.xml",
-    "sha256": "dfc3dae2a32e597ab4fdbce67612ea502349c932cd35361919af17f794cc95cf"
+    "sha256": "940799fa9b3f8ee3120d7988d710daca9d5ea19a6cfc42b32cfce3690738a653"
   },
   "FLWS": {
     "path": "stocks/F/watch-FLWS.xml",
@@ -10203,7 +10203,7 @@
   },
   "FRA": {
     "path": "stocks/F/watch-FRA.xml",
-    "sha256": "d1c58311672a257b415a2d512c52eee204fbdaae07cb44384eae315dece06791"
+    "sha256": "9b52a284864d443f51dd94a8394112716ae02a447ea9c55d3a26ac426696ebda"
   },
   "FRAF": {
     "path": "stocks/F/watch-FRAF.xml",
@@ -10215,7 +10215,7 @@
   },
   "FRD": {
     "path": "stocks/F/watch-FRD.xml",
-    "sha256": "55cd291dd79b1498d76d41ace25c1c233177e3b87f5df698f7b6486732bf826f"
+    "sha256": "c9aed0b2912d174b67252ebccc3f149db63daa676fff7992c18c4d9f67bee2e5"
   },
   "FRGT": {
     "path": "stocks/F/watch-FRGT.xml",
@@ -10375,7 +10375,7 @@
   },
   "FTCI": {
     "path": "stocks/F/watch-FTCI.xml",
-    "sha256": "709afe82eea281e70cb76f842947ea07cfddb6284d3b2cbc358283a2a50c774a"
+    "sha256": "6e8979bebfeb9250150b86c0f169a3a20f64608033a297e39205a002ab544887"
   },
   "FTDR": {
     "path": "stocks/F/watch-FTDR.xml",
@@ -10483,7 +10483,7 @@
   },
   "FUNC": {
     "path": "stocks/F/watch-FUNC.xml",
-    "sha256": "2a8a96afd17819b2aa32ae1c3ada508444ed3e59845365d6c2c407cc4b47e239"
+    "sha256": "e41cf9919cd35f142573c322e1ce695000ac0e7dcab3cbf2ab021989f1f1c6b5"
   },
   "FUND": {
     "path": "stocks/F/watch-FUND.xml",
@@ -10536,7 +10536,7 @@
   },
   "FVRR": {
     "path": "stocks/F/watch-FVRR.xml",
-    "sha256": "324815a645d08a036cf3b04e70f66a96cf6cbf59b812ac237781734f74c5747d"
+    "sha256": "8b2d47a53d8b1f072ed88ca08ef3af14a8c05b48ba18d22a8ff500fe3886452e"
   },
   "FWAC": {
     "path": "stocks/F/watch-FWAC.xml",
@@ -10644,15 +10644,15 @@
   },
   "GAING": {
     "path": "stocks/G/watch-GAING.xml",
-    "sha256": "e61e074df4b9d26be187b8c5ad69df46042010808630938b9bcafaf3bf7d996c"
+    "sha256": "5dfc6e82dfac660c705bfe8d226cd20eb7a9a1716a8cc6489a75e42eda5e1a05"
   },
   "GAINI": {
     "path": "stocks/G/watch-GAINI.xml",
-    "sha256": "5dba2fb72f19ef829a4a05f4902cde8bab9e1ab73544b2b6d6679686ea8d76f5"
+    "sha256": "b302f2fa0184f98160c98fbde7f37c486fdcb4248a59e7177a373d5c0b6dfd32"
   },
   "GAINZ": {
     "path": "stocks/G/watch-GAINZ.xml",
-    "sha256": "3911c75e208caf84fc379f24d0c6844673ef4098e114c8867d6d85e38c78991c"
+    "sha256": "62b1db665a6ee19631dabb5d32568b899d46079d841c7796a4426278ad443533"
   },
   "GALT": {
     "path": "stocks/G/watch-GALT.xml",
@@ -10780,7 +10780,7 @@
   },
   "GD": {
     "path": "stocks/G/watch-GD.xml",
-    "sha256": "c4dbf27a632cb2b0bb73ad9187767ac2efca6f252fd30096bbe2d6f5a1badd7a"
+    "sha256": "22893c2efdd3e95428e26123b1fe867c4fcc7cf21193963dd2730290d8da2cd2"
   },
   "GDC": {
     "path": "stocks/G/watch-GDC.xml",
@@ -10800,7 +10800,7 @@
   },
   "GDL": {
     "path": "stocks/G/watch-GDL.xml",
-    "sha256": "452c07365f73d80bff12ef9b2fb917ce3b8d84667275ec0dbbab7febdc924098"
+    "sha256": "ac235dae18352b33287360ad6adfcfe301ca3c63372db24732eac59a9161a6c9"
   },
   "GDLC": {
     "path": "stocks/G/watch-GDLC.xml",
@@ -10888,7 +10888,7 @@
   },
   "GEHC": {
     "path": "stocks/G/watch-GEHC.xml",
-    "sha256": "717cb7e2a8e4d7dfde53b682849816df2da257269fde3f09f49d35f479ddebfc"
+    "sha256": "8fddb5d8ad19ed2971c8fea606204b338d7e51a1748902c2c37f754e06839400"
   },
   "GEL": {
     "path": "stocks/G/watch-GEL.xml",
@@ -10964,7 +10964,7 @@
   },
   "GFL": {
     "path": "stocks/G/watch-GFL.xml",
-    "sha256": "d82d4caf8a911e771d8b348793e75584da7779d9b01d966b3c6271e08235b1a3"
+    "sha256": "eeac8efb1b4ccdb07ec2b8215f3b67c2ef653573400ca985c4872b37f9c83658"
   },
   "GFR": {
     "path": "stocks/G/watch-GFR.xml",
@@ -10992,11 +10992,11 @@
   },
   "GGG": {
     "path": "stocks/G/watch-GGG.xml",
-    "sha256": "4fe4ece49783b6abdb1ae136544962bb63edb65e0ae341af5c436ac345d1cc7c"
+    "sha256": "d61c67434446a86fc01bf734b127fe6fd105a1b62534fc34c4980a39a6672edc"
   },
   "GGN": {
     "path": "stocks/G/watch-GGN.xml",
-    "sha256": "0629149147eec28737b5d880a5d7903be8595c1ac566b757d025b6aac244167e"
+    "sha256": "331e2c53551636e90c310b01eda936546d533233764442f7fbec0325f963f65a"
   },
   "GGOV": {
     "path": "stocks/G/watch-GGOV.xml",
@@ -11012,7 +11012,7 @@
   },
   "GGT": {
     "path": "stocks/G/watch-GGT.xml",
-    "sha256": "8406d37c84899c1eb09bac8ef2eb5be554d9cacde89aac7a9e201955b170df46"
+    "sha256": "e3aa76b8f5f1180f2ba81b5d0389475fbdfee92540767c6abfc96daf93f17c2c"
   },
   "GGZ": {
     "path": "stocks/G/watch-GGZ.xml",
@@ -11180,7 +11180,7 @@
   },
   "GLBE": {
     "path": "stocks/G/watch-GLBE.xml",
-    "sha256": "ea8e61ca274c2a09b0b8c9f0b0d3cb5d8abf12d52df57055a734463f819e5e05"
+    "sha256": "5e224e9dab472ef689cbfc10d67c4bb5ac02c4f80774cd7e99ce8bcf30a8df4d"
   },
   "GLBS": {
     "path": "stocks/G/watch-GLBS.xml",
@@ -11288,7 +11288,7 @@
   },
   "GLU": {
     "path": "stocks/G/watch-GLU.xml",
-    "sha256": "21618a1013ca9f90b71f8658c18aa747f22139cc9de70771b6319d81fca2ffb8"
+    "sha256": "aa0e1dbb5c9c7f0595b063314ebd6743eefde49bb5ceec0885b16d98c075d08d"
   },
   "GLUE": {
     "path": "stocks/G/watch-GLUE.xml",
@@ -11332,7 +11332,7 @@
   },
   "GMHS": {
     "path": "stocks/G/watch-GMHS.xml",
-    "sha256": "f96bee241249d6e0e4c5f9a3af13b32329599cfde4d7ad75ac1346233522381b"
+    "sha256": "70e93852dde45b8840880b5015a752716c4862b92cdd733921af2c750ddedfe8"
   },
   "GMM": {
     "path": "stocks/G/watch-GMM.xml",
@@ -11344,7 +11344,7 @@
   },
   "GMTL": {
     "path": "stocks/G/watch-GMTL.xml",
-    "sha256": "980d555cbd42c8897e504ea29671b7bfcc2b936534124e646f6997e88b890eef"
+    "sha256": "091b12a22ddb13087380460761e704a1928b514151c12d43c75ba66bc7fc8e60"
   },
   "GNE": {
     "path": "stocks/G/watch-GNE.xml",
@@ -11368,7 +11368,7 @@
   },
   "GNPX": {
     "path": "stocks/G/watch-GNPX.xml",
-    "sha256": "107a576e02f20fb50e385723114dd655c8a7fecb56881c5a58b7131b25823c0f"
+    "sha256": "5c1021179cdd5444a55f613726c12f0c692d6861e0cd29f933c3c50b3a112f3f"
   },
   "GNRC": {
     "path": "stocks/G/watch-GNRC.xml",
@@ -11384,7 +11384,7 @@
   },
   "GNT": {
     "path": "stocks/G/watch-GNT.xml",
-    "sha256": "2c951c325f6e84812631f16e6112aedd194d6aaed2216f468c7ebd284f975681"
+    "sha256": "7e892b3628fbcc88edd8d9d2946206e33a81b6a4dacf9843ece357159bad588a"
   },
   "GNTX": {
     "path": "stocks/G/watch-GNTX.xml",
@@ -11540,7 +11540,7 @@
   },
   "GPRO": {
     "path": "stocks/G/watch-GPRO.xml",
-    "sha256": "0df150df37d706d2dd42380ffa8707ec888e076055d45ff6c54776957aa38a87"
+    "sha256": "459ecaedb04aba1c4bb5c985b64acda6fa28d57c212d0606e00bc2da7839257d"
   },
   "GPUS": {
     "path": "stocks/G/watch-GPUS.xml",
@@ -11556,7 +11556,7 @@
   },
   "GRAN": {
     "path": "stocks/G/watch-GRAN.xml",
-    "sha256": "ec7b061fe4e148b9b1eaa106c2e3ffc7a40f9d0650ee775dd5008a47a9311bbc"
+    "sha256": "1c46685a1ed0f56a88eda78d31772fbf35e495d087aa0926a42f6653795d30eb"
   },
   "GRBK": {
     "path": "stocks/G/watch-GRBK.xml",
@@ -11660,7 +11660,7 @@
   },
   "GRX": {
     "path": "stocks/G/watch-GRX.xml",
-    "sha256": "24ed1934b9386dc73657b862a937af408f119e9c2b9b165054d11e16cb908231"
+    "sha256": "b5086e313754fe21e25d447facee5d2a77dca4448c4b1348a8de32850098b5a8"
   },
   "GS": {
     "path": "stocks/G/watch-GS.xml",
@@ -11764,7 +11764,7 @@
   },
   "GTE": {
     "path": "stocks/G/watch-GTE.xml",
-    "sha256": "f7372184dee570f9e38262ca50bb1dc19efcf95ec015270951ff2c507d589f32"
+    "sha256": "b2e7e749c8fb168a891c49964311af27366ce4f7c0cce9f4219d45f3cbb2d879"
   },
   "GTEC": {
     "path": "stocks/G/watch-GTEC.xml",
@@ -11828,7 +11828,7 @@
   },
   "GTY": {
     "path": "stocks/G/watch-GTY.xml",
-    "sha256": "0cf349a57e772c6cf7ffb6dfb5b9f4e21e1170e6299ba69ed024606b6085f03d"
+    "sha256": "403f67e899ba9afb2491a03037692a8e5e59f1424aa63cbdc5cbbb2d10ca9f88"
   },
   "GUAC": {
     "path": "stocks/G/watch-GUAC.xml",
@@ -11860,7 +11860,7 @@
   },
   "GUT": {
     "path": "stocks/G/watch-GUT.xml",
-    "sha256": "6f2214bb0a4baa70830fd47ed91d0e219d9572447538b27ba239cd775d1e2176"
+    "sha256": "a06ffa91fbb6e7f9f921cafc394559bc7c7ba16aca49abeadc14d5dcfada0757"
   },
   "GUTS": {
     "path": "stocks/G/watch-GUTS.xml",
@@ -12032,7 +12032,7 @@
   },
   "HBNB": {
     "path": "stocks/H/watch-HBNB.xml",
-    "sha256": "77802ba3b34a35f8ede9d15f61208dfcacacf9d78b88ee44603bec0da146374d"
+    "sha256": "1510c5d20aefa7f7f978cb4ed3be60cbab7c42bb025b1a5ca5ae4ee3b1b719b1"
   },
   "HBNC": {
     "path": "stocks/H/watch-HBNC.xml",
@@ -12096,7 +12096,7 @@
   },
   "HCKT": {
     "path": "stocks/H/watch-HCKT.xml",
-    "sha256": "a27d702391f47c6c5ae01464521ddcb6838925e0f53a048e7abcbb009ced5645"
+    "sha256": "7b6008753490a5f049901a21dec2b1d6c2c2f5f60922a45f76ab3047f8a032d1"
   },
   "HCM": {
     "path": "stocks/H/watch-HCM.xml",
@@ -12124,7 +12124,7 @@
   },
   "HCXY": {
     "path": "stocks/H/watch-HCXY.xml",
-    "sha256": "34c18c7e39150c631a10d634f470a1f9e300f682a9c530c0d341d19d90802707"
+    "sha256": "37ee7d8f94c8b89ff8d4d14c7052bdb4f45522981e9c5350ca0fc37d14883217"
   },
   "HD": {
     "path": "stocks/H/watch-HD.xml",
@@ -12184,7 +12184,7 @@
   },
   "HERZ": {
     "path": "stocks/H/watch-HERZ.xml",
-    "sha256": "4cd829865fcd7e64e2384905946c8576eed08ff5885504951d725a31b71d33c9"
+    "sha256": "64610e5f8dc386169b9ce910171bfd8be21a7a231ab4c33982fbde0e762675aa"
   },
   "HESM": {
     "path": "stocks/H/watch-HESM.xml",
@@ -12200,7 +12200,7 @@
   },
   "HFRO": {
     "path": "stocks/H/watch-HFRO.xml",
-    "sha256": "f132903cdc43d1e24918b885e2099c4ca543666ce15e7081603f3cf2d1d596aa"
+    "sha256": "87c1bb56d9a4bc68ed4f94ca0500b6502ea0057e59d9b752be4e6cb009d6145d"
   },
   "HFWA": {
     "path": "stocks/H/watch-HFWA.xml",
@@ -12216,7 +12216,7 @@
   },
   "HGLB": {
     "path": "stocks/H/watch-HGLB.xml",
-    "sha256": "3385c5a45bd35ad2019fd5fce240ee6a95b6b6a892d6e63aeae66be95ce8985f"
+    "sha256": "6885de43ab69b2b5625f701ee9312cdf95132f00b5cc362bd4a7116a84c910b1"
   },
   "HGTY": {
     "path": "stocks/H/watch-HGTY.xml",
@@ -12288,7 +12288,7 @@
   },
   "HKD": {
     "path": "stocks/H/watch-HKD.xml",
-    "sha256": "472f76b6f29d35222d1f2fa7c18e7b8289396f8540eb228087d1c9af327d473d"
+    "sha256": "2ce2e2023c9490dd4e7c6a69beff8464a2f3d5bf8a50f894c31d4ffa7d46ac90"
   },
   "HKPD": {
     "path": "stocks/H/watch-HKPD.xml",
@@ -12553,7 +12553,7 @@
   },
   "HRTX": {
     "path": "stocks/H/watch-HRTX.xml",
-    "sha256": "7d35d5ca9ed6b484ac869d995e1d7fb71f4fbbf67c4e06e56c0341f598570ace"
+    "sha256": "0681290bcfa947283359fb95013c2d14956cd9209d3faf4a8f2e0e4d31b77650"
   },
   "HRZN": {
     "path": "stocks/H/watch-HRZN.xml",
@@ -12565,7 +12565,7 @@
   },
   "HSBC": {
     "path": "stocks/H/watch-HSBC.xml",
-    "sha256": "d1ebb3557e11472f0aa7fe6415cda6cc25481143b604bef5f8dffb33e5e4e43f"
+    "sha256": "a50f82231bd8a067153c9017a7f79bc6732a8d53142068253e04956337f2b429"
   },
   "HSCS": {
     "path": "stocks/H/watch-HSCS.xml",
@@ -12614,7 +12614,7 @@
   },
   "HTCR": {
     "path": "stocks/H/watch-HTCR.xml",
-    "sha256": "8f85fe62311421ba750c4b22cacd7e79da4e3e59cf87d5837f56fca527cc6b8f"
+    "sha256": "f33558afb56dc7796fa9c37a33c7052fd852cb0fef0d34dbd9c53c7f8ffa3f73"
   },
   "HTD": {
     "path": "stocks/H/watch-HTD.xml",
@@ -12646,7 +12646,7 @@
   },
   "HTLD": {
     "path": "stocks/H/watch-HTLD.xml",
-    "sha256": "0d440ef3de1dd8492c255d7bdc990aee912b1484300d85c77035d5246791e5ee"
+    "sha256": "f6b0f5e3c06cd6fcb4f40288a4b37e089a6b96f1424fcab3bd3a3e2cedfe3cf7"
   },
   "HTLM": {
     "path": "stocks/H/watch-HTLM.xml",
@@ -12682,15 +12682,15 @@
   },
   "HUBC": {
     "path": "stocks/H/watch-HUBC.xml",
-    "sha256": "94a0a5d7a667568d1577eb9e4a290ac035e131d437a794cf9cead4c6cd413e9a"
+    "sha256": "f95dd5860d5975ed32bdd44c5cca0e005db861e17094b5d99099936ab208f8d8"
   },
   "HUBCW": {
     "path": "stocks/H/watch-HUBCW.xml",
-    "sha256": "178f1718def2f91a8af28b8305f9b6eabb7fa3e0b4d66067c8d075312cd843e4"
+    "sha256": "c6849dba06b64dc9fc653e92c90f69b13c9e09643a88bc19cf8a8a1a112c8f5c"
   },
   "HUBCZ": {
     "path": "stocks/H/watch-HUBCZ.xml",
-    "sha256": "f0dd444637919cd751493674a319292f8edacbab19cf4d834a08479a889fc682"
+    "sha256": "a31343f148a28156e7f383c8ec8bffe0e8292716fb2da4aae01419af75bebc2b"
   },
   "HUBG": {
     "path": "stocks/H/watch-HUBG.xml",
@@ -12718,7 +12718,7 @@
   },
   "HUM": {
     "path": "stocks/H/watch-HUM.xml",
-    "sha256": "aa462569235e1f6192ab8a6c655d2dc20903cd5fb82fe999097760336aa920fa"
+    "sha256": "9a310a868f3110653f8741b1a8b7c1eeefd2d5e91c96ee85ad4f336ff28c07ae"
   },
   "HUMA": {
     "path": "stocks/H/watch-HUMA.xml",
@@ -12814,7 +12814,7 @@
   },
   "HYFT": {
     "path": "stocks/H/watch-HYFT.xml",
-    "sha256": "aab3ceb23bb8118956a82fb834797b5268ddaf1905bdba8016459d9bf1363a0e"
+    "sha256": "f054d7610c0b0fdbf3a76d3c7934c5fcf315d7887b47f2c33953b2e764f898a9"
   },
   "HYG": {
     "path": "stocks/H/watch-HYG.xml",
@@ -12866,7 +12866,7 @@
   },
   "HYT": {
     "path": "stocks/H/watch-HYT.xml",
-    "sha256": "cfb8d46887f2892c453c44e72e6ff91c1ea6f5eef3ed32e0af618adea3c28767"
+    "sha256": "f379ffe01a4e15b93d7f4975bc1590f92b93c428f44101c15a88b178bde6bd9c"
   },
   "HZN": {
     "path": "stocks/H/watch-HZN.xml",
@@ -12970,7 +12970,7 @@
   },
   "IBN": {
     "path": "stocks/I/watch-IBN.xml",
-    "sha256": "2a03dfaa67adb003e857eda3a6a1cd68a5e2aa0837a1cf92baf22ea7a961ef2a"
+    "sha256": "3a80ba4df50a210edc6a272ca9d5007e6a468440a8adb821c8dff03d2ce7c874"
   },
   "IBOC": {
     "path": "stocks/I/watch-IBOC.xml",
@@ -13174,7 +13174,7 @@
   },
   "IGC": {
     "path": "stocks/I/watch-IGC.xml",
-    "sha256": "af23c4bab5984c8efb595e532eea4daeb63f1d3b6571abb5dc6d0365f1776220"
+    "sha256": "f26eef40c15c7fcc7e60ae2fdc370120c00044e4cb3cd4611d81dd2c9be57874"
   },
   "IGD": {
     "path": "stocks/I/watch-IGD.xml",
@@ -13210,7 +13210,7 @@
   },
   "IHRT": {
     "path": "stocks/I/watch-IHRT.xml",
-    "sha256": "8497f554cea9d85784b8b474e423218cbed0367419e123915d7ba4dcaddb6710"
+    "sha256": "0cff2bb440ca065f103527fbd4f738b2f936c6964c0433dc8e59199aee56465e"
   },
   "IHS": {
     "path": "stocks/I/watch-IHS.xml",
@@ -13290,7 +13290,7 @@
   },
   "IMAX": {
     "path": "stocks/I/watch-IMAX.xml",
-    "sha256": "121a45a9bef82aed47a7fe9d6206bd29b9c9ec9fba1825b698fc1e032756f6e5"
+    "sha256": "0baf66c763202ef14f929aeb572d289cfc447994530751a86b08b0d00b0b6b15"
   },
   "IMC": {
     "path": "stocks/I/watch-IMC.xml",
@@ -13298,7 +13298,7 @@
   },
   "IMCC": {
     "path": "stocks/I/watch-IMCC.xml",
-    "sha256": "6db9b284c4db8b74741890e989062b722433b7228b0890bfa7fac376da095d12"
+    "sha256": "4d4ad9936363ffbee7310b2388ca381a9ff5b4f1ca84d3f39591b374152d36c4"
   },
   "IMCR": {
     "path": "stocks/I/watch-IMCR.xml",
@@ -13318,7 +13318,7 @@
   },
   "IMMR": {
     "path": "stocks/I/watch-IMMR.xml",
-    "sha256": "ee92d27aaf2e79b48f7be2d5501287b55107124d27d92cb8fb34b5fb80838485"
+    "sha256": "6c1949298c88ef1bf7df22b1b5d176b9f8ba2d942cafb5791c8a635747740d23"
   },
   "IMMX": {
     "path": "stocks/I/watch-IMMX.xml",
@@ -13346,7 +13346,7 @@
   },
   "IMPPP": {
     "path": "stocks/I/watch-IMPPP.xml",
-    "sha256": "d499fefe4a91b4e17d76e04c89256ef8091a7d6b41b286bd62a14d51caf11aba"
+    "sha256": "610bfdeeb3aadaa1fe1d9f288663827c589c7e93ca7eea3618d96437ec40ad51"
   },
   "IMRN": {
     "path": "stocks/I/watch-IMRN.xml",
@@ -13410,7 +13410,7 @@
   },
   "INBS": {
     "path": "stocks/I/watch-INBS.xml",
-    "sha256": "2160be6434ec4853182465357d5b4d6c9996ee0d4410faebb3c3bd14ec0bf6d9"
+    "sha256": "375b565f36c4d59861ac53addebd41eccaffe5942a085f3e8199fa46c318b56d"
   },
   "INBX": {
     "path": "stocks/I/watch-INBX.xml",
@@ -13422,7 +13422,7 @@
   },
   "INCR": {
     "path": "stocks/I/watch-INCR.xml",
-    "sha256": "4c6f827c1c8ca20bcf0f656d0c237ece79108ee69904ee7fb97cef457ddcceb4"
+    "sha256": "93fadddca52833fb4eb44ce9ea428a01e1d78f2bcfddb5bcf5f0573c175bf506"
   },
   "INCY": {
     "path": "stocks/I/watch-INCY.xml",
@@ -13446,7 +13446,7 @@
   },
   "INDP": {
     "path": "stocks/I/watch-INDP.xml",
-    "sha256": "c4b5b9a12461eea7e2577eead56f28a342ba34d1404a9f3626799a4cf652af48"
+    "sha256": "cbb96e206af1c5691202f0cebfd65dd3f4fe774fb4369efcc1b35498bd9f571f"
   },
   "INEO": {
     "path": "stocks/I/watch-INEO.xml",
@@ -13486,7 +13486,7 @@
   },
   "INIO": {
     "path": "stocks/I/watch-INIO.xml",
-    "sha256": "441de32705bd6ce25b1fc9b2609ad7c73dc09c04625d15156a3e0aff30d792c5"
+    "sha256": "be93037228bdb579c55b6c04ebca5b1ecfa9e1e40433ef57fb0df37722889671"
   },
   "INJC": {
     "path": "stocks/I/watch-INJC.xml",
@@ -13562,7 +13562,7 @@
   },
   "INTC": {
     "path": "stocks/I/watch-INTC.xml",
-    "sha256": "d95c426ae4dd4ebe726b5299c94b4d11defe917daac583cdc96ff0a615267c4b"
+    "sha256": "f9e7bfe490729b0b070f4f2fe25d3882edc7b73b247621b05a54c7454ad5b028"
   },
   "INTG": {
     "path": "stocks/I/watch-INTG.xml",
@@ -13862,7 +13862,7 @@
   },
   "ISPC": {
     "path": "stocks/I/watch-ISPC.xml",
-    "sha256": "6bff18a9945bcd065d86cd2a2f32c6e2d4b43f10035b49b7a711786cd597d81c"
+    "sha256": "357664c4389ad093682f2c0a123ceff74bfe9158b6e24c18e5a64f4d5bc5382a"
   },
   "ISPR": {
     "path": "stocks/I/watch-ISPR.xml",
@@ -14018,7 +14018,7 @@
   },
   "JAAA": {
     "path": "stocks/J/watch-JAAA.xml",
-    "sha256": "f5ed071d4110297cfbb504517c1d8931c80c88195d8398cf2d2ab48239c4ce71"
+    "sha256": "d8f3dbe5f37275bf1a74db0f2cfe53f087650551ee4e583edf606002b4587e88"
   },
   "JACK": {
     "path": "stocks/J/watch-JACK.xml",
@@ -14186,7 +14186,7 @@
   },
   "JJSF": {
     "path": "stocks/J/watch-JJSF.xml",
-    "sha256": "27361d76501d35ecec2956128f7bf78c322d4d46ef35702983c4f1824666fcba"
+    "sha256": "ba23cd3cb5fa76edfc833f567d4ff824e118ff058ded6c5134a0310f8c5dd3a8"
   },
   "JKHY": {
     "path": "stocks/J/watch-JKHY.xml",
@@ -14246,7 +14246,7 @@
   },
   "JOF": {
     "path": "stocks/J/watch-JOF.xml",
-    "sha256": "d4ec3106c9e2b364bb8bcfd28a62b3e40251cc4a36c591185022b2cb81747657"
+    "sha256": "ed904cf7bf525020fe11f8db75a22d384ea15f8ee3ddf64dfe99edf8bc9941e2"
   },
   "JONE": {
     "path": "stocks/J/watch-JONE.xml",
@@ -14286,7 +14286,7 @@
   },
   "JPST": {
     "path": "stocks/J/watch-JPST.xml",
-    "sha256": "7275f6ec1b7413b91f04470934d58b2dc4d077fba1809d3d6723248f499968d0"
+    "sha256": "f4d04f497adfa2dec43577396c1dfceff11fb2ed7fd4ff576f316cfb611e4073"
   },
   "JQC": {
     "path": "stocks/J/watch-JQC.xml",
@@ -14410,7 +14410,7 @@
   },
   "KBR": {
     "path": "stocks/K/watch-KBR.xml",
-    "sha256": "186a5c23d85270ef182aa7de8535d696214e3ed7740965a5e1f7999909d84866"
+    "sha256": "ad2f9abc126d4ddc15b016d8ecce427a93d312551b83f37399beb9be1d5b98e6"
   },
   "KBSX": {
     "path": "stocks/K/watch-KBSX.xml",
@@ -14466,11 +14466,11 @@
   },
   "KEN": {
     "path": "stocks/K/watch-KEN.xml",
-    "sha256": "dbd795cef273701a44ec6e102b9040b0ae58b75fb35d2c9a00888d608b989e23"
+    "sha256": "c076de7b99af20d3fe07924f5ebca17f8a580d4728176536450ad42eb4aa10ed"
   },
   "KEP": {
     "path": "stocks/K/watch-KEP.xml",
-    "sha256": "d987b98b96f4420ca3ccca350f1b020c21410bb96200189a51e2a25e28559f1c"
+    "sha256": "68e6a7656f865fe0f87434908c6246f6c0fdb26179fd821a2d0e7c8070ee836b"
   },
   "KEQU": {
     "path": "stocks/K/watch-KEQU.xml",
@@ -14574,11 +14574,11 @@
   },
   "KITT": {
     "path": "stocks/K/watch-KITT.xml",
-    "sha256": "cc82150cdfea8c4309de81fc1e3a230239da7d26b65e15bf7e55d23e62f5a5b2"
+    "sha256": "2864ae26aba40a76b6d0b3b4d8fd70cdb5a7076f0433a04d655b6fc1e478763d"
   },
   "KITTW": {
     "path": "stocks/K/watch-KITTW.xml",
-    "sha256": "6eb9ae7e30904a0899612ba60ba8dc7e34759477f6eaf9d9e46995b813f014e6"
+    "sha256": "9bcb2f8f60900eaf0cf6863a9fe94f639838a7f0df5f4cdf5054fed66ecc406e"
   },
   "KKR": {
     "path": "stocks/K/watch-KKR.xml",
@@ -14630,7 +14630,7 @@
   },
   "KMDA": {
     "path": "stocks/K/watch-KMDA.xml",
-    "sha256": "efb9f62e236243180566af5602c3b42e5727100ab6a3933fc5b2034209716f7d"
+    "sha256": "d4fb619304b4ea6671c94fcea36d6c83a4e4c7f4472ec9238bf28a70168dc817"
   },
   "KMI": {
     "path": "stocks/K/watch-KMI.xml",
@@ -14646,7 +14646,7 @@
   },
   "KMRK": {
     "path": "stocks/K/watch-KMRK.xml",
-    "sha256": "4b2d5ac5b9b2dfa85179cdc5ffc8a4ffb13950203a2091e4f6a7b2f0e11918aa"
+    "sha256": "f5664c7ee245b7648342c549589659849382f0f9fd48b17586b5581885e16106"
   },
   "KMT": {
     "path": "stocks/K/watch-KMT.xml",
@@ -14742,7 +14742,7 @@
   },
   "KPRX": {
     "path": "stocks/K/watch-KPRX.xml",
-    "sha256": "f5279d090a2007b9f38af405446d12b56af03f200096a8b0a83b957da1d4249c"
+    "sha256": "1ad83107b38bc12e4235eac50912e4862ba9128fc37cd93869d1eff1f4e778ce"
   },
   "KR": {
     "path": "stocks/K/watch-KR.xml",
@@ -14882,7 +14882,7 @@
   },
   "KUST": {
     "path": "stocks/K/watch-KUST.xml",
-    "sha256": "c759864b3bcbbc2587a3654bbbf1e1700a87bf832ed7334f950143f63bc3c425"
+    "sha256": "60762a17a051fae9c52c1d36aea9f822a7fc49f0e62e4d9c2da1fc624cd1db7f"
   },
   "KVHI": {
     "path": "stocks/K/watch-KVHI.xml",
@@ -14898,7 +14898,7 @@
   },
   "KWR": {
     "path": "stocks/K/watch-KWR.xml",
-    "sha256": "2879287e06f4571ea0257fe50844a2f0059ad892d8da36e4255fdddfde814863"
+    "sha256": "19404549afff760f247dfe8f1d375e9ea8ec88346b25b6e89de50569fd3687d6"
   },
   "KWY": {
     "path": "stocks/K/watch-KWY.xml",
@@ -14934,7 +14934,7 @@
   },
   "KZIA": {
     "path": "stocks/K/watch-KZIA.xml",
-    "sha256": "4064ab56ff3ffba034d5ecd6cb212a46c4e5c09903a1a13b3db76e4b91753567"
+    "sha256": "35c5af3f8f23e0570138f48980700cbc9681d01f399bf537977feb59a092e633"
   },
   "L": {
     "path": "stocks/L/watch-L.xml",
@@ -15267,8 +15267,7 @@
   },
   "LGCY": {
     "path": "stocks/L/watch-LGCY.xml",
-    "sha256": "3d25ba4bf5403c7e937bdf529ed3f768d2d2c4aee80f562d93f200dd7a282fd6",
-    "status": "retired"
+    "sha256": "7def777a187d4fee1c9f5e40dbabc99252c39796d82d406a0f84ef934152a6d0"
   },
   "LGHL": {
     "path": "stocks/L/watch-LGHL.xml",
@@ -15324,7 +15323,7 @@
   },
   "LI": {
     "path": "stocks/L/watch-LI.xml",
-    "sha256": "99d2efdad47e71454bf5faf239dd1166cbb3c23810f712aca2a6796491da4347"
+    "sha256": "46ae25b1520555325ec80d8f1059cbc62934b5b7150d0b9d703f697925209fba"
   },
   "LICN": {
     "path": "stocks/L/watch-LICN.xml",
@@ -15404,7 +15403,7 @@
   },
   "LIS": {
     "path": "stocks/L/watch-LIS.xml",
-    "sha256": "98a102b9e3f1f78002472a94f2c6909494879b1d02536a49a891224176a04791"
+    "sha256": "af7c9f482153500f6241d7fcb04cda8dbf6860e39a66c57b90b64001db494e19"
   },
   "LIT": {
     "path": "stocks/L/watch-LIT.xml",
@@ -15480,7 +15479,7 @@
   },
   "LMNR": {
     "path": "stocks/L/watch-LMNR.xml",
-    "sha256": "c6d4b4a8c24eee1cbe84c2927a6357a6f5136f7d8ce09ecd1c39c6a1b6a7ed80"
+    "sha256": "a8f46854c8b1d354ef51b7d0fb972d456830a71466fe6892d5cfa018d6a7b777"
   },
   "LMRI": {
     "path": "stocks/L/watch-LMRI.xml",
@@ -15802,7 +15801,7 @@
   },
   "LUD": {
     "path": "stocks/L/watch-LUD.xml",
-    "sha256": "d588043427bd6caee538683fdbf2f56802f01a32af94c04bfe005671f6e5561f"
+    "sha256": "c7b9de501661f2c337f4cd0235e35848814840ec8274be11f050eceb529bcdb9"
   },
   "LULU": {
     "path": "stocks/L/watch-LULU.xml",
@@ -15907,7 +15906,7 @@
   },
   "LYG": {
     "path": "stocks/L/watch-LYG.xml",
-    "sha256": "15e83ec00d18480d089f0b6d58bca63a6d82976d76ccdaa45d071685509e02e5"
+    "sha256": "9e92c2f1d9f0e38b71c438d08b1fe664b85f9731d1d5d2e5330d21412d0e167f"
   },
   "LYNX": {
     "path": "stocks/L/watch-LYNX.xml",
@@ -15951,7 +15950,7 @@
   },
   "MAA": {
     "path": "stocks/M/watch-MAA.xml",
-    "sha256": "67755276d35dc836743031b9e7d2781bb32539008fc1607dbd710ff49713e6a7"
+    "sha256": "0d01ecefe349c860b4112685d0d15dad3e16d15977f1130eadbdaf16f4693e9a"
   },
   "MAAS": {
     "path": "stocks/M/watch-MAAS.xml",
@@ -16119,7 +16118,7 @@
   },
   "MBOT": {
     "path": "stocks/M/watch-MBOT.xml",
-    "sha256": "93c52cb56c648070190b167f1f8a2e797f6a45cff226c6b2b442b47742a819bb"
+    "sha256": "917d86efa9ed8c9e582499fbcd1e43ed948b49b95000623e69245ba893f4648d"
   },
   "MBRX": {
     "path": "stocks/M/watch-MBRX.xml",
@@ -16351,7 +16350,7 @@
   },
   "MEI": {
     "path": "stocks/M/watch-MEI.xml",
-    "sha256": "3f6f105b3eccea484aa01f7b9ccadea51da9722781569a78c28aeb0b0f344a18"
+    "sha256": "d8a11a790cf9f309b7e331da393ee45373add88244a2c75c4feb3ec2ec150bfb"
   },
   "MELI": {
     "path": "stocks/M/watch-MELI.xml",
@@ -16407,7 +16406,7 @@
   },
   "METCZ": {
     "path": "stocks/M/watch-METCZ.xml",
-    "sha256": "bb8b32d4a4e6fbf5deadb359853cfa4208b5cdcb63f55f962e6b96f6898418b5"
+    "sha256": "e5bd06c8242bfe300f04c5c02c0eca36d919d7d1aa8ed434e789ae8d07f9c177"
   },
   "MEVO": {
     "path": "stocks/M/watch-MEVO.xml",
@@ -16520,7 +16519,7 @@
   },
   "MGRC": {
     "path": "stocks/M/watch-MGRC.xml",
-    "sha256": "aede8155e41f246af802e38012715f1f31fbd243d257d786ecd1e91bcc091046"
+    "sha256": "673fa92d194ac1c4ee37a5cf9dac0ce3e8ddc8153517df3ea7df1695fa19f04e"
   },
   "MGRD": {
     "path": "stocks/M/watch-MGRD.xml",
@@ -16536,7 +16535,7 @@
   },
   "MGRX": {
     "path": "stocks/M/watch-MGRX.xml",
-    "sha256": "52e5281dc286ce249e6d4536085aaf16472ba772d0d46659816495f02eb77580"
+    "sha256": "8166c4faca95bab2eae885b407f1bc8f1d3dc51810e95d4ecfcce24d741d0d5f"
   },
   "MGTX": {
     "path": "stocks/M/watch-MGTX.xml",
@@ -16560,7 +16559,7 @@
   },
   "MHD": {
     "path": "stocks/M/watch-MHD.xml",
-    "sha256": "786a90bfb33f5ed76f7e27dbf80099fa974d1e9b7b81a69180a0bf6b8c2427b6"
+    "sha256": "83305374db2c313fbf94475da84139bd9c3e10e4179ac4e49f4e45587a76dbef"
   },
   "MHF": {
     "path": "stocks/M/watch-MHF.xml",
@@ -16604,7 +16603,7 @@
   },
   "MIAX": {
     "path": "stocks/M/watch-MIAX.xml",
-    "sha256": "1ce52fd79ae17ac41c6df0d9618a7305287ba9cbe6c541e79878e0ec0b350fc8"
+    "sha256": "b360ff206e85af4d55545ea16ad0899a022564371f155dca4d5a9634e4d93e13"
   },
   "MICC": {
     "path": "stocks/M/watch-MICC.xml",
@@ -16664,7 +16663,7 @@
   },
   "MIY": {
     "path": "stocks/M/watch-MIY.xml",
-    "sha256": "86495126439853ef46d1784e9cb9d53c4eee4504c19c952ec2f626bbb2d7d808"
+    "sha256": "fec994315749589640b70a3531bae150617e3e53fae6f01a0a1d05eaf0beee83"
   },
   "MKC": {
     "path": "stocks/M/watch-MKC.xml",
@@ -16729,7 +16728,7 @@
   },
   "MLAB": {
     "path": "stocks/M/watch-MLAB.xml",
-    "sha256": "190fa2454fc2da0ba25b77d69075f654d6e2d47019c1dabdd61c1b54efae64a9"
+    "sha256": "c543c257b621342ba00dbdc9bc33a46605ce23868346aaf15d252f31273ad396"
   },
   "MLCI": {
     "path": "stocks/M/watch-MLCI.xml",
@@ -16885,7 +16884,7 @@
   },
   "MNSO": {
     "path": "stocks/M/watch-MNSO.xml",
-    "sha256": "2baf61ca34936d76d4b1ccfdab6903b784efca7ec58730ccb406b850a6c2cb03"
+    "sha256": "011685809a5c1efee82177881b33f0ae3ef1c9332891280d5045684a84a3b8ff"
   },
   "MNST": {
     "path": "stocks/M/watch-MNST.xml",
@@ -16993,7 +16992,7 @@
   },
   "MPA": {
     "path": "stocks/M/watch-MPA.xml",
-    "sha256": "bb6c67d2d56c5307c3e87a5057046892aebdaca3defbbffd666af34ed1f73a62"
+    "sha256": "b99972d30991efbfb82cc28d817c367f5dbfce7ca9a26e656e9dd1c8e73c76a7"
   },
   "MPAA": {
     "path": "stocks/M/watch-MPAA.xml",
@@ -17041,7 +17040,7 @@
   },
   "MQY": {
     "path": "stocks/M/watch-MQY.xml",
-    "sha256": "e19292ca1d1fdcbfe198f84a666f3dc6d60949ffe683a88f62ac8871f4656137"
+    "sha256": "1b8dbb1f3701c0eec4a19b2af849502243a11b55ac3dff9a8e8c8724dc3cb9f7"
   },
   "MRAM": {
     "path": "stocks/M/watch-MRAM.xml",
@@ -17089,7 +17088,7 @@
   },
   "MRM": {
     "path": "stocks/M/watch-MRM.xml",
-    "sha256": "4a415931f607de3a4539b773105e9ac9774c0b3b4270a4575efd84188d58cbd8"
+    "sha256": "15529094e8d7b2b5c63c54e05d7a1fa20e9436cd8698f9ed4425270c8355513e"
   },
   "MRNA": {
     "path": "stocks/M/watch-MRNA.xml",
@@ -17245,7 +17244,7 @@
   },
   "MT": {
     "path": "stocks/M/watch-MT.xml",
-    "sha256": "eac75ccd33834f29f66949080b02966e33532d8302abc0864de6bd1ad3d139f2"
+    "sha256": "a51b7a7a418cfb9d3c71ab474a3d50019dc56d2ac20cfa232a217f70e351a17c"
   },
   "MTA": {
     "path": "stocks/M/watch-MTA.xml",
@@ -17365,7 +17364,7 @@
   },
   "MTXL": {
     "path": "stocks/M/watch-MTXL.xml",
-    "sha256": "2dc60d8d15355f6b8b1d24afe86d591272766cf5a754e0084c2bd8db3a7e51f9"
+    "sha256": "bede5213c6284baff6383eded82d0c7dd3de09c89f67cd3b6ac131a7a8c64051"
   },
   "MTZ": {
     "path": "stocks/M/watch-MTZ.xml",
@@ -17377,11 +17376,11 @@
   },
   "MUA": {
     "path": "stocks/M/watch-MUA.xml",
-    "sha256": "dea810c9483f6b04b75b6eb75c39ed435dc4ac2f8fc896f54ee58b33ffce54e1"
+    "sha256": "212b528c461c3f6f6cc9e00829886c91f899a974a1067dae210bf0ac18e38324"
   },
   "MUC": {
     "path": "stocks/M/watch-MUC.xml",
-    "sha256": "829701b9f5c00c579e781641d576f53b8743e4abd70bde0642a3830aefc23233"
+    "sha256": "728cccf0932c4385bccee44548f8fd599e3831446aa105ff7d13dfe1ae256540"
   },
   "MUFG": {
     "path": "stocks/M/watch-MUFG.xml",
@@ -17389,7 +17388,7 @@
   },
   "MUJ": {
     "path": "stocks/M/watch-MUJ.xml",
-    "sha256": "c9e397101da0a5451b910d33e703af5ecdd04a51a0bc28eb8ae58453c77323d3"
+    "sha256": "92a7ff741f168eeb1fe786d0351d6224062324430541d4713e3879d5d51552fa"
   },
   "MUR": {
     "path": "stocks/M/watch-MUR.xml",
@@ -17445,7 +17444,7 @@
   },
   "MWG": {
     "path": "stocks/M/watch-MWG.xml",
-    "sha256": "a8f045dd95da17607440666016824cbdb8f13c044d6c499f68acd8f072abf832"
+    "sha256": "c5bb1f19bfd4d08c0d55f9e27426f5fdd89c00b082b9fe1929984a8f1922c8ba"
   },
   "MWH": {
     "path": "stocks/M/watch-MWH.xml",
@@ -17493,15 +17492,15 @@
   },
   "MYI": {
     "path": "stocks/M/watch-MYI.xml",
-    "sha256": "18a7aa73f588785f38a0b98e9fb965e53d6cd81e1bd31f912607de878d878fe5"
+    "sha256": "6b724e0a143c9f6173bde75332d529b85452d37019efda8d31f85dda7db1c0fb"
   },
   "MYN": {
     "path": "stocks/M/watch-MYN.xml",
-    "sha256": "0f521425209d51dfe02b9eb890113ef8153cc0708b572a2935d59974c81e6cff"
+    "sha256": "43dc51870ce44d4788344b5a7fb0dbf29f4ad9046ffd3f446606372c1761952b"
   },
   "MYND": {
     "path": "stocks/M/watch-MYND.xml",
-    "sha256": "4208029c6b152190dab8bca5a6ccaff509c4cf8b261873d6b1bd672cff0017b2"
+    "sha256": "96099c2a24f3d6308b5d5f8a4671c807f200883afb633acd647919bca48a6561"
   },
   "MYO": {
     "path": "stocks/M/watch-MYO.xml",
@@ -17581,11 +17580,11 @@
   },
   "NAK": {
     "path": "stocks/N/watch-NAK.xml",
-    "sha256": "2b57a32e2a8f05710e8d530a2f3d1ee368960811bfb3e19cf7b0eb22a498e836"
+    "sha256": "b3c0e83dd375c6ea65e7c6582b3603d75da6db0ca26e74d751796f61cf7d9a9f"
   },
   "NAKA": {
     "path": "stocks/N/watch-NAKA.xml",
-    "sha256": "7fd49e0b30280e071dfcf4a03a14777280a5d1337c89c2e7786ea81050aefcc4"
+    "sha256": "3d203f4e3b6261a138b33d1a22d4df9927210c233eb4223d9788aa8b3c16b309"
   },
   "NAMI": {
     "path": "stocks/N/watch-NAMI.xml",
@@ -17669,7 +17668,7 @@
   },
   "NBH": {
     "path": "stocks/N/watch-NBH.xml",
-    "sha256": "39879b74e99b74b0533b0ab5a6c2d20fb743291fbd6902a8b182ede850abc7ad"
+    "sha256": "7c42fd7404f2b562ef40d78de0852932db73e64f0c2069859ed0ddbfa472fb7a"
   },
   "NBHC": {
     "path": "stocks/N/watch-NBHC.xml",
@@ -17713,7 +17712,7 @@
   },
   "NBXG": {
     "path": "stocks/N/watch-NBXG.xml",
-    "sha256": "23da2ffd9c1793f6cfa20400aa7966f7c9e34754313860acec3a8fe69934616f"
+    "sha256": "7521326f981cc14f86ea53027452ca3cc0636b49b59daf4befbf739cb77c1eec"
   },
   "NC": {
     "path": "stocks/N/watch-NC.xml",
@@ -17737,7 +17736,7 @@
   },
   "NCI": {
     "path": "stocks/N/watch-NCI.xml",
-    "sha256": "40d248b62e922c44742c1bc4656439d04536465aec6c65d8252cd1803b2271c3"
+    "sha256": "0d420b2ce66974d2fd1efc6c36c0841c9bde22e501437be34ca5a4f2ba82e882"
   },
   "NCIQ": {
     "path": "stocks/N/watch-NCIQ.xml",
@@ -17789,11 +17788,11 @@
   },
   "NCT": {
     "path": "stocks/N/watch-NCT.xml",
-    "sha256": "116ff4fd6f8a176ff6bdd04877a884c6e624e74cd01d678e189810ea9100637b"
+    "sha256": "6d7267f784270a623f0e7d6313cd3b2a71f39f1ce34843d10842ed761ce36f32"
   },
   "NCTY": {
     "path": "stocks/N/watch-NCTY.xml",
-    "sha256": "19073bb79c8bf3ad8c5eac763113520b0bacc4490ad3b459174b1836b0577f75"
+    "sha256": "8168096a4cea3361a5dabfdfbaf407f3aafbd3d05c8ffb0c35bf176753f22eb6"
   },
   "NCV": {
     "path": "stocks/N/watch-NCV.xml",
@@ -17817,7 +17816,7 @@
   },
   "NDRA": {
     "path": "stocks/N/watch-NDRA.xml",
-    "sha256": "cc322c1fa3d9b7383fe30747a565affd6a08d47841270d1c8d6f7120bb7fe117"
+    "sha256": "efe84672ca624b566fecd7a11fea38b7bdcefb965c0e79fa5fde45c52497f7b9"
   },
   "NDSN": {
     "path": "stocks/N/watch-NDSN.xml",
@@ -17905,7 +17904,7 @@
   },
   "NEWT": {
     "path": "stocks/N/watch-NEWT.xml",
-    "sha256": "a76ee7842b58b45c0df1235f2e119b9894b470af3ecdfe0a9131e1d42b42f289"
+    "sha256": "5460ae32a20b2971c2a31938f2cf10112a3366e5135f4c753d0b26993725cda4"
   },
   "NEWTG": {
     "path": "stocks/N/watch-NEWTG.xml",
@@ -17941,11 +17940,11 @@
   },
   "NEXR": {
     "path": "stocks/N/watch-NEXR.xml",
-    "sha256": "9c566e19c15a2df31ebf6c902a2b981393a683fd508c59676c6ad610ede407a8"
+    "sha256": "217199a6f8ec204b29a6e27b757d5b1f128064ca6320eb2f476fb74e16cf7a39"
   },
   "NEXRW": {
     "path": "stocks/N/watch-NEXRW.xml",
-    "sha256": "95812b1b675d6a5c73d148748752221a9101ec7e100ea5c9170332a6724c3cb2"
+    "sha256": "cfce408964e19cc1a97b6bd6510fa5c6bdde49bcb53d14937eaf5b2802c7b217"
   },
   "NEXT": {
     "path": "stocks/N/watch-NEXT.xml",
@@ -17985,7 +17984,7 @@
   },
   "NGG": {
     "path": "stocks/N/watch-NGG.xml",
-    "sha256": "9d3d359299c828797ce3755ff4fa2b33d5a37582d64f13e7e186be9e2a1aeeb2"
+    "sha256": "69d69cd140940c7b65f5f3c4b8939a5fa43429493aed5585e2b2bfa5978fe178"
   },
   "NGL": {
     "path": "stocks/N/watch-NGL.xml",
@@ -18033,7 +18032,7 @@
   },
   "NHS": {
     "path": "stocks/N/watch-NHS.xml",
-    "sha256": "461422d96f42fff6a2a0833bdf2edfac764e612bc5340c6b1b3c6a36e0ee2c16"
+    "sha256": "d916c247acef61d3eac26e4a5586d7b97d98f35f0fdac5921e2a8a418485b030"
   },
   "NHTC": {
     "path": "stocks/N/watch-NHTC.xml",
@@ -18097,11 +18096,11 @@
   },
   "NIVF": {
     "path": "stocks/N/watch-NIVF.xml",
-    "sha256": "2f0ce8324ed51017a00cfef8bc56d911ed15689173163c264a3000d411756af8"
+    "sha256": "12c9ff8d1c7c6a4e4e3b74b3e1a0eaae9c04b2c7bf34391eb25d11ae746c6a9b"
   },
   "NIVFW": {
     "path": "stocks/N/watch-NIVFW.xml",
-    "sha256": "b082cba75fa29b1ef1f471c1862178db7d0d76267d46f8ca4221b462178c39b7"
+    "sha256": "514e3f36d212b0ef876206895d028f83f37b7c0dbac28958864ad825e181940a"
   },
   "NIXX": {
     "path": "stocks/N/watch-NIXX.xml",
@@ -18265,7 +18264,7 @@
   },
   "NNNN": {
     "path": "stocks/N/watch-NNNN.xml",
-    "sha256": "fb97c23ca29d7d5a151acb5ee9db2ebcbd46e7e8a8b1374c277f9b8afff0d3b8"
+    "sha256": "20835231cc142e41570ad7c4a5c80a3277c90c080ee4e0a01b621b512dc6182e"
   },
   "NNOX": {
     "path": "stocks/N/watch-NNOX.xml",
@@ -18273,7 +18272,7 @@
   },
   "NNVC": {
     "path": "stocks/N/watch-NNVC.xml",
-    "sha256": "47b9f31d706b1991e78a0e75f54acc569e03bf9b3c058591579922a1f8830db6"
+    "sha256": "dbb92d998cc51551aaa3600fc579e593fe765e51bdc306d58152657e63b97b4d"
   },
   "NNY": {
     "path": "stocks/N/watch-NNY.xml",
@@ -18353,15 +18352,15 @@
   },
   "NPAC": {
     "path": "stocks/N/watch-NPAC.xml",
-    "sha256": "7e16ef9af47bd61e25a7eaffdec601daf60f502359270c91a61eb25af48e7e84"
+    "sha256": "aa353a6e06bc72e74d59a9d0fcdb216cb2b1d12ee542adca2073e83b60007bcc"
   },
   "NPACU": {
     "path": "stocks/N/watch-NPACU.xml",
-    "sha256": "6d8e1d04c5f2c57611982838cf229829de6e30e0ab17d0b5f1699b5ae0a6cf9d"
+    "sha256": "b0d2a4c968b20f8652ce81dc19537118dd61a86d62880487f53be4d77fbca6d8"
   },
   "NPACW": {
     "path": "stocks/N/watch-NPACW.xml",
-    "sha256": "da2b1c074744d115c0a919adf17334f95d59930587b58736efeea792d39af585"
+    "sha256": "6251b4b89a970d118cf04605b76516938ce48c9e268cf21c8908647947496feb"
   },
   "NPB": {
     "path": "stocks/N/watch-NPB.xml",
@@ -18449,7 +18448,7 @@
   },
   "NRO": {
     "path": "stocks/N/watch-NRO.xml",
-    "sha256": "9f541edf22a16a8ca640441cbad698814f993639669bf296e3b88a387283cad4"
+    "sha256": "9c63451848ac94667d308a08b2c2d08c10349fab4c03e23a231c4f5b393e3768"
   },
   "NRP": {
     "path": "stocks/N/watch-NRP.xml",
@@ -18562,7 +18561,7 @@
   },
   "NTCL": {
     "path": "stocks/N/watch-NTCL.xml",
-    "sha256": "e3010cacc737be71d27e781ea3de7522e1df360967165e7f52a426745243bca0"
+    "sha256": "8872adb54e7545b456d95f5ead0587be015563601bdc1f69ed823ee93623b929"
   },
   "NTCT": {
     "path": "stocks/N/watch-NTCT.xml",
@@ -18570,7 +18569,7 @@
   },
   "NTES": {
     "path": "stocks/N/watch-NTES.xml",
-    "sha256": "b07440e5602dc00ccffce4eb31f93c5472d48c12932d525c71c59049bad33e72"
+    "sha256": "98a9f3fadd7bb3e8607ccbd03fce1b9a360803b72cbe00ec676231103371cb74"
   },
   "NTGR": {
     "path": "stocks/N/watch-NTGR.xml",
@@ -18778,7 +18777,7 @@
   },
   "NVX": {
     "path": "stocks/N/watch-NVX.xml",
-    "sha256": "9d4ac66a7843171b7c9bb382fba348fbccd9edb84aad4292b7a7a2dfb5192fe6"
+    "sha256": "7d6570639aa30494cd41224c00520b5b79dfbf9d6b8f1bf30fe964e75cd94b9e"
   },
   "NWAX": {
     "path": "stocks/N/watch-NWAX.xml",
@@ -18798,11 +18797,11 @@
   },
   "NWFL": {
     "path": "stocks/N/watch-NWFL.xml",
-    "sha256": "2b36be926bf10bdf7fd3a9e383b8000646762c4c175dd4839344b3a2ef0dbbef"
+    "sha256": "929d37b332684485f6b45ea3e005395b8ae3d6c8a4a2e7758f93ba7a0878d0d1"
   },
   "NWG": {
     "path": "stocks/N/watch-NWG.xml",
-    "sha256": "b2a382223cf1f3669c2552b4336f7f7c6e52f2c42916bd35422230dec3d17229"
+    "sha256": "50510595c149d5c0f5c7997448c3fc96ba9f83c8a94ac3c3de47d9d4158e651c"
   },
   "NWGL": {
     "path": "stocks/N/watch-NWGL.xml",
@@ -18822,15 +18821,15 @@
   },
   "NWS": {
     "path": "stocks/N/watch-NWS.xml",
-    "sha256": "5a101698a70a17565d17dcb031e0816ef46019e4fba238a0a49a5e811d0e2265"
+    "sha256": "c00a36f7969095b3f2fb7e39039baae01d7d65d09bf70bbbf80ae84bcf8656c8"
   },
   "NWSA": {
     "path": "stocks/N/watch-NWSA.xml",
-    "sha256": "ebfa5a98b171a6ba356aac967331206e4c24881434e5b7d60a3037c40eacd082"
+    "sha256": "f2ea7f377fa77e9617df97789bfb93bfd9b41d7a473455107d17fc45653f34f2"
   },
   "NWTG": {
     "path": "stocks/N/watch-NWTG.xml",
-    "sha256": "c0617085cc73ba05ab684c5770dd6c70633294e7eaad7b791c15a8abcc02f183"
+    "sha256": "55d93a09c254a302b471f1382b2c7d99fac179fea3182d1afe953341e45078cd"
   },
   "NX": {
     "path": "stocks/N/watch-NX.xml",
@@ -19023,11 +19022,11 @@
   },
   "OCCI": {
     "path": "stocks/O/watch-OCCI.xml",
-    "sha256": "b922ac15d8a7d56cd4da6b8e74c6572c1dbf6e51a36671419d7a6350f4c48932"
+    "sha256": "07431225783e3066aea218cbe2296a35aa466576ece9c143701126497b41063b"
   },
   "OCCIM": {
     "path": "stocks/O/watch-OCCIM.xml",
-    "sha256": "672fabf86507d04d03463a9ee9e3f22e153108d99631f2a7a346583503407d40"
+    "sha256": "0483448ee779b39147c5952e10b1f071cac16e9e269b945f037f31bf855d6a58"
   },
   "OCCIN": {
     "path": "stocks/O/watch-OCCIN.xml",
@@ -19048,27 +19047,27 @@
   },
   "OCLT": {
     "path": "stocks/O/watch-OCLT.xml",
-    "sha256": "871a73621b6d9edf9822f54a5e2a10b6c9d59c533de78a7bd68053a69ef5e602"
+    "sha256": "96a3d4f45cebbb2896f016ed5e9f9ad2aac82e38275afc4cecda22f58574e161"
   },
   "OCLTR": {
     "path": "stocks/O/watch-OCLTR.xml",
-    "sha256": "d64680f597a5fadac678cc9faab9828633ecb99dcd4ad4df6e5f06a805a05791"
+    "sha256": "c37697c23d7cf528a8c6359164e9c67350c95ac97d88e3acef0d72d82e720107"
   },
   "OCLTU": {
     "path": "stocks/O/watch-OCLTU.xml",
-    "sha256": "7ec2832f53e8f9188bc0a9181e706c9aff742f92ad23c734f806d1bd076e79f4"
+    "sha256": "72e5a95ff5830c9401de3d0da0f05e1a06d9277d815842568d51335ada77be71"
   },
   "OCLTW": {
     "path": "stocks/O/watch-OCLTW.xml",
-    "sha256": "6d63c84c40b55bed3f3f1513676a2baf7c4f85f85843287e78215f7628fac5d7"
+    "sha256": "62b291e727752a1d3d8deeb33d8fc407d1791db42ca470019a8a63d704490930"
   },
   "OCS": {
     "path": "stocks/O/watch-OCS.xml",
-    "sha256": "73e3aaaae6bdeaf0ac01ef3cf3f277fc629d06da3103511c40ba3ba3949ae403"
+    "sha256": "f506cda31de431e7e00f237198d6573d295fd68a1e787d77f7aa232edd4bd33e"
   },
   "OCSAW": {
     "path": "stocks/O/watch-OCSAW.xml",
-    "sha256": "8d4d77c7498608521412f2e0d1c670d192a1b03e4621472b9d536cc3606f7b63"
+    "sha256": "fa264f20d0a66001fa373c622ddb565bca35691db61b5cff70188fd8f09516be"
   },
   "OCSL": {
     "path": "stocks/O/watch-OCSL.xml",
@@ -19136,11 +19135,11 @@
   },
   "OFSSH": {
     "path": "stocks/O/watch-OFSSH.xml",
-    "sha256": "1843229ea4dc78ab0681e5d73741b4ffca84f4d79a2acc4518437db71b439b87"
+    "sha256": "85a6433362f9d6a7611175af51696a947a9f65387f02aa28e4c5a0d0891af6dd"
   },
   "OFSSO": {
     "path": "stocks/O/watch-OFSSO.xml",
-    "sha256": "6ad0d7c847089af1cac906de09c40a8d7110478d8efc6c8fb77f7817ef25ce6f"
+    "sha256": "43f3e5f6d22c691db57c8df8f0b88899158a33b6348aaf52a5d4bd72a68965cc"
   },
   "OGC": {
     "path": "stocks/O/watch-OGC.xml",
@@ -19264,7 +19263,7 @@
   },
   "OKYO": {
     "path": "stocks/O/watch-OKYO.xml",
-    "sha256": "3959ed3f38538f7a427ce104fe704a1d637fdf4f934c0fcbe6687275eae89a63"
+    "sha256": "7ccd1e56c6232f5b225d2461e7a102bae1574a9375c2ce81e1846251aa635ffc"
   },
   "OLB": {
     "path": "stocks/O/watch-OLB.xml",
@@ -19456,7 +19455,7 @@
   },
   "OPHI": {
     "path": "stocks/O/watch-OPHI.xml",
-    "sha256": "3ad1edbcd4b385c4690f5e530dfd84905e4da400afae3de8e663f5b9ea0307ee"
+    "sha256": "ec7af82bb63cdd5da09eb39bde01e512b475947e385a099a619430bfaf51d66a"
   },
   "OPI": {
     "path": "stocks/O/watch-OPI.xml",
@@ -19544,7 +19543,7 @@
   },
   "ORGO": {
     "path": "stocks/O/watch-ORGO.xml",
-    "sha256": "002cf06bd2ff35007f8841938c332686531c5503e35ebeee7cc566aec5dec680"
+    "sha256": "cac94e06cc494f34aad6159922c2eed2262ded5e9e34240baa2680932f41f576"
   },
   "ORI": {
     "path": "stocks/O/watch-ORI.xml",
@@ -19576,7 +19575,7 @@
   },
   "ORKT": {
     "path": "stocks/O/watch-ORKT.xml",
-    "sha256": "b9d9784fbcafc497be675d7a9acdab9538b9e6bb8173003991faa401a1a9a4d4"
+    "sha256": "6fc13a82c63fc6c7b40f573d13cf788665ae25f86664e48ecc6b7f1e02428acc"
   },
   "ORLY": {
     "path": "stocks/O/watch-ORLY.xml",
@@ -19740,7 +19739,7 @@
   },
   "OXLC": {
     "path": "stocks/O/watch-OXLC.xml",
-    "sha256": "bb20ce1a3281fd0c0641a073f9b9b79a9dd7a6725923adda06b400f651c49cf7"
+    "sha256": "14412890b0115ec773c0c82546e93c795ad480bdc1e8edc76b0a2c0db3378d8b"
   },
   "OXLCG": {
     "path": "stocks/O/watch-OXLCG.xml",
@@ -19756,23 +19755,23 @@
   },
   "OXLCM": {
     "path": "stocks/O/watch-OXLCM.xml",
-    "sha256": "eab6f0291e141dfa537f088ff6a056f20c6d414e78fd533a92f418967787b647"
+    "sha256": "d511dea5a29311f63bce6d62494b8350d3de3853756a49ea6f398e7d65224697"
   },
   "OXLCN": {
     "path": "stocks/O/watch-OXLCN.xml",
-    "sha256": "e56c90663110ff4da3885ed29fde46a491dabd6e137de562ac565adcc9f060d6"
+    "sha256": "125f9700b2b4cb1301dc19fdab3cce6250f45b0f69247c41138e40adacbdfb19"
   },
   "OXLCO": {
     "path": "stocks/O/watch-OXLCO.xml",
-    "sha256": "c4d4e707e45aa4241f35d91b01d2d75932af384a222b294e7b6e32525435bb7a"
+    "sha256": "171149d79a6a7d086591d44bea82159ff31ce19e9be4fff8b583b1c50779955f"
   },
   "OXM": {
     "path": "stocks/O/watch-OXM.xml",
-    "sha256": "10c0fe07d9144e48b3e3a76cf68100e6416312451f1a96bf3f9aaeb4a361b23d"
+    "sha256": "34568c5ceb98757d8c285dd37eb947b404bd8b1d192937b46ba06060444c1e1a"
   },
   "OXSQ": {
     "path": "stocks/O/watch-OXSQ.xml",
-    "sha256": "24a0e222cd32e2eea8817a12b69b5e2d8d5eb3737849213da29f900feb35dbd5"
+    "sha256": "98b543e99f6b1fc6cbf3fb0bb0274c453c5bdb2a07cff9ee0e8df7907826045e"
   },
   "OXSQG": {
     "path": "stocks/O/watch-OXSQG.xml",
@@ -20048,7 +20047,7 @@
   },
   "PBHC": {
     "path": "stocks/P/watch-PBHC.xml",
-    "sha256": "85dc4841b922316a90ec2c086b2b543e82f414f7149485b684edabfe180adb30"
+    "sha256": "6141485e8a2d6d3b42abbc929c3992f7d997c249312494f82b2355bf69f35bd7"
   },
   "PBI": {
     "path": "stocks/P/watch-PBI.xml",
@@ -20084,7 +20083,7 @@
   },
   "PC": {
     "path": "stocks/P/watch-PC.xml",
-    "sha256": "7c113ca4296be4feaea6f2359bfe87bcdfd3d7d301d66a74d8784dfdeade7a8e"
+    "sha256": "c425efdad009f6822a37f07b74bc6d2166619d2d38ae6778a8df029c75ff180a"
   },
   "PCAP": {
     "path": "stocks/P/watch-PCAP.xml",
@@ -20176,7 +20175,7 @@
   },
   "PDCC": {
     "path": "stocks/P/watch-PDCC.xml",
-    "sha256": "836d353d021f427923a55c321cb1e9a160b7a83564be2c56bff5e3588ca031f8"
+    "sha256": "0e6aec3ef6def64f6e43d1d5dd262b9611a51d0f963c1c18376e2591c43cc1c8"
   },
   "PDD": {
     "path": "stocks/P/watch-PDD.xml",
@@ -20260,7 +20259,7 @@
   },
   "PECO": {
     "path": "stocks/P/watch-PECO.xml",
-    "sha256": "1325ed6576d3e998da1b941d93a72667652518a27fa4ad4f0439f35a29d61aab"
+    "sha256": "4434d6364b9ea98dcab06e4d917ef3d71cebe68d895e0937d8f3c98f5cb0ced7"
   },
   "PED": {
     "path": "stocks/P/watch-PED.xml",
@@ -20300,7 +20299,7 @@
   },
   "PERI": {
     "path": "stocks/P/watch-PERI.xml",
-    "sha256": "f73a9eab677b1a3f7cedab61800d67ca8784a4b6a84a4fa87d379a3b0712eeb2"
+    "sha256": "6158d37092bfcdc1518130da179aae0467d066116a754d6739f57496002152f2"
   },
   "PESI": {
     "path": "stocks/P/watch-PESI.xml",
@@ -20684,7 +20683,7 @@
   },
   "PLUT": {
     "path": "stocks/P/watch-PLUT.xml",
-    "sha256": "c997deadcc3068437dea714b5b211bfa0545a5a89447dd8d0b2b764adbe75271"
+    "sha256": "681f10afd63882391562bd0361c313960637fe1aca04ccd66ec7c7cff6b4e310"
   },
   "PLX": {
     "path": "stocks/P/watch-PLX.xml",
@@ -20700,7 +20699,7 @@
   },
   "PM": {
     "path": "stocks/P/watch-PM.xml",
-    "sha256": "c5b12cc25438fea622a854bbad7bd315d4c2c9a1e4d1a956150c17b0b0abfe05"
+    "sha256": "5af4f72c6768846649278533425699959abe8e8eef28be99042a126fc85e868f"
   },
   "PMA": {
     "path": "stocks/P/watch-PMA.xml",
@@ -20728,7 +20727,7 @@
   },
   "PMM": {
     "path": "stocks/P/watch-PMM.xml",
-    "sha256": "2355734637e683d19c52f0e9f488b792eb097e982f3304a836dd903fd99c3208"
+    "sha256": "bc9092a6d57d942da3cf80d1e0523a7708fb8f23cd1da95d26a808294c0073eb"
   },
   "PMN": {
     "path": "stocks/P/watch-PMN.xml",
@@ -20740,7 +20739,7 @@
   },
   "PMT": {
     "path": "stocks/P/watch-PMT.xml",
-    "sha256": "a1d8e32f6beeefd00c2e2a238d866f663f243a75bdd5dc5fbd5af0792b93249d"
+    "sha256": "40cf733f70743bff2c910ef38366c146a8f9ca01a2afd8b83f6042686bf93374"
   },
   "PMTR": {
     "path": "stocks/P/watch-PMTR.xml",
@@ -20784,7 +20783,7 @@
   },
   "PNBK": {
     "path": "stocks/P/watch-PNBK.xml",
-    "sha256": "422ba4ac18843a647dd3ccdbe77879cd1110122128a68b78bc8d060f05180090"
+    "sha256": "3e76bb58f79cec89ec0476328c5c92350438e267c1c3ebfc93d6d2d2d8a7c44b"
   },
   "PNC": {
     "path": "stocks/P/watch-PNC.xml",
@@ -20828,7 +20827,7 @@
   },
   "PODC": {
     "path": "stocks/P/watch-PODC.xml",
-    "sha256": "232870255c68363662556725ab192e7b781756d8e512a0106874521034503d03"
+    "sha256": "1cf75c0561f00de7a6b0712f312a311786ddb05a86655c4675d06cfef747d42c"
   },
   "PODD": {
     "path": "stocks/P/watch-PODD.xml",
@@ -20876,7 +20875,7 @@
   },
   "POOL": {
     "path": "stocks/P/watch-POOL.xml",
-    "sha256": "bc8a8a1c6ae56ae022c6b909eb3428a27ca315a05579cc474e0a8898160c3467"
+    "sha256": "504a4292aa98d268ceb87a19b6547d958b98067403e02169fb953b7f4c0dabb0"
   },
   "POR": {
     "path": "stocks/P/watch-POR.xml",
@@ -21004,7 +21003,7 @@
   },
   "PRGO": {
     "path": "stocks/P/watch-PRGO.xml",
-    "sha256": "b889c4a31b7cdc2658bc45683e7cefc8fc09272c67f53fb56980f668681136be"
+    "sha256": "1e311024d1c4c31e604e8195fe9eadb4c9f27fb55735b499d57d3b38663cef18"
   },
   "PRGS": {
     "path": "stocks/P/watch-PRGS.xml",
@@ -21060,7 +21059,7 @@
   },
   "PROF": {
     "path": "stocks/P/watch-PROF.xml",
-    "sha256": "5b032b1c68f008798023df1b65c95cc4e4c0ee2a7790fba09ae0a6948378fa08"
+    "sha256": "bd004a3061197396729051e25a10c047c06e5a91aed3a378d3e4c3996f97fce7"
   },
   "PROK": {
     "path": "stocks/P/watch-PROK.xml",
@@ -21236,7 +21235,7 @@
   },
   "PTEN": {
     "path": "stocks/P/watch-PTEN.xml",
-    "sha256": "c98ef9906c903b9f5f2bd571a597bbbfc2bf7b6c27a8edf84504988e52a6e9e6"
+    "sha256": "26b785c5d5ef05bb16fdae10691837bbdb70f5e668bcf5b080a91ec06b673490"
   },
   "PTGX": {
     "path": "stocks/P/watch-PTGX.xml",
@@ -21301,7 +21300,7 @@
   },
   "PURR": {
     "path": "stocks/P/watch-PURR.xml",
-    "sha256": "450c38ebe0cdfa0d4d531e41018724d6288b5c20fca0d031870b047d16b2c554"
+    "sha256": "6e877d1ca8b8eef931213463332a30cfda9797b36fe70e41fffef3dab413f1ef"
   },
   "PUSA": {
     "path": "stocks/P/watch-PUSA.xml",
@@ -21337,7 +21336,7 @@
   },
   "PWRL": {
     "path": "stocks/P/watch-PWRL.xml",
-    "sha256": "0a14d2936bcb08101c9837f91c2bf0dcf52bf12857e546809e5abece67f6356e"
+    "sha256": "f78e29fa99ef07bd3f873366ca0bf75f22d119c48d00a6c07e33a73fc5bb3533"
   },
   "PXED": {
     "path": "stocks/P/watch-PXED.xml",
@@ -21457,7 +21456,7 @@
   },
   "QNME": {
     "path": "stocks/Q/watch-QNME.xml",
-    "sha256": "4db9d1bb916690b0e2b735764a01ca6f69be9b8efcd57e549ce628d32827fa46"
+    "sha256": "093887ae018792cd4112227233ae541e9da33c8dfd723aca2bd994101656ab92"
   },
   "QNRX": {
     "path": "stocks/Q/watch-QNRX.xml",
@@ -21589,7 +21588,7 @@
   },
   "QXL": {
     "path": "stocks/Q/watch-QXL.xml",
-    "sha256": "5a2ecad1de413349234ece34e88710e4fa4df82b1f8ff0587df1d101730830fc"
+    "sha256": "7f1b13d97eb19d6bc51b57ee6959c3823b3e7d426197a4b90c9e2eb90f02a01f"
   },
   "QXO": {
     "path": "stocks/Q/watch-QXO.xml",
@@ -21597,7 +21596,7 @@
   },
   "QYLD": {
     "path": "stocks/Q/watch-QYLD.xml",
-    "sha256": "1c20a22f2c87f8c5299dcf97c9173839df1e4aed1fc425091b32208749f0e99e"
+    "sha256": "f257101fa37d6a704f28b1d33a21dbae7033d6c665557429f71123c645ec3a4e"
   },
   "R": {
     "path": "stocks/R/watch-R.xml",
@@ -21758,11 +21757,11 @@
   },
   "RCL": {
     "path": "stocks/R/watch-RCL.xml",
-    "sha256": "26bc16834d2781c204549b57b689a78350fecdcbea61b2e5f4281cff31346ef1"
+    "sha256": "2eb24c0e977fecf6f4453a5efb573dd08eccade69e70e62b8ada7b322707dd42"
   },
   "RCMT": {
     "path": "stocks/R/watch-RCMT.xml",
-    "sha256": "198f8489398345e86cbff0bde7aecba6cc8d36a5fa0bfdc7c13387eb36f97dc5"
+    "sha256": "c6802bd3b3238088ea6c7c97ef0f3ffd0ef3f2bdc2203719769514874db7e204"
   },
   "RCON": {
     "path": "stocks/R/watch-RCON.xml",
@@ -21854,7 +21853,7 @@
   },
   "RDY": {
     "path": "stocks/R/watch-RDY.xml",
-    "sha256": "7b812afd0e6d724c56cd76612903f4130181ae48d14605b57c698e2dbadc8148"
+    "sha256": "f5a42237519eebdb582a33b5384501eced7941c984a033bbfb5e72bf54c7610a"
   },
   "RDZN": {
     "path": "stocks/R/watch-RDZN.xml",
@@ -21902,11 +21901,11 @@
   },
   "REGCO": {
     "path": "stocks/R/watch-REGCO.xml",
-    "sha256": "99e194f79a2b3f192109b3777ebefdcc717262f1ae28b497a9a5899a9880d7f2"
+    "sha256": "ef9922aaa9bc7bdec4f7cad3bd4541f46bc66cd90962a8372d287064e4ad9d09"
   },
   "REGCP": {
     "path": "stocks/R/watch-REGCP.xml",
-    "sha256": "cb9fb0197494b75b56798cdcb9290bd173a5d130e636285d8e7ab65f0217a30c"
+    "sha256": "3579dfd16877d617b1de238fb025dfb9d789eb2bdeadeaa0e76695056345962d"
   },
   "REGN": {
     "path": "stocks/R/watch-REGN.xml",
@@ -21942,7 +21941,7 @@
   },
   "RENX": {
     "path": "stocks/R/watch-RENX.xml",
-    "sha256": "d9c39198ddb72719a25080c3a1b43b9642c7fa97b71e340b809daa92d35661d6"
+    "sha256": "0bee4427eb464c2e70a0a0e887a9b1f5843a3e3b197a0c92091bf0d117ca6042"
   },
   "REPL": {
     "path": "stocks/R/watch-REPL.xml",
@@ -22046,7 +22045,7 @@
   },
   "RGCO": {
     "path": "stocks/R/watch-RGCO.xml",
-    "sha256": "ba8c079690f487c74eb66f91e7dca6e55e8969ab8f6360c64743a100f759c05d"
+    "sha256": "8155d51bb603b24a58eb4eacceb06315c16bd68887dce0f3460d370c110ed7ff"
   },
   "RGEN": {
     "path": "stocks/R/watch-RGEN.xml",
@@ -22130,7 +22129,7 @@
   },
   "RILY": {
     "path": "stocks/R/watch-RILY.xml",
-    "sha256": "75b324f8b438820708b8a7bb0377083d177be1821a96de8969e8bdce701cbcb7"
+    "sha256": "db6ccebdac13a1d4148b58eac90c4aacb87f933c0772e90a47ea334b21a89684"
   },
   "RILYG": {
     "path": "stocks/R/watch-RILYG.xml",
@@ -22139,19 +22138,19 @@
   },
   "RILYL": {
     "path": "stocks/R/watch-RILYL.xml",
-    "sha256": "c8f571513f79d85410d9205324c25ef655500108319dd4b2b547918f90dd8c04"
+    "sha256": "50fee2e3368ca5e5f9cd1810f600f43b0e275554be97767b25833bb90fe4aca2"
   },
   "RILYP": {
     "path": "stocks/R/watch-RILYP.xml",
-    "sha256": "4b095a49c18fd9e608018ad6a7801d3bcbb0a62089c17c19039d6b21911460fe"
+    "sha256": "f346c117c82966d66c5b354b6b2df442ad83dc547bcf677639cbd3b5b3e7b37c"
   },
   "RILYT": {
     "path": "stocks/R/watch-RILYT.xml",
-    "sha256": "ac1994c48ddf747bd489928c9335f50f81bbbf714d750e91eb072a1d4aa41921"
+    "sha256": "ae52cbc8d46f3320951c5c3d6012d0edc377937946192132e9bb87fcd1bcb92f"
   },
   "RILYZ": {
     "path": "stocks/R/watch-RILYZ.xml",
-    "sha256": "06d926c8044e2ed28cbc4492b354b52d407b64156e52df72b9ea09eefbdc1f35"
+    "sha256": "a57200610eb7848a6f92e788b1feb5bfb68f7cc5521156ab407068cfee918a8f"
   },
   "RIME": {
     "path": "stocks/R/watch-RIME.xml",
@@ -22171,7 +22170,7 @@
   },
   "RITR": {
     "path": "stocks/R/watch-RITR.xml",
-    "sha256": "cec2810792c9c54320a3c30019e0c964f12ff8d1f9ed98904dda6db2940529fb"
+    "sha256": "982277b1aa0a978b10a7e69a288773fe0f46c03f2a82e220405bc315947ea323"
   },
   "RIV": {
     "path": "stocks/R/watch-RIV.xml",
@@ -22243,7 +22242,7 @@
   },
   "RMBI": {
     "path": "stocks/R/watch-RMBI.xml",
-    "sha256": "4a4066bd48b654821495ea9048cadbb7298f49d403836bb35b0319365870dc27"
+    "sha256": "0d771464ff09291a081157b7537d4af093dd6cc5a630876b1ef31f970356baf9"
   },
   "RMBS": {
     "path": "stocks/R/watch-RMBS.xml",
@@ -22559,7 +22558,7 @@
   },
   "RUBI": {
     "path": "stocks/R/watch-RUBI.xml",
-    "sha256": "af732dd5a67705003919a782db32f554357db8bafb43b8b01a7510d1ee3e6f50"
+    "sha256": "ac878f5e02202831594216b32c247c22aec17d55f9841673e894ccddf8cf7e27"
   },
   "RUM": {
     "path": "stocks/R/watch-RUM.xml",
@@ -22607,11 +22606,11 @@
   },
   "RVSN": {
     "path": "stocks/R/watch-RVSN.xml",
-    "sha256": "c026ebb86ad07b8a0123df6f940027960bcd343040a94fbdafe8585031129dec"
+    "sha256": "2b3150612e76a9cb4155cea685f5e8ae5c13f55bf02b9cf77719e65c3e2c9db9"
   },
   "RVSNW": {
     "path": "stocks/R/watch-RVSNW.xml",
-    "sha256": "d17e0e939484a4d73c451aa8fc34cea0142b655997686485bd26299a1eaaf507"
+    "sha256": "42783c00beeae31fb560a5eb9af97901dc0ad381be4eb73707b53f62aec7b0b5"
   },
   "RVT": {
     "path": "stocks/R/watch-RVT.xml",
@@ -22640,7 +22639,7 @@
   },
   "RWT": {
     "path": "stocks/R/watch-RWT.xml",
-    "sha256": "536197cd98c2b59ece34c15b87d44778d4b2feec806ff6e0b183c47c18b48a32"
+    "sha256": "b60e392107bf5280ca66329b843ccdec48cd73f878df56f9d7194a449341fc23"
   },
   "RWTN": {
     "path": "stocks/R/watch-RWTN.xml",
@@ -22684,7 +22683,7 @@
   },
   "RYAAY": {
     "path": "stocks/R/watch-RYAAY.xml",
-    "sha256": "e272b391727310552a9e69b31af9751a6ebec4046539d1e5f5c7ed6b14698788"
+    "sha256": "36258299dc40b4bdae071b5bb6595e5c71e4506a8bb623ddee5479a6902b9707"
   },
   "RYAM": {
     "path": "stocks/R/watch-RYAM.xml",
@@ -22732,11 +22731,11 @@
   },
   "RZLV": {
     "path": "stocks/R/watch-RZLV.xml",
-    "sha256": "b76d7cc153bf9f4bf73a60002f7b64549a3a469b071fc5878acbe1cd9ba531d3"
+    "sha256": "9a23a137a9637f19f7c1d4d1ec247ebcec6ec84610b0391a70bcbbc751a4623a"
   },
   "RZLVW": {
     "path": "stocks/R/watch-RZLVW.xml",
-    "sha256": "c0cea1fa48a9d722c93278bea4b3c8d01d479468512486ea9c5407074f9dfcab"
+    "sha256": "c94a16dbceee6d7f34aac76d11c00c1557e49bbd315ae86961b8d8aa58be153c"
   },
   "S": {
     "path": "stocks/S/watch-S.xml",
@@ -22884,7 +22883,7 @@
   },
   "SATS": {
     "path": "stocks/S/watch-SATS.xml",
-    "sha256": "581e608b7f516a5ef1f7d72d1861e588d1c28be1ed69ae103884cf405fdc8c41"
+    "sha256": "0538e6af031fc55aff5cea8ac841819f090ed79f8fc09f197dee7de6ed99b514"
   },
   "SAV": {
     "path": "stocks/S/watch-SAV.xml",
@@ -23053,15 +23052,15 @@
   },
   "SCII": {
     "path": "stocks/S/watch-SCII.xml",
-    "sha256": "9c30e96bb466aff264947c27d300e444dc4946a6fd87e6256676306a38c9cfd5"
+    "sha256": "f12fa1d0bdc6a30ff46978bdc9973816438bbf536ca1517518bf8bccf6d36865"
   },
   "SCIIR": {
     "path": "stocks/S/watch-SCIIR.xml",
-    "sha256": "bad74b1f1f26f27df77e3fa97e3e1a26a42ed5402335218e1ad4a69d55b935c2"
+    "sha256": "cc17f1f49bd125bdc2cf4df12a4e6b027a2ae87cd76d9aa7c4f9a711b91b0bb0"
   },
   "SCIIU": {
     "path": "stocks/S/watch-SCIIU.xml",
-    "sha256": "d29ae559e1fa7c08f46ce9b33548e853d2f7f501f9332b52c6247aa0df14c804"
+    "sha256": "88832a09b94e4717504a31c8032087f6ec13de569b21385a5e4267009b886861"
   },
   "SCL": {
     "path": "stocks/S/watch-SCL.xml",
@@ -23173,19 +23172,19 @@
   },
   "SDHI": {
     "path": "stocks/S/watch-SDHI.xml",
-    "sha256": "b1120fa88a9f610ce7d5c56bd3fa4ba41a6edcd5a58aca7875768ef749ffcb18"
+    "sha256": "75b44079804b01b226640aa26952ecffc6a2362bbd917611968304d7d5cca29c"
   },
   "SDHIR": {
     "path": "stocks/S/watch-SDHIR.xml",
-    "sha256": "8f47f4205423dc890dfe4e2774a49b653a8634e32a44937892c1ad18153497de"
+    "sha256": "64f82a33794308b779d7e13246cb624876ebe7958713e6222ee69b2288a642e2"
   },
   "SDHIU": {
     "path": "stocks/S/watch-SDHIU.xml",
-    "sha256": "14cc70187ab6696a0474373ff0414d41ac859b45dad11e5bc3f6a0dfbf335290"
+    "sha256": "13df0243270ca19b059b1baa319d8564d6f1a56098e5695b8dd2d9ad367c0200"
   },
   "SDHY": {
     "path": "stocks/S/watch-SDHY.xml",
-    "sha256": "6eb2a26f618d26a21dcede7efedaa3987b24be2c185b47ddcd82faf0f9a12cbd"
+    "sha256": "4724cba11439d09e6a62e59d941850ec496aa2572fd84d7c1534b5a103e6b2e8"
   },
   "SDOT": {
     "path": "stocks/S/watch-SDOT.xml",
@@ -23201,7 +23200,7 @@
   },
   "SEAT": {
     "path": "stocks/S/watch-SEAT.xml",
-    "sha256": "28d976b2b3249aea631ba5000e3c2fa6fe328ad1a9e61d6470e217f3a1114819"
+    "sha256": "400096d75eeec608651f753b812f9d5f620c5328eb1fc200ce3e55b634bef2d8"
   },
   "SEB": {
     "path": "stocks/S/watch-SEB.xml",
@@ -23233,7 +23232,7 @@
   },
   "SEGG": {
     "path": "stocks/S/watch-SEGG.xml",
-    "sha256": "15e4bb6f55458364896fe7821e7718651c8933d8570c5b0aa208537c7a751435"
+    "sha256": "1d9f2a2ba166cd83876933d2ad24552377ffe0d9cc93530891366807acf2a1ba"
   },
   "SEI": {
     "path": "stocks/S/watch-SEI.xml",
@@ -23281,7 +23280,7 @@
   },
   "SEV": {
     "path": "stocks/S/watch-SEV.xml",
-    "sha256": "8a66ebe32b13c2867342d0ffdd7c9f86fa1e2c0abb469ea525051f7fae7b5873"
+    "sha256": "714bb4695a51c6a905180dde8dbd3266c22ad821394253d7da4026ce416540c2"
   },
   "SEVN": {
     "path": "stocks/S/watch-SEVN.xml",
@@ -23437,7 +23436,7 @@
   },
   "SHIP": {
     "path": "stocks/S/watch-SHIP.xml",
-    "sha256": "e9a979e83503ed66452f791231d5733563e9c8e89cbf3663259aa735e48209db"
+    "sha256": "bfc568f84a62b6b36084798785b192f34384c802aabaef4f510db145ccdb7d15"
   },
   "SHLD": {
     "path": "stocks/S/watch-SHLD.xml",
@@ -23561,15 +23560,15 @@
   },
   "SIMA": {
     "path": "stocks/S/watch-SIMA.xml",
-    "sha256": "8c68f5047f5065c3d0c7c370b9c978cadfe4d4aa88fda0373fa5d3e05807ad61"
+    "sha256": "11384cf25082b665a8c085840bb9aedbb4d82bb2d1c06a1b0a8af9a328093466"
   },
   "SIMAU": {
     "path": "stocks/S/watch-SIMAU.xml",
-    "sha256": "3bfd87bc8acbdff2624b2780a6b618a775f3d6f39d3866a01dda30a8d94d3b00"
+    "sha256": "2d9fd9743dfe26b5b203e0380e01f057dea1a37ae3bb0d738c0ee17ad5da76d0"
   },
   "SIMAW": {
     "path": "stocks/S/watch-SIMAW.xml",
-    "sha256": "8b0dba7cec40f7951028bc1a0f43332fb1e14c5def0c0bbb468f339a03b93a60"
+    "sha256": "24f7fee7038a7261833e640f3b910fb86aca07aca713d30863d0dbeb248d36eb"
   },
   "SIMO": {
     "path": "stocks/S/watch-SIMO.xml",
@@ -23721,7 +23720,7 @@
   },
   "SLGB": {
     "path": "stocks/S/watch-SLGB.xml",
-    "sha256": "c6349bf9f2f7f9cfdd4ee88f02053c3ab071a37a154d5c1e9764f97fcf699aa3"
+    "sha256": "f2a1abf5f64205ee2a9cff8ec1ae1e12b02b64a3663e51a72a6375b2ba79e69a"
   },
   "SLGL": {
     "path": "stocks/S/watch-SLGL.xml",
@@ -23809,11 +23808,11 @@
   },
   "SLXN": {
     "path": "stocks/S/watch-SLXN.xml",
-    "sha256": "7d70aef7ea4d1e77c8933e418ecc9de6f5e14d5208a4b87bbf51511bc653bce6"
+    "sha256": "1caf8d44f25d13af6d0aa50d0a1ba96035fa7dd442f042d4fee33d41c4413cc2"
   },
   "SLXNW": {
     "path": "stocks/S/watch-SLXNW.xml",
-    "sha256": "a6aee11bac6a5b725e5211ccedafc032e000e741d76a6ffff3a3ce76f78f73a9"
+    "sha256": "53c85acd3b257fd92945a7f1e399d615433970e0bb065c24ea31212cfaab2511"
   },
   "SM": {
     "path": "stocks/S/watch-SM.xml",
@@ -23821,7 +23820,7 @@
   },
   "SMA": {
     "path": "stocks/S/watch-SMA.xml",
-    "sha256": "18b2760a5ca1b564cdbac0401705646e817153e245b1438b48f5a9fbd3aa6092"
+    "sha256": "e6edd8c7efdd83b913c2307b1f11308d1c5f8f5c775b74009fdec5572076476e"
   },
   "SMBC": {
     "path": "stocks/S/watch-SMBC.xml",
@@ -23922,7 +23921,7 @@
   },
   "SMX": {
     "path": "stocks/S/watch-SMX.xml",
-    "sha256": "532f51b83e910836e75abccc594a6b8a23106e78c509dbdfdb36899af7d60299"
+    "sha256": "2c45a4255817c7d9947e22fcf8d39b2646f266b2c9b954d0f338006e4fcb921d"
   },
   "SMXT": {
     "path": "stocks/S/watch-SMXT.xml",
@@ -23930,7 +23929,7 @@
   },
   "SMXWW": {
     "path": "stocks/S/watch-SMXWW.xml",
-    "sha256": "45cf4b1ff57760f06a223d04f615392729ada33c82c0b8281072beb63cd3f05d"
+    "sha256": "aed3545ec8c38eff6033c644eddaf2321b189eb67a25a8e15940c99d94008434"
   },
   "SN": {
     "path": "stocks/S/watch-SN.xml",
@@ -24138,7 +24137,7 @@
   },
   "SOR": {
     "path": "stocks/S/watch-SOR.xml",
-    "sha256": "6228773b6390b72af023f9eb99ec12cd6b6e242f7c02f6312f276a9127547290"
+    "sha256": "fa43102c7e3d06dd316bf93ca3696d19c6db4c458e8c67354fa36f4584522dfc"
   },
   "SORA": {
     "path": "stocks/S/watch-SORA.xml",
@@ -24274,7 +24273,7 @@
   },
   "SPMC": {
     "path": "stocks/S/watch-SPMC.xml",
-    "sha256": "d51d488b021fdba8497c6093b1c1f4ef647020c679721ddef81ea12ff663a7c1"
+    "sha256": "d7be1ec0bec999bd468b2bc528305180755e3c360b5464e141f65e9814804fd7"
   },
   "SPME": {
     "path": "stocks/S/watch-SPME.xml",
@@ -24306,7 +24305,7 @@
   },
   "SPRC": {
     "path": "stocks/S/watch-SPRC.xml",
-    "sha256": "97421e0a7e0d6b797bc6d20e48bfee4f57dbec467f7f82050230859ffed36906"
+    "sha256": "90939fa154ed5de6942e06cc9fa30f74cb069eb2aeda9c2cd4258a9cad758122"
   },
   "SPRO": {
     "path": "stocks/S/watch-SPRO.xml",
@@ -24426,7 +24425,7 @@
   },
   "SRL": {
     "path": "stocks/S/watch-SRL.xml",
-    "sha256": "9507e68da576231e0b517ff1d6bee53c63c51ef627cc8b8a6dcb6715918b44bc"
+    "sha256": "492244d642c3d23adcf017b8995d307a45e4bd896b161ad8cd8e1a80ba03a705"
   },
   "SRLN": {
     "path": "stocks/S/watch-SRLN.xml",
@@ -24622,7 +24621,7 @@
   },
   "STLA": {
     "path": "stocks/S/watch-STLA.xml",
-    "sha256": "54018de66696b3645abb0da764606a9667775fc2fb1653e78558d2052e178394"
+    "sha256": "7ac017c660dd20f9d61bb0937cd506769969c764ddce8b3920a990afd9570a29"
   },
   "STLD": {
     "path": "stocks/S/watch-STLD.xml",
@@ -24814,7 +24813,7 @@
   },
   "SVA": {
     "path": "stocks/S/watch-SVA.xml",
-    "sha256": "238929b6b10440ca6be57f89553d1cd1763c0d0acf485a17a4700ca9730ac300"
+    "sha256": "c2feed41a11044da1725faf182ef4f0be62e894a28ee729f043885dafb42da99"
   },
   "SVAQ": {
     "path": "stocks/S/watch-SVAQ.xml",
@@ -24977,7 +24976,7 @@
   },
   "SY": {
     "path": "stocks/S/watch-SY.xml",
-    "sha256": "f31a7c409af31898fa9a794fe129fe2f10a804f0563631eb0da9eba033217224"
+    "sha256": "665fa7bf9471b7ffcf5ab8d06d03b3f510e8611fb72bcb8db1476d3b69fd829f"
   },
   "SYBT": {
     "path": "stocks/S/watch-SYBT.xml",
@@ -25093,7 +25092,7 @@
   },
   "TAOX": {
     "path": "stocks/T/watch-TAOX.xml",
-    "sha256": "b1ab0d76ca5b6ea64365e15f1ac00471470ba305ece75dc9805354af8c5bca4f"
+    "sha256": "1bb238b0e528a236612469c0fd12f384ad48f09c15e5ceab961f7565c9523e09"
   },
   "TAP": {
     "path": "stocks/T/watch-TAP.xml",
@@ -25141,11 +25140,11 @@
   },
   "TAYD": {
     "path": "stocks/T/watch-TAYD.xml",
-    "sha256": "75b19cd7809ab66a477623536836bf4133751201bf9c783e37fa9e64af2bde54"
+    "sha256": "725c097662b49dd48063d78e78199f17212e836e2b81a867f4f21deca0d3bbea"
   },
   "TBB": {
     "path": "stocks/T/watch-TBB.xml",
-    "sha256": "3ae99802a0ac9f17ab31d320ab73a4f5a6471163a083b24652779e7d31842941"
+    "sha256": "5bd01112f89c713b06554e0575f580b785cd728d30bc6cbf0045873044b66a00"
   },
   "TBBB": {
     "path": "stocks/T/watch-TBBB.xml",
@@ -25301,7 +25300,7 @@
   },
   "TDTH": {
     "path": "stocks/T/watch-TDTH.xml",
-    "sha256": "f1c020e9958a723fad692fc423afb1874d9ab0b16682ecb428d7dcc8dc9980bf"
+    "sha256": "9229f45f35ba081584b0b7c4608934a0adb1ccdda36008b55e02f2db8c4177b3"
   },
   "TDUP": {
     "path": "stocks/T/watch-TDUP.xml",
@@ -25329,7 +25328,7 @@
   },
   "TE": {
     "path": "stocks/T/watch-TE.xml",
-    "sha256": "d9ffc50314e92bb9cee2596dd48a00cace9ee0b63eed00b343fc5bf802fa6885"
+    "sha256": "e78c0ee34922bd895e4cd0b65e213622507bff87acf72ef3b4b8563b339f2067"
   },
   "TEAD": {
     "path": "stocks/T/watch-TEAD.xml",
@@ -25625,7 +25624,7 @@
   },
   "TLK": {
     "path": "stocks/T/watch-TLK.xml",
-    "sha256": "f5868159dfabeef8da862a4c87226da286e9ad2680439f50f85e9c1cd36f2c43"
+    "sha256": "a99f26d4cdd32cd36c5d07211d62ee352b77a23158c438835cdd7cada7d37c9b"
   },
   "TLN": {
     "path": "stocks/T/watch-TLN.xml",
@@ -25785,7 +25784,7 @@
   },
   "TNMG": {
     "path": "stocks/T/watch-TNMG.xml",
-    "sha256": "b401468d4c3c55f31d90319976e911d74110de33f1f6320131d0aac315682c0b"
+    "sha256": "1ec18f5bf281ca89897ca14b768caf68bb93f846e4d4ecfa14d74af42c1cc53d"
   },
   "TNON": {
     "path": "stocks/T/watch-TNON.xml",
@@ -25813,11 +25812,11 @@
   },
   "TONT": {
     "path": "stocks/T/watch-TONT.xml",
-    "sha256": "e9441b5c9c2189c9864e2c05ad4511c7b13f1613cc31b99fcee3a5088f6f54dd"
+    "sha256": "539474efe54e6568f86a51f27b898daed8ff57dc349014f3f4678765415141f7"
   },
   "TONX": {
     "path": "stocks/T/watch-TONX.xml",
-    "sha256": "748ba3b55306437db39a081d5c4c0067a327057cf1bb08b0d7584997b5234d84"
+    "sha256": "8911570cdba3695aad424993c8302b7fcf64904a60caae22ba7af4ba51f540ce"
   },
   "TOON": {
     "path": "stocks/T/watch-TOON.xml",
@@ -25917,7 +25916,7 @@
   },
   "TR": {
     "path": "stocks/T/watch-TR.xml",
-    "sha256": "fe3467f3cb6f6225c214fefe2306a26de41c84d08420af6f91a4cd5cf8b2e1cc"
+    "sha256": "a8e68d41efd07e86784361336ad97ba39bcec6c53a11ac6879b2d3b9a09cc5e5"
   },
   "TRAD": {
     "path": "stocks/T/watch-TRAD.xml",
@@ -26009,7 +26008,7 @@
   },
   "TRN": {
     "path": "stocks/T/watch-TRN.xml",
-    "sha256": "c574f032807f1b1f49333ba5f1039642419c0c9ebf79e6c80c455d9869d49f4d"
+    "sha256": "c4f9369a67e3e2198a36d700ef2781e8d9cc9d4770ec0fe70f722fb1fcfa2eb8"
   },
   "TRNI": {
     "path": "stocks/T/watch-TRNI.xml",
@@ -26057,7 +26056,7 @@
   },
   "TRSG": {
     "path": "stocks/T/watch-TRSG.xml",
-    "sha256": "c57827574e8a20a0081b91494f22bd4760695e7ec05335e0b92968c43e3d726f"
+    "sha256": "4dc7ce981e0c921766a349920214ccba5e8950813fbefdc6911ccdeb416604be"
   },
   "TRST": {
     "path": "stocks/T/watch-TRST.xml",
@@ -26381,7 +26380,7 @@
   },
   "TXNM": {
     "path": "stocks/T/watch-TXNM.xml",
-    "sha256": "9c68b661945d9d5359f5b01e33c46eb3934fe647d1c41bd1b0e7c2acb6f82b9e"
+    "sha256": "87d335595c9830f2f8caceb87a70b2b172c82afc6c1f5dbb1c3542245616d394"
   },
   "TXO": {
     "path": "stocks/T/watch-TXO.xml",
@@ -26393,7 +26392,7 @@
   },
   "TXRH": {
     "path": "stocks/T/watch-TXRH.xml",
-    "sha256": "837ea76b838dd111d142a4c94fecf628f44eeb29a51b6deba0151ce4bb455d02"
+    "sha256": "434d0254a713a0966bf49b22157e8a37939ebe7108dea45902d3eb031907e1d7"
   },
   "TXT": {
     "path": "stocks/T/watch-TXT.xml",
@@ -26473,7 +26472,7 @@
   },
   "UCAR": {
     "path": "stocks/U/watch-UCAR.xml",
-    "sha256": "797159407a3a7cc24085ae17a638db7645dedb69b1c386343c38a41d2959232b"
+    "sha256": "6d7af242592b38f83bc48f25c451568d31a99ec728da4e379b7a9df4f30b3731"
   },
   "UCB": {
     "path": "stocks/U/watch-UCB.xml",
@@ -26481,11 +26480,11 @@
   },
   "UCFI": {
     "path": "stocks/U/watch-UCFI.xml",
-    "sha256": "f5ebc9176d584d2c5243dd47e6b95f457098dfd6cd870de07c780e4ac3b934ed"
+    "sha256": "8d4be0b8a33c6bc0b0364f6d4b0442f4c2dcfbc39f77a6038b92c64119f6b1dc"
   },
   "UCFIW": {
     "path": "stocks/U/watch-UCFIW.xml",
-    "sha256": "be5b88ad325734ff15c4ec8bf638de8d427f4d24282b9353ad183afa0e3a4414"
+    "sha256": "2288b3119e4289630c23d30cac7869539ba6b5cd6503601752d63765e1b671f7"
   },
   "UCL": {
     "path": "stocks/U/watch-UCL.xml",
@@ -26802,7 +26801,7 @@
   },
   "USEA": {
     "path": "stocks/U/watch-USEA.xml",
-    "sha256": "b278c1d0ce41255cc24405fa1909bec9c6ee5b827742613dfe0137c80786728e"
+    "sha256": "fbe74d669482c142cac8d478d45287c6037727a75486f0dbf4abc8c39ac5f67c"
   },
   "USFD": {
     "path": "stocks/U/watch-USFD.xml",
@@ -26958,7 +26957,7 @@
   },
   "VAC": {
     "path": "stocks/V/watch-VAC.xml",
-    "sha256": "2e2321aebbf3b0cdda35cc5d03e3727b27d5702ffcec5d9518799a164851b252"
+    "sha256": "aa65093cf09d590c5377457e4016417784f32c91c1b8b8ceb39108bef85df122"
   },
   "VAI": {
     "path": "stocks/V/watch-VAI.xml",
@@ -26978,7 +26977,7 @@
   },
   "VANI": {
     "path": "stocks/V/watch-VANI.xml",
-    "sha256": "c31ab5e542435e717af11a8682387b997012f97e8367057eb261a2e4693d9d30"
+    "sha256": "5da567dba0ba099fa8fd25a395b81a5fc3477a9b02c4d108246a954b61a2417a"
   },
   "VATE": {
     "path": "stocks/V/watch-VATE.xml",
@@ -27046,11 +27045,11 @@
   },
   "VEEA": {
     "path": "stocks/V/watch-VEEA.xml",
-    "sha256": "9e88fb3c9999121698c54102d8d65710c7878565ec650fe32029ec487599b981"
+    "sha256": "e6cf6afa12c0aa379d356665bad3201bc52871e7eb24a8c50ab8c0693ec9cb49"
   },
   "VEEAW": {
     "path": "stocks/V/watch-VEEAW.xml",
-    "sha256": "1bc3f801109c5a753702c608c896db7d4837632a9d661b367e9ec558f25ec52a"
+    "sha256": "85442371a5d32403a745ae8377aa6ac4c91401f477b9b0bad4b5641287a4492a"
   },
   "VEEE": {
     "path": "stocks/V/watch-VEEE.xml",
@@ -27234,7 +27233,7 @@
   },
   "VIST": {
     "path": "stocks/V/watch-VIST.xml",
-    "sha256": "9e4119329af0b27474979c5851dbe25eaaf3fa7596a994f64e2c6facc9a0af8d"
+    "sha256": "acb4ae93b38d80afbfc4481538f9dc028060c1101b672db49b4e1c32bbba2e30"
   },
   "VITL": {
     "path": "stocks/V/watch-VITL.xml",
@@ -27350,7 +27349,7 @@
   },
   "VMI": {
     "path": "stocks/V/watch-VMI.xml",
-    "sha256": "ffc60ea996ea01169e72d715316d3394d8d8be1653c4afe18e7985202351885b"
+    "sha256": "20e8c57f6dde876d012b1bc1abc59f8156125a7388332964f692fd438356fa84"
   },
   "VMO": {
     "path": "stocks/V/watch-VMO.xml",
@@ -27527,7 +27526,7 @@
   },
   "VSEC": {
     "path": "stocks/V/watch-VSEC.xml",
-    "sha256": "14f3fb994f83f14d1865647617a3cf46e3e7facf2f6dbeab0b219f988364ba70"
+    "sha256": "4256fcba1d4d0eb5d3d0aed1fbf5a0dc9d5062db4dd37edbf6a6460b13567118"
   },
   "VSECU": {
     "path": "stocks/V/watch-VSECU.xml",
@@ -27723,7 +27722,7 @@
   },
   "WATR": {
     "path": "stocks/W/watch-WATR.xml",
-    "sha256": "6bfea2f904266b81b19d42cc12b3fa5a19e7700d2d7e53ede9e956ccadb2d82b"
+    "sha256": "8224ec3e0667eaafc5d180c7c5a19f6c77241df5a193ffe185032c74b0084766"
   },
   "WATT": {
     "path": "stocks/W/watch-WATT.xml",
@@ -27787,7 +27786,7 @@
   },
   "WDFC": {
     "path": "stocks/W/watch-WDFC.xml",
-    "sha256": "eb6497b6b4aa881a27c744675e939ad8fb4b0f654e2aa3623844429e47d49f41"
+    "sha256": "39af6a4eff3287a9b03adfa85e0dcd103aca5030e9043c6eda24701439bda853"
   },
   "WDH": {
     "path": "stocks/W/watch-WDH.xml",
@@ -27983,7 +27982,7 @@
   },
   "WKSP": {
     "path": "stocks/W/watch-WKSP.xml",
-    "sha256": "342f025208317aad9edce6de93b95c9710160500f6710ea5d7a2be0a9f042921"
+    "sha256": "390d4d6b779a83c27640583eea8e5c9d2045fbef46e7368af0b1724ce7515209"
   },
   "WLCO": {
     "path": "stocks/W/watch-WLCO.xml",
@@ -28183,7 +28182,7 @@
   },
   "WSM": {
     "path": "stocks/W/watch-WSM.xml",
-    "sha256": "1cc4c9e5d9ec55584427604e974323374cecb454ed754ce7b678853367d8c726"
+    "sha256": "2742168a97941b111260215fc9b5111d1e9cdf3984e7bc210968b3e92f6cb1cd"
   },
   "WSO": {
     "path": "stocks/W/watch-WSO.xml",
@@ -28387,7 +28386,7 @@
   },
   "XEL": {
     "path": "stocks/X/watch-XEL.xml",
-    "sha256": "0e8ab80d5454398f1ac2f51c50dc9ab23240c0a15539aa7c093fc9591a6bf0e3"
+    "sha256": "9b0246fd80bbc86c59e668a249cf5a7a3e5ad91afb95e754fdf722730c872e89"
   },
   "XELB": {
     "path": "stocks/X/watch-XELB.xml",
@@ -28395,7 +28394,7 @@
   },
   "XELLL": {
     "path": "stocks/X/watch-XELLL.xml",
-    "sha256": "10000dce4d459138114d8149f75b42caa9caf470d7d3c0f96bae2561c6214559"
+    "sha256": "ad237c24e06524f45aa6efbeba0961780a5d27e4209710a54dec86290069be8c"
   },
   "XENE": {
     "path": "stocks/X/watch-XENE.xml",
@@ -28796,7 +28795,7 @@
   },
   "YOUL": {
     "path": "stocks/Y/watch-YOUL.xml",
-    "sha256": "3f836677dafd5df44c38226823ba38d4e2ccfd4d751cd72b133b231bb6ebf070"
+    "sha256": "2207120b794978424c8db8929e03a19444b6b7531825f93e7c823f9a312ee9c5"
   },
   "YPF": {
     "path": "stocks/Y/watch-YPF.xml",
@@ -29064,7 +29063,7 @@
   },
   "ZSTK": {
     "path": "stocks/Z/watch-ZSTK.xml",
-    "sha256": "d23d5acdd84c4fff457a2f3d6e9e7ed28675720197bd6a08bbf2892c58e891ba"
+    "sha256": "83dcaef8dd65a00d6845c28bbc898afd094471f1d916901b45f3794c746f81cf"
   },
   "ZTG": {
     "path": "stocks/Z/watch-ZTG.xml",
